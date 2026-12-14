@@ -1,0 +1,1637 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_VO_Hun_Burp_Short",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_VO_Hun_Burp_Short",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 2004374558,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2004374558,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_Burp_Short",
+                "PackagedFile": {
+                  "Hash": 2216405504,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false,
+                  "BulkData": {
+                    "Header": {
+                      "Version": 154,
+                      "SoundBankId": 2004374558,
+                      "LanguageId": 1016554174,
+                      "FeedbackInBank": false,
+                      "AltValues": "UAlignment",
+                      "ProjectId": 13320,
+                      "SoundBankType": "Event",
+                      "BankHash": "+qIjWIO8IyQPD30bg3dcfg=="
+                    },
+                    "Hierarchies": [
+                      {
+                        "Type": "Attenuation",
+                        "Id": "642646552",
+                        "Data": {
+                          "IsHeightSpreadEnabled": true,
+                          "IsConeEnabled": false,
+                          "Curves": [
+                            {
+                              "Scaling": "dB",
+                              "Size": 2,
+                              "GraphPoints": [
+                                {
+                                  "From": 0.0,
+                                  "To": 0.0,
+                                  "Interpolation": "SineRecip"
+                                },
+                                {
+                                  "From": 2500.0,
+                                  "To": -1.0,
+                                  "Interpolation": "Linear"
+                                }
+                              ]
+                            },
+                            {
+                              "Scaling": "None",
+                              "Size": 2,
+                              "GraphPoints": [
+                                {
+                                  "From": 0.0,
+                                  "To": 0.0,
+                                  "Interpolation": "Exp3"
+                                },
+                                {
+                                  "From": 2500.0,
+                                  "To": 19.0,
+                                  "Interpolation": "Linear"
+                                }
+                              ]
+                            }
+                          ],
+                          "RTPCs": []
+                        }
+                      },
+                      {
+                        "Type": "SoundSfxVoice",
+                        "Id": "123633516",
+                        "Data": {
+                          "Source": {
+                            "Plugin": {
+                              "PluginId": "VORBIS",
+                              "CompanyId": "Audiokinetic",
+                              "Type": "Codec"
+                            },
+                            "SourceType": "Data",
+                            "SourceId": 139678413,
+                            "CacheId": 2454174262,
+                            "InMemoryMediaSize": 4180,
+                            "BankSourceFlags": "IsLanguageSpecific",
+                            "HasPluginParams": false
+                          },
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "DirectParentId": 73126854,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": 0,
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "None",
+                              "AuxIds": [],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 0,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          }
+                        }
+                      },
+                      {
+                        "Type": "SoundSfxVoice",
+                        "Id": "332128205",
+                        "Data": {
+                          "Source": {
+                            "Plugin": {
+                              "PluginId": "VORBIS",
+                              "CompanyId": "Audiokinetic",
+                              "Type": "Codec"
+                            },
+                            "SourceType": "Data",
+                            "SourceId": 41568553,
+                            "CacheId": 448506191,
+                            "InMemoryMediaSize": 8851,
+                            "BankSourceFlags": "IsLanguageSpecific",
+                            "HasPluginParams": false
+                          },
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "DirectParentId": 73126854,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": 0,
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "None",
+                              "AuxIds": [],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 0,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          }
+                        }
+                      },
+                      {
+                        "Type": "SoundSfxVoice",
+                        "Id": "776429164",
+                        "Data": {
+                          "Source": {
+                            "Plugin": {
+                              "PluginId": "VORBIS",
+                              "CompanyId": "Audiokinetic",
+                              "Type": "Codec"
+                            },
+                            "SourceType": "Data",
+                            "SourceId": 1018001188,
+                            "CacheId": 1907817386,
+                            "InMemoryMediaSize": 7349,
+                            "BankSourceFlags": "IsLanguageSpecific",
+                            "HasPluginParams": false
+                          },
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "DirectParentId": 73126854,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": 0,
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "None",
+                              "AuxIds": [],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 0,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          }
+                        }
+                      },
+                      {
+                        "Type": "SoundSfxVoice",
+                        "Id": "795465436",
+                        "Data": {
+                          "Source": {
+                            "Plugin": {
+                              "PluginId": "VORBIS",
+                              "CompanyId": "Audiokinetic",
+                              "Type": "Codec"
+                            },
+                            "SourceType": "Data",
+                            "SourceId": 1073431368,
+                            "CacheId": 1621064261,
+                            "InMemoryMediaSize": 9767,
+                            "BankSourceFlags": "IsLanguageSpecific",
+                            "HasPluginParams": false
+                          },
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "DirectParentId": 73126854,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": 0,
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "None",
+                              "AuxIds": [],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 0,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          }
+                        }
+                      },
+                      {
+                        "Type": "RandomSequenceContainer",
+                        "Id": "73126854",
+                        "Data": {
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "DirectParentId": 327720745,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [
+                                {
+                                  "Id": 0,
+                                  "Value": -7.0
+                                }
+                              ],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": 0,
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "None",
+                              "AuxIds": [],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 0,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          },
+                          "LoopCount": 1,
+                          "LoopModMin": 0,
+                          "LoopModMax": 0,
+                          "TransitionTime": 1000.0,
+                          "TransitionTimeModMin": 0.0,
+                          "TransitionTimeModMax": 0.0,
+                          "AvoidRepeatCount": 2,
+                          "TransitionMode": "Disabled",
+                          "RandomMode": "Normal",
+                          "Mode": "Random",
+                          "PlaylistFlags": "ResetPlayListAtEachPlay, IsGlobal",
+                          "ChildIds": [
+                            123633516,
+                            332128205,
+                            776429164,
+                            795465436
+                          ],
+                          "Playlist": [
+                            {
+                              "PlayId": 123633516,
+                              "Weight": 50000
+                            },
+                            {
+                              "PlayId": 776429164,
+                              "Weight": 50000
+                            },
+                            {
+                              "PlayId": 795465436,
+                              "Weight": 50000
+                            },
+                            {
+                              "PlayId": 332128205,
+                              "Weight": 50000
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "Type": "ActorMixer",
+                        "Id": "327720745",
+                        "Data": {
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "OverrideBusId": 4068320719,
+                            "DirectParentId": 998586146,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [
+                                {
+                                  "Id": 0,
+                                  "Value": 2.0
+                                },
+                                {
+                                  "Id": 8,
+                                  "Value": -10.0
+                                },
+                                {
+                                  "Id": 42,
+                                  "Value": 50.0
+                                },
+                                {
+                                  "Id": 75,
+                                  "Value": 7.1473445E-16
+                                }
+                              ],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": "PositioningInfoOverrideParent, HasListenerRelativeRouting",
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "HasAux",
+                              "AuxIds": [
+                                2658338523,
+                                0,
+                                0,
+                                0
+                              ],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 0,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          },
+                          "ChildIds": [
+                            73126854
+                          ]
+                        }
+                      },
+                      {
+                        "Type": "ActorMixer",
+                        "Id": "998586146",
+                        "Data": {
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "DirectParentId": 1072150858,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [
+                                {
+                                  "Id": 6,
+                                  "Value": 80.0
+                                },
+                                {
+                                  "Id": 8,
+                                  "Value": -12.0
+                                }
+                              ],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": 0,
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "OverridePriority, HasAux",
+                              "AuxIds": [
+                                2658338523,
+                                0,
+                                0,
+                                0
+                              ],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 2,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          },
+                          "ChildIds": [
+                            327720745
+                          ]
+                        }
+                      },
+                      {
+                        "Type": "ActorMixer",
+                        "Id": "1072150858",
+                        "Data": {
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "OverrideBusId": 2779262132,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [
+                                {
+                                  "Id": 0,
+                                  "Value": -6.0
+                                },
+                                {
+                                  "Id": 6,
+                                  "Value": 80.0
+                                },
+                                {
+                                  "Id": 8,
+                                  "Value": -12.0
+                                },
+                                {
+                                  "Id": 41,
+                                  "Value": 100.0
+                                }
+                              ],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": "PositioningInfoOverrideParent, HasListenerRelativeRouting",
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "OverridePriority, HasAux",
+                              "AuxIds": [
+                                2658338523,
+                                0,
+                                0,
+                                0
+                              ],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 2,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          },
+                          "ChildIds": [
+                            998586146
+                          ]
+                        }
+                      },
+                      {
+                        "Type": "EventAction",
+                        "Id": "332297903",
+                        "Data": {
+                          "EventActionScope": "GameObjectId",
+                          "EventActionType": "Play",
+                          "ReferencedId": 73126854,
+                          "IsBus": false,
+                          "PropBundle": {
+                            "Props": [
+                              {
+                                "Id": 60,
+                                "Value": 80.0
+                              }
+                            ],
+                            "PropRanges": []
+                          },
+                          "ActionData": {
+                            "ActionParams": {
+                              "TTime": 0,
+                              "TTimeMin": 0,
+                              "TTimeMax": 0,
+                              "FadeCurve": "Linear"
+                            },
+                            "BankId": 2004374558,
+                            "BankType": "Event"
+                          }
+                        }
+                      },
+                      {
+                        "Type": "Event",
+                        "Id": "2004374558",
+                        "Data": {
+                          "EventActionIds": [
+                            332297903
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 41568553,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_Burp_Short_4.wav",
+                "PackagedFile": {
+                  "Hash": 2649964323,
+                  "bStreaming": false,
+                  "BulkData": {
+                    "IsWemFile": true
+                  }
+                }
+              },
+              {
+                "MediaId": 139678413,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_Burp_Short_1.wav",
+                "PackagedFile": {
+                  "Hash": 2408557302,
+                  "bStreaming": false,
+                  "BulkData": {
+                    "IsWemFile": true
+                  }
+                }
+              },
+              {
+                "MediaId": 1018001188,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_Burp_Short_2.wav",
+                "PackagedFile": {
+                  "Hash": 3979989318,
+                  "bStreaming": false,
+                  "BulkData": {
+                    "IsWemFile": true
+                  }
+                }
+              },
+              {
+                "MediaId": 1073431368,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_Burp_Short_3.wav",
+                "PackagedFile": {
+                  "Hash": 2334416698,
+                  "bStreaming": false,
+                  "BulkData": {
+                    "IsWemFile": true
+                  }
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_Burp_Short"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2004374558,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2004374558,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_Burp_Short",
+                "PackagedFile": {
+                  "Hash": 4100192808,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false,
+                  "BulkData": {
+                    "Header": {
+                      "Version": 154,
+                      "SoundBankId": 2004374558,
+                      "LanguageId": 684519430,
+                      "FeedbackInBank": false,
+                      "AltValues": "UAlignment",
+                      "ProjectId": 13320,
+                      "SoundBankType": "Event",
+                      "BankHash": "HaNv4Y9OnC++nAgf+770wg=="
+                    },
+                    "Hierarchies": [
+                      {
+                        "Type": "Attenuation",
+                        "Id": "642646552",
+                        "Data": {
+                          "IsHeightSpreadEnabled": true,
+                          "IsConeEnabled": false,
+                          "Curves": [
+                            {
+                              "Scaling": "dB",
+                              "Size": 2,
+                              "GraphPoints": [
+                                {
+                                  "From": 0.0,
+                                  "To": 0.0,
+                                  "Interpolation": "SineRecip"
+                                },
+                                {
+                                  "From": 2500.0,
+                                  "To": -1.0,
+                                  "Interpolation": "Linear"
+                                }
+                              ]
+                            },
+                            {
+                              "Scaling": "None",
+                              "Size": 2,
+                              "GraphPoints": [
+                                {
+                                  "From": 0.0,
+                                  "To": 0.0,
+                                  "Interpolation": "Exp3"
+                                },
+                                {
+                                  "From": 2500.0,
+                                  "To": 19.0,
+                                  "Interpolation": "Linear"
+                                }
+                              ]
+                            }
+                          ],
+                          "RTPCs": []
+                        }
+                      },
+                      {
+                        "Type": "SoundSfxVoice",
+                        "Id": "123633516",
+                        "Data": {
+                          "Source": {
+                            "Plugin": {
+                              "PluginId": "VORBIS",
+                              "CompanyId": "Audiokinetic",
+                              "Type": "Codec"
+                            },
+                            "SourceType": "Data",
+                            "SourceId": 671118115,
+                            "CacheId": 2454174262,
+                            "InMemoryMediaSize": 4180,
+                            "BankSourceFlags": "IsLanguageSpecific",
+                            "HasPluginParams": false
+                          },
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "DirectParentId": 73126854,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": 0,
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "None",
+                              "AuxIds": [],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 0,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          }
+                        }
+                      },
+                      {
+                        "Type": "SoundSfxVoice",
+                        "Id": "332128205",
+                        "Data": {
+                          "Source": {
+                            "Plugin": {
+                              "PluginId": "VORBIS",
+                              "CompanyId": "Audiokinetic",
+                              "Type": "Codec"
+                            },
+                            "SourceType": "Data",
+                            "SourceId": 611262816,
+                            "CacheId": 448506191,
+                            "InMemoryMediaSize": 8851,
+                            "BankSourceFlags": "IsLanguageSpecific",
+                            "HasPluginParams": false
+                          },
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "DirectParentId": 73126854,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": 0,
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "None",
+                              "AuxIds": [],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 0,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          }
+                        }
+                      },
+                      {
+                        "Type": "SoundSfxVoice",
+                        "Id": "776429164",
+                        "Data": {
+                          "Source": {
+                            "Plugin": {
+                              "PluginId": "VORBIS",
+                              "CompanyId": "Audiokinetic",
+                              "Type": "Codec"
+                            },
+                            "SourceType": "Data",
+                            "SourceId": 1011891016,
+                            "CacheId": 1907817386,
+                            "InMemoryMediaSize": 7349,
+                            "BankSourceFlags": "IsLanguageSpecific",
+                            "HasPluginParams": false
+                          },
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "DirectParentId": 73126854,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": 0,
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "None",
+                              "AuxIds": [],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 0,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          }
+                        }
+                      },
+                      {
+                        "Type": "SoundSfxVoice",
+                        "Id": "795465436",
+                        "Data": {
+                          "Source": {
+                            "Plugin": {
+                              "PluginId": "VORBIS",
+                              "CompanyId": "Audiokinetic",
+                              "Type": "Codec"
+                            },
+                            "SourceType": "Data",
+                            "SourceId": 1030412195,
+                            "CacheId": 1621064261,
+                            "InMemoryMediaSize": 9767,
+                            "BankSourceFlags": "IsLanguageSpecific",
+                            "HasPluginParams": false
+                          },
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "DirectParentId": 73126854,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": 0,
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "None",
+                              "AuxIds": [],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 0,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          }
+                        }
+                      },
+                      {
+                        "Type": "RandomSequenceContainer",
+                        "Id": "73126854",
+                        "Data": {
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "DirectParentId": 327720745,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [
+                                {
+                                  "Id": 0,
+                                  "Value": -7.0
+                                }
+                              ],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": 0,
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "None",
+                              "AuxIds": [],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 0,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          },
+                          "LoopCount": 1,
+                          "LoopModMin": 0,
+                          "LoopModMax": 0,
+                          "TransitionTime": 1000.0,
+                          "TransitionTimeModMin": 0.0,
+                          "TransitionTimeModMax": 0.0,
+                          "AvoidRepeatCount": 2,
+                          "TransitionMode": "Disabled",
+                          "RandomMode": "Normal",
+                          "Mode": "Random",
+                          "PlaylistFlags": "ResetPlayListAtEachPlay, IsGlobal",
+                          "ChildIds": [
+                            123633516,
+                            332128205,
+                            776429164,
+                            795465436
+                          ],
+                          "Playlist": [
+                            {
+                              "PlayId": 123633516,
+                              "Weight": 50000
+                            },
+                            {
+                              "PlayId": 776429164,
+                              "Weight": 50000
+                            },
+                            {
+                              "PlayId": 795465436,
+                              "Weight": 50000
+                            },
+                            {
+                              "PlayId": 332128205,
+                              "Weight": 50000
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "Type": "ActorMixer",
+                        "Id": "327720745",
+                        "Data": {
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "OverrideBusId": 4068320719,
+                            "DirectParentId": 998586146,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [
+                                {
+                                  "Id": 0,
+                                  "Value": 2.0
+                                },
+                                {
+                                  "Id": 8,
+                                  "Value": -10.0
+                                },
+                                {
+                                  "Id": 42,
+                                  "Value": 50.0
+                                },
+                                {
+                                  "Id": 75,
+                                  "Value": 7.1473445E-16
+                                }
+                              ],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": "PositioningInfoOverrideParent, HasListenerRelativeRouting",
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "HasAux",
+                              "AuxIds": [
+                                2658338523,
+                                0,
+                                0,
+                                0
+                              ],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 0,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          },
+                          "ChildIds": [
+                            73126854
+                          ]
+                        }
+                      },
+                      {
+                        "Type": "ActorMixer",
+                        "Id": "998586146",
+                        "Data": {
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "DirectParentId": 1072150858,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [
+                                {
+                                  "Id": 6,
+                                  "Value": 80.0
+                                },
+                                {
+                                  "Id": 8,
+                                  "Value": -12.0
+                                }
+                              ],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": 0,
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "OverridePriority, HasAux",
+                              "AuxIds": [
+                                2658338523,
+                                0,
+                                0,
+                                0
+                              ],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 2,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          },
+                          "ChildIds": [
+                            327720745
+                          ]
+                        }
+                      },
+                      {
+                        "Type": "ActorMixer",
+                        "Id": "1072150858",
+                        "Data": {
+                          "BaseParams": {
+                            "OverrideFx": false,
+                            "FxParams": {
+                              "BypassAll": false,
+                              "Effects": []
+                            },
+                            "OverrideParentMetadataFlag": false,
+                            "FxChunks": [],
+                            "OverrideAttachmentParams": false,
+                            "OverrideBusId": 2779262132,
+                            "Priority": false,
+                            "PriorityOverrideParent": false,
+                            "PriorityApplyDistFactor": false,
+                            "DistOffset": 0,
+                            "MidiBehaviorFlags": "None",
+                            "PropBundle": {
+                              "Props": [
+                                {
+                                  "Id": 0,
+                                  "Value": -6.0
+                                },
+                                {
+                                  "Id": 6,
+                                  "Value": 80.0
+                                },
+                                {
+                                  "Id": 8,
+                                  "Value": -12.0
+                                },
+                                {
+                                  "Id": 41,
+                                  "Value": 100.0
+                                }
+                              ],
+                              "PropRanges": []
+                            },
+                            "PositioningParams": {
+                              "BitsPositioning": "PositioningInfoOverrideParent, HasListenerRelativeRouting",
+                              "PathMode": "StepSequence",
+                              "IsLooping": false,
+                              "TransitionTime": 0,
+                              "Vertices": [],
+                              "PlaylistItems": [],
+                              "PlaylistRanges": []
+                            },
+                            "AuxParams": {
+                              "OverrideGameAuxSends": false,
+                              "UseGameAuxSends": false,
+                              "OverrideUserAuxSends": false,
+                              "AuxParams": "OverridePriority, HasAux",
+                              "AuxIds": [
+                                2658338523,
+                                0,
+                                0,
+                                0
+                              ],
+                              "ReflectionsAuxBus": 0
+                            },
+                            "AdvSettingsParams": {
+                              "AdvSettingsFlags": "None",
+                              "VirtualQueueBehavior": "FromElapsedTime",
+                              "MaxNumInstance": 0,
+                              "IsGlobalLimit": false,
+                              "BelowThresholdBehavior": 2,
+                              "HdrEnvelopeFlags": "None"
+                            },
+                            "VirtualQueueBehavior": "FromBeginning",
+                            "MaxNumInstance": 0,
+                            "BelowThresholdBehavior": "ContinueToPlay",
+                            "HdrEnvelopeFlags": "None",
+                            "StateGroups": [],
+                            "RtpcList": []
+                          },
+                          "ChildIds": [
+                            998586146
+                          ]
+                        }
+                      },
+                      {
+                        "Type": "EventAction",
+                        "Id": "332297903",
+                        "Data": {
+                          "EventActionScope": "GameObjectId",
+                          "EventActionType": "Play",
+                          "ReferencedId": 73126854,
+                          "IsBus": false,
+                          "PropBundle": {
+                            "Props": [
+                              {
+                                "Id": 60,
+                                "Value": 80.0
+                              }
+                            ],
+                            "PropRanges": []
+                          },
+                          "ActionData": {
+                            "ActionParams": {
+                              "TTime": 0,
+                              "TTimeMin": 0,
+                              "TTimeMax": 0,
+                              "FadeCurve": "Linear"
+                            },
+                            "BankId": 2004374558,
+                            "BankType": "Event"
+                          }
+                        }
+                      },
+                      {
+                        "Type": "Event",
+                        "Id": "2004374558",
+                        "Data": {
+                          "EventActionIds": [
+                            332297903
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 611262816,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_Burp_Short_4.wav",
+                "PackagedFile": {
+                  "Hash": 2295053388,
+                  "bStreaming": false,
+                  "BulkData": {
+                    "IsWemFile": true
+                  }
+                }
+              },
+              {
+                "MediaId": 671118115,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_Burp_Short_1.wav",
+                "PackagedFile": {
+                  "Hash": 3659128393,
+                  "bStreaming": false,
+                  "BulkData": {
+                    "IsWemFile": true
+                  }
+                }
+              },
+              {
+                "MediaId": 1011891016,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_Burp_Short_2.wav",
+                "PackagedFile": {
+                  "Hash": 532965875,
+                  "bStreaming": false,
+                  "BulkData": {
+                    "IsWemFile": true
+                  }
+                }
+              },
+              {
+                "MediaId": 1030412195,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_Burp_Short_3.wav",
+                "PackagedFile": {
+                  "Hash": 82012718,
+                  "bStreaming": false,
+                  "BulkData": {
+                    "IsWemFile": true
+                  }
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_Burp_Short"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_Burp_Short",
+      "EventId": 2004374558
+    },
+    "MaximumDuration": 0.6333542,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

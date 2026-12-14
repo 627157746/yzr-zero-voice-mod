@@ -1,0 +1,321 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_Vo_Hun_Attack_Short",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_Vo_Hun_Attack_Short",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 47572535,
+            "SoundBanks": [
+              {
+                "SoundBankId": 47572535,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_Vo_Hun_Attack_Short",
+                "PackagedFile": {
+                  "Hash": 2695589951,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 28832546,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_11.wav",
+                "PackagedFile": {
+                  "Hash": 3821055830,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 142413787,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_02.wav",
+                "PackagedFile": {
+                  "Hash": 2952920307,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 294280267,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_15.wav",
+                "PackagedFile": {
+                  "Hash": 3596134599,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 316566829,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_10.wav",
+                "PackagedFile": {
+                  "Hash": 970624125,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 375992003,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_01.wav",
+                "PackagedFile": {
+                  "Hash": 3516600519,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 393595859,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_12.wav",
+                "PackagedFile": {
+                  "Hash": 1393475367,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 605548679,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_16.wav",
+                "PackagedFile": {
+                  "Hash": 772985948,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 607696136,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_13.wav",
+                "PackagedFile": {
+                  "Hash": 657907526,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 782501612,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_03.wav",
+                "PackagedFile": {
+                  "Hash": 1886343038,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_Vo_Hun_Attack_Short"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 47572535,
+            "SoundBanks": [
+              {
+                "SoundBankId": 47572535,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_Vo_Hun_Attack_Short",
+                "PackagedFile": {
+                  "Hash": 3068821505,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 18523076,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 198285991,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 132958250,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_12_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 3422325270,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 276599091,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_10_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 3758248060,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 388687075,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_03_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1051275994,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 618510365,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_13_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 389739218,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 645757414,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_02_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1786201648,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 708366486,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_11_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 3608782726,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 725902363,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_16_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1704274155,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 936188651,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_15_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1379470748,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_Vo_Hun_Attack_Short"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_Vo_Hun_Attack_Short",
+      "EventId": 47572535
+    },
+    "MaximumDuration": 0.18754166,
+    "MinimumDuration": 0.133,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

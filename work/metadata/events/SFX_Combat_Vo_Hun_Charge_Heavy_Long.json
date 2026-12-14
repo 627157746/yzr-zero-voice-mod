@@ -1,0 +1,139 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_Vo_Hun_Charge_Heavy_Long",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_Vo_Hun_Charge_Heavy_Long",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 3843837961,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3843837961,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_Charge_Heavy_Long",
+                "PackagedFile": {
+                  "Hash": 2559702830,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 151592206,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Heavy_Long_01.wav",
+                "PackagedFile": {
+                  "Hash": 688913673,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 159549112,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Heavy_Long_02.wav",
+                "PackagedFile": {
+                  "Hash": 1374395730,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_Charge_Heavy_Long"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 3843837961,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3843837961,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_Charge_Heavy_Long",
+                "PackagedFile": {
+                  "Hash": 935845767,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 653374179,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Heavy_Long_01_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 4029764300,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1067243971,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Heavy_Long_02_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 1305814205,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_Charge_Heavy_Long"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_Charge_Heavy_Long",
+      "EventId": 3843837961
+    },
+    "MaximumDuration": 1.340875,
+    "MinimumDuration": 0.83795834,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

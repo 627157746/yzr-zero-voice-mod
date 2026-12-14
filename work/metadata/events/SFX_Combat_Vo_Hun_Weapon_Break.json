@@ -1,0 +1,139 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_Vo_Hun_Weapon_Break",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_Vo_Hun_Weapon_Break",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 2842185792,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2842185792,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_Weapon_Break",
+                "PackagedFile": {
+                  "Hash": 13434124,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 802093157,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Weapon_Break_01.wav",
+                "PackagedFile": {
+                  "Hash": 4259750650,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 858342462,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Weapon_Break_02.wav",
+                "PackagedFile": {
+                  "Hash": 611087618,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_Weapon_Break"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2842185792,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2842185792,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_Weapon_Break",
+                "PackagedFile": {
+                  "Hash": 378342706,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 174368385,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Weapon_Break_01_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 2576825575,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 992327302,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Weapon_Break_02_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 3143733140,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_Weapon_Break"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_Weapon_Break",
+      "EventId": 2842185792
+    },
+    "MaximumDuration": 3.887771,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

@@ -1,0 +1,373 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_Vo_Hun_Charge_Release_Heavy",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_Vo_Hun_Charge_Release_Heavy",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 2768159370,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2768159370,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_Charge_Release_Heavy",
+                "PackagedFile": {
+                  "Hash": 2880980117,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 136517294,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_04.wav",
+                "PackagedFile": {
+                  "Hash": 2235569771,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 260132889,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_03.wav",
+                "PackagedFile": {
+                  "Hash": 1105742420,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 466683565,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_09.wav",
+                "PackagedFile": {
+                  "Hash": 207746955,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 510681087,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_05.wav",
+                "PackagedFile": {
+                  "Hash": 307719952,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 574287138,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_11.wav",
+                "PackagedFile": {
+                  "Hash": 410628886,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 818895275,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_06.wav",
+                "PackagedFile": {
+                  "Hash": 1725405494,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 851143029,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_07.wav",
+                "PackagedFile": {
+                  "Hash": 2536009920,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 852598903,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_02.wav",
+                "PackagedFile": {
+                  "Hash": 441735899,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 856277877,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_01.wav",
+                "PackagedFile": {
+                  "Hash": 3417050287,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 863640297,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_10.wav",
+                "PackagedFile": {
+                  "Hash": 3326176073,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1005917387,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_08.wav",
+                "PackagedFile": {
+                  "Hash": 602758437,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_Charge_Release_Heavy"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2768159370,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2768159370,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_Charge_Release_Heavy",
+                "PackagedFile": {
+                  "Hash": 1981012,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 45333537,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_01_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 661362753,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 52409274,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_11_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 3262451983,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 134395050,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_05_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 1046934780,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 221768764,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_03_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 1391488849,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 313337245,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_08_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 87276480,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 445923373,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_06_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 2701320314,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 816286975,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_02_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 1447931147,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 822988030,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_10_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 3179199940,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 831908923,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_09_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 1153267158,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 892539488,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_07_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 2784233443,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 933208034,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Charge_Release_Heavy_04_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 591822268,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_Charge_Release_Heavy"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_Charge_Release_Heavy",
+      "EventId": 2768159370
+    },
+    "MaximumDuration": 0.60552084,
+    "MinimumDuration": 0.29472917,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

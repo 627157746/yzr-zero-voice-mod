@@ -1,0 +1,295 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_VO_Hun_BiQi_02_Long",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_VO_Hun_BiQi_02_Long",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 3170668515,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3170668515,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_BiQi_02_Long",
+                "PackagedFile": {
+                  "Hash": 2765300034,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 53283365,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_12.wav",
+                "PackagedFile": {
+                  "Hash": 3859711264,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 418654667,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_Short_03.wav",
+                "PackagedFile": {
+                  "Hash": 839994150,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 470129897,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_Short_02.wav",
+                "PackagedFile": {
+                  "Hash": 1264007144,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 587562597,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_Short_01.wav",
+                "PackagedFile": {
+                  "Hash": 3800612141,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 677376513,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_11.wav",
+                "PackagedFile": {
+                  "Hash": 3958600132,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 950789364,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_Short_06.wav",
+                "PackagedFile": {
+                  "Hash": 4244715237,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 980729495,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_Short_04.wav",
+                "PackagedFile": {
+                  "Hash": 168023195,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1026166511,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_Short_05.wav",
+                "PackagedFile": {
+                  "Hash": 3394870450,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_BiQi_02_Long"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 3170668515,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3170668515,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_BiQi_02_Long",
+                "PackagedFile": {
+                  "Hash": 2995966332,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 55462450,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_11_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 882461074,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 229800385,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_Short_06_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 2300957813,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 300535831,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_Short_05_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1332941217,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 352003858,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_Short_04_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 327854520,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 399339610,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_Short_02_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 2895768711,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 420713550,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_12_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1307094501,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 443205221,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_Short_03_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 894735343,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 746824525,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_Short_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 2587081055,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_BiQi_02_Long"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_BiQi_02_Long",
+      "EventId": 3170668515
+    },
+    "MaximumDuration": 0.5004375,
+    "MinimumDuration": 0.14533333,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

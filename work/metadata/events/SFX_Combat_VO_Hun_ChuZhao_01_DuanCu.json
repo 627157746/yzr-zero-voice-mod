@@ -1,0 +1,347 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_VO_Hun_ChuZhao_01_DuanCu",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_VO_Hun_ChuZhao_01_DuanCu",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 4266354877,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4266354877,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_ChuZhao_01_DuanCu",
+                "PackagedFile": {
+                  "Hash": 2356660185,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 15243177,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_72.wav",
+                "PackagedFile": {
+                  "Hash": 1971158939,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 55374554,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_DuanCu_02.wav",
+                "PackagedFile": {
+                  "Hash": 628952279,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 58385144,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_74.wav",
+                "PackagedFile": {
+                  "Hash": 3785033659,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 159384972,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_71.wav",
+                "PackagedFile": {
+                  "Hash": 200249425,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 382951373,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_DuanCu_01.wav",
+                "PackagedFile": {
+                  "Hash": 1539388761,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 495264524,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_73.wav",
+                "PackagedFile": {
+                  "Hash": 3807040411,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 545536546,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_76.wav",
+                "PackagedFile": {
+                  "Hash": 1406152335,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 588482626,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_75.wav",
+                "PackagedFile": {
+                  "Hash": 3903462337,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 870518923,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_DuanCu_03.wav",
+                "PackagedFile": {
+                  "Hash": 949476813,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1020017718,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_ShouShang_01.wav",
+                "PackagedFile": {
+                  "Hash": 1554613418,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_ChuZhao_01_DuanCu"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 4266354877,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4266354877,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_ChuZhao_01_DuanCu",
+                "PackagedFile": {
+                  "Hash": 589426544,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 275052405,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_DuanCu_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 190685451,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 463461400,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_73_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 3059713506,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 529927797,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_ShouShang_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 288785584,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 578074453,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_DuanCu_03_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1721504961,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 601778920,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_74_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 2566621635,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 640488244,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_76_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1906192880,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 764733963,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_71_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1756246997,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 810711269,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_75_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 3913097278,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 829222815,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_DuanCu_02_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 343142900,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1066339383,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_Vo_Hun_BiQi_01_DuanCu_72_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 3417929837,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_ChuZhao_01_DuanCu"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_ChuZhao_01_DuanCu",
+      "EventId": 4266354877
+    },
+    "MaximumDuration": 1.423875,
+    "MinimumDuration": 0.133,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

@@ -1,0 +1,165 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_VO_Hun_JinGu_Pre",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_VO_Hun_JinGu_Pre",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 3829810929,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3829810929,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_JinGu_Pre",
+                "PackagedFile": {
+                  "Hash": 1726894020,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 273634619,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_JinGu_Pre_03.wav",
+                "PackagedFile": {
+                  "Hash": 243712367,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 327584193,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_JinGu_Pre_02.wav",
+                "PackagedFile": {
+                  "Hash": 1226552276,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 656909962,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_JinGu_Pre_01.wav",
+                "PackagedFile": {
+                  "Hash": 3552004696,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_JinGu_Pre"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 3829810929,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3829810929,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_JinGu_Pre",
+                "PackagedFile": {
+                  "Hash": 761931565,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 796876482,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_JinGu_Pre_03_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1064966582,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 832904083,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_JinGu_Pre_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 378556632,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1070060560,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Int_Hun_Battle_JinGu_Pre_02_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1902283233,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_JinGu_Pre"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_JinGu_Pre",
+      "EventId": 3829810929
+    },
+    "MaximumDuration": 0.58725625,
+    "MinimumDuration": 0.2636508,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

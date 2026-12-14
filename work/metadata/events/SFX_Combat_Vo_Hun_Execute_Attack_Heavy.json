@@ -1,0 +1,243 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_Vo_Hun_Execute_Attack_Heavy",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_Vo_Hun_Execute_Attack_Heavy",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 4272456752,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4272456752,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_Execute_Attack_Heavy",
+                "PackagedFile": {
+                  "Hash": 4093431880,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 146604281,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Execute_Attack_Heavy_04.wav",
+                "PackagedFile": {
+                  "Hash": 1164994080,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 480022549,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Execute_Attack_Heavy_05.wav",
+                "PackagedFile": {
+                  "Hash": 2869930455,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 684636192,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Execute_Attack_Heavy_01.wav",
+                "PackagedFile": {
+                  "Hash": 1618447803,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 706696734,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Execute_Attack_Heavy_03.wav",
+                "PackagedFile": {
+                  "Hash": 2744988493,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 767891606,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Execute_Attack_Heavy_02.wav",
+                "PackagedFile": {
+                  "Hash": 14416240,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 914114657,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Execute_Attack_Heavy_06.wav",
+                "PackagedFile": {
+                  "Hash": 2533718809,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_Execute_Attack_Heavy"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 4272456752,
+            "SoundBanks": [
+              {
+                "SoundBankId": 4272456752,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_Execute_Attack_Heavy",
+                "PackagedFile": {
+                  "Hash": 1482337929,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 132226985,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Execute_Attack_Heavy_06_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 3472365195,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 329498765,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Execute_Attack_Heavy_01_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 1965166267,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 421948367,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Execute_Attack_Heavy_05_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 4083477789,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 577665566,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Execute_Attack_Heavy_03_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 3694830348,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 598574794,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Execute_Attack_Heavy_04_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 339890601,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 925640124,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Execute_Attack_Heavy_02_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 1526736503,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_Execute_Attack_Heavy"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_Execute_Attack_Heavy",
+      "EventId": 4272456752
+    },
+    "MaximumDuration": 0.3920625,
+    "MinimumDuration": 0.25758332,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

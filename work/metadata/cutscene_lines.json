@@ -1,0 +1,2350 @@
+{
+ "note": "过场动画对白轨（DxStem）里魂的台词：每个 block 是一段要替换的时间窗口（秒，按该 DxStem 全部切片顺序拼接后的时间轴）。start/end=原句，next_start=下一句开始，prev_end=上一句结束。由 tools/build_cutscene_voice.py 读取。",
+ "lines": [
+  {
+   "key": "Dlg_FJZL_ZY_Hun_2",
+   "stem": "Vo_Plot_Seq039_DxStem_714",
+   "zh": "你也是虚空大人麾下的工匠吗？",
+   "ja": "あんたも虚空様に使える職人なの？"
+  },
+  {
+   "key": "Dlg_FJZL_ZY_Hun_3",
+   "stem": "Vo_Plot_Seq039_DxStem_714",
+   "zh": "是炼邪的妹妹？",
+   "ja": "煉邪の妹か？"
+  },
+  {
+   "key": "Dlg_JMKD_JianOu2_Hun_2",
+   "stem": "Vo_Plot_Seq081-2-2_DxStem_714_Ch_260730",
+   "zh": "白山派掌门，毕桃桃……我们多年前曾有一面之缘。",
+   "ja": "白山派の門主、畢桃桃……何年も前に、一度、お会いしました。"
+  },
+  {
+   "key": "Dlg_LJC_MXK2_Hun_1",
+   "stem": "Vo_Plot_Seq046_DxStem_714_ver261019",
+   "zh": "你的武功果然今非昔比！已有义父的风采！",
+   "ja": "その身のこなし、まさに見違えたな！　すでに義父上の面影がある！"
+  },
+  {
+   "key": "Dlg_LJC_MXK2_Hun_3",
+   "stem": "Vo_Plot_Seq046_DxStem_714_ver261019",
+   "zh": "在此领教！",
+   "ja": "心得た！"
+  },
+  {
+   "key": "Dlg_LJC_MXK3_Hun_2",
+   "stem": "Vo_Plot_Seq047_DxStem_714_ver261010",
+   "zh": "不出三年，你的武功必在我之上。",
+   "ja": "あと三年もすれば、君の実力は俺を追い越すだろう。"
+  },
+  {
+   "key": "Dlg_LJC_MXK3_Hun_7",
+   "stem": "Vo_Plot_Seq047_DxStem_714_ver261010",
+   "zh": "（如果你知道了真相，想必会贸然行动吧。）",
+   "ja": "（もし真実を知れば、君はきっと向こう見ずに行動するだろう。）"
+  },
+  {
+   "key": "Dlg_LJC_MXK3_Hun_8",
+   "stem": "Vo_Plot_Seq047_DxStem_714_ver261010",
+   "zh": "（这样“他”绝对不会放过你！）",
+   "ja": "（そうなれば、「彼」は絶対に君を見逃さない。）"
+  },
+  {
+   "key": "Dlg_LJC_MXK3_Hun_9",
+   "stem": "Vo_Plot_Seq047_DxStem_714_ver261010",
+   "zh": "（而且，我也没有三年了……）",
+   "ja": "（それに……俺にはもう、三年も時間がない。）"
+  },
+  {
+   "key": "Dlg_LJC_MXK_Hun_5",
+   "stem": "Vo_Plot_Seq045_DxStem_714_ver261023",
+   "zh": "……想必你心里对义父的死有疑问？",
+   "ja": "……義父上の死に疑問を抱いているのだろう？"
+  },
+  {
+   "key": "Dlg_LJC_MXK_Hun_8",
+   "stem": "Vo_Plot_Seq045_DxStem_714_ver261023",
+   "zh": "我不能说。",
+   "ja": "それは言えない。"
+  },
+  {
+   "key": "Dlg_LJC_MXK_Hun_10",
+   "stem": "Vo_Plot_Seq045_DxStem_714_ver261023",
+   "zh": "没错。",
+   "ja": "そうだ。"
+  },
+  {
+   "key": "Dlg_Prologue01_PangZhen_Hun_1",
+   "stem": "Vo_Plot_Seq001-2+001-2b_DxStem_714_ver260930-1",
+   "zh": "下一招，一切就结束了。",
+   "ja": "これで、終わりだ"
+  },
+  {
+   "key": "Dlg_ZDDY_ChangHong1_Hun_2",
+   "stem": "Vo_Plot_Seq106_DxStem_714_261018",
+   "zh": "如果不是在这种地方会更好。",
+   "ja": "こんな場所でなければ、よりいいけど。"
+  },
+  {
+   "key": "Dlg_ZDDY_ChangHong1_Hun_5",
+   "stem": "Vo_Plot_Seq106_DxStem_714_261018",
+   "zh": "义父的死，我并不想多说。",
+   "ja": "義父上の死については、あまり語りたくはない。"
+  },
+  {
+   "key": "Dlg_ZDDY_ChangHong1_Hun_4",
+   "stem": "Vo_Plot_Seq106_DxStem_714_261018",
+   "zh": "我并不想让你为难。",
+   "ja": "おまえを困らせたいわけじゃない。"
+  },
+  {
+   "key": "Dlg_ZDDY_ChangHong1_Hun_9",
+   "stem": "Vo_Plot_Seq106_DxStem_714_261018",
+   "zh": "不，只不过是因为我快死了。而你们都还有大把时光。",
+   "ja": "いや……俺は、もう長くない。\nお前たちには、まだまだ時間がある。"
+  },
+  {
+   "key": "Dlg_ZDDY_ChangHong2_Hun_2",
+   "stem": "Vo_Plot_Seq107_DxStem_714_261018",
+   "zh": "长鸿兄的枪骑之法，领教了！",
+   "ja": "長鴻兄、その騎槍の技、受けて立とう！"
+  },
+  {
+   "key": "Dlg_ZDDY_ChangHong3_Hun_1",
+   "stem": "Vo_Plot_Seq108_DxStem_714_261018",
+   "zh": "你尚未使出全力。",
+   "ja": "まだ、全力を出していないな。"
+  },
+  {
+   "key": "Dlg_ZDDY_ChangHong3_Hun_3",
+   "stem": "Vo_Plot_Seq108_DxStem_714_261018",
+   "zh": "我知道你的苦衷。嫂子和小红梅还好吧？",
+   "ja": "おまえの事情は、わかっている。奥方と小紅梅は、元気か？"
+  },
+  {
+   "key": "Dlg_ZuZi_Conference3_Hun_3",
+   "stem": "Vo_Plot_Seqs017_DxStem_714_Ch_261016",
+   "zh": "那一层练不练成，世间都已无敌手了。",
+   "ja": "そこまで極めようが極めまいが、すでに、この世に敵う者はいないだろうに。"
+  },
+  {
+   "key": "Dlg_FXSD_MuXiaoKui_Hun_20",
+   "stem": "SFX_Video_Seq134_DxStem_714_260928",
+   "zh": "以后，要靠你了。",
+   "ja": "この先は、頼んだぞ。"
+  },
+  {
+   "key": "Dlg_FXSD_MuXiaoKui_Hun_21",
+   "stem": "SFX_Video_Seq134_DxStem_714_260928",
+   "zh": "我知道“组织”中尚有不少赤胆忠心之人，他们会帮你完成你想做的事情的。",
+   "ja": "「組織」には、まだ真心と忠義を持つ者が大勢いる。お前の志を、きっと支えてくれる。"
+  },
+  {
+   "key": "Dlg_2DAnimation3_Hun_0",
+   "stem": "Vo_Plot_G02_DxStem_714_Ch_261017",
+   "zh": "在清苦寂寥的“组织”生活中，少主是唯一的亮色。",
+   "ja": "清貧で寂寥とした「組織」の生活の中で、姫君は唯一の光だった。"
+  },
+  {
+   "key": "Dlg_2DAnimation3_Hun_9",
+   "stem": "Vo_Plot_G02_DxStem_714_Ch_261017",
+   "zh": "我以后一定都会全力与你比试，如何？",
+   "ja": "これから、君との手合わせは必ず全力を尽くす。いいか？"
+  },
+  {
+   "key": "Dlg_2DAnimation1_Hun_2",
+   "stem": "Vo_Plot_G03_DxStem_714_261005",
+   "zh": "在这个世上漫无目的地活着……",
+   "ja": "この世界を、ただ目的もなく生きながらえていた……"
+  },
+  {
+   "key": "Dlg_2DAnimation1_Hun_8",
+   "stem": "Vo_Plot_G03_DxStem_714_261005",
+   "zh": "你放开他！",
+   "ja": "そいつを放せ！"
+  },
+  {
+   "key": "Dlg_Prologue02_ZhuLin3_Hun_3",
+   "stem": "Vo_Plot_Seq003_DxStem_714",
+   "zh": "我二人整日研习这些平凡技艺，除了闲暇时给小少主做个陪练，还有何用？",
+   "ja": "来る日も来る日も平凡な技の勉強ばかり。こんなの、暇つぶしに姫君の練習相手になる以外の役に立つか？"
+  },
+  {
+   "key": "Dlg_Prologue02_ZhuLin3_Hun_2",
+   "stem": "Vo_Plot_Seq003_DxStem_714",
+   "zh": "哎？义父还没回来？",
+   "ja": "そういや、義父上がまだ帰ってこないのか？"
+  },
+  {
+   "key": "Dlg_XG_LieFeng2_Hun_1",
+   "stem": "Vo_Plot_Seq003_DxStem_714",
+   "zh": "（裂缝消失了……）",
+   "ja": "（裂け目が消えた……）"
+  },
+  {
+   "key": "Dlg_Prologue02_ZhuLin3_Hun_7",
+   "stem": "Vo_Plot_Seq003_DxStem_714",
+   "zh": "啊？竟有这等事……义父看来是闲不下来了。",
+   "ja": "へぇ？　そんなことがあったのか…義父上が戻ってこれないのも頷けるな。"
+  },
+  {
+   "key": "Dlg_Prologue02_ZhuLin3_Hun_8",
+   "stem": "Vo_Plot_Seq003_DxStem_714",
+   "zh": "唉……我二人何时方能修得绝顶武艺，为义父与“组织”分忧？",
+   "ja": "はあ…俺たち、いつになったらすごい武芸を修得して、義父上や「組織」のために働けるだろうな？"
+  },
+  {
+   "key": "Dlg_Prologue04_GuanDao_Hun_7",
+   "stem": "Vo_Plot_Seq005-1_DxStem_714_Cn_1101wav",
+   "zh": "嗯……那可曾有人见过镇子周边有类似木偶、傀儡之物？",
+   "ja": "ふむ…町の周辺で、木偶や傀儡のようなものの目撃情報はないか？"
+  },
+  {
+   "key": "Dlg_Prologue04_GuanDao2_Hun_2",
+   "stem": "Vo_Plot_Seq006_DxStem_714_7.1.4 Full Mix",
+   "zh": "此物示出，想必“组织”已留我不得。",
+   "ja": "それがあるということは、「組織」はもう俺を生かす気はないということか。"
+  },
+  {
+   "key": "Dlg_XG_Hun1_Hun_2",
+   "stem": "Vo_Plot_Seq008_DxStem_714",
+   "zh": "（我必须尽快到达庞镇……）",
+   "ja": "（一刻も早く龐鎮に行かなければ……）"
+  },
+  {
+   "key": "Dlg_XG_Hun1_Hun_3",
+   "stem": "Vo_Plot_Seq008_DxStem_714",
+   "zh": "（只要到了那儿，我就能追查到左殇的下落了吧！）",
+   "ja": "（龐鎮に着けば、左殤の手がかりも見つかるはずだ！）"
+  },
+  {
+   "key": "Dlg_XG_YE0_Hun_2",
+   "stem": "Vo_Plot_Seq011_DxStem_714_ver261014",
+   "zh": "没错，你却是从庞镇中逃出来的吗？",
+   "ja": "ああ。お前は龐鎮から逃げてきたのか？"
+  },
+  {
+   "key": "Dlg_XG_YE5_Hun_35",
+   "stem": "Vo_Plot_Seq012_DxStem_714",
+   "zh": "你给的好运，我已经收下了。",
+   "ja": "お前がくれた幸運、確かに受け取った。"
+  },
+  {
+   "key": "Dlg_XG_GJXZ1_Hun_4",
+   "stem": "Vo_Plot_Seq015_DxStem_714",
+   "zh": "你自己没接到命令吗？怎么不向我动手？",
+   "ja": "なぜ構えない？　お前にはその命令が届いていないのか？"
+  },
+  {
+   "key": "Dlg_01-DDSD_LY_Hun_25",
+   "stem": "Vo_Plot_Seq018_Mask_DxStem_CH_714_261022",
+   "zh": "你是何人？",
+   "ja": "あんたは、何者だ？"
+  },
+  {
+   "key": "Dlg_XMJX_XMJX6b_Hun_5",
+   "stem": "Vo_Plot_Seq021_DxStem_714_261011",
+   "zh": "（我几乎已经可以确定……你就是……）",
+   "ja": "（もうほぼ確信できる……お前は……）"
+  },
+  {
+   "key": "Dlg_XMJX_XMJX6b_Hun_6",
+   "stem": "Vo_Plot_Seq021_DxStem_714_261011",
+   "zh": "（可是为何……我无法问出那个最重要的问题？）",
+   "ja": "だが、なぜだ……一番大切な問いを、なぜ俺は口にできない？"
+  },
+  {
+   "key": "Dlg_NLES_LSZZM2_Hun_3",
+   "stem": "Vo_Plot_Seq023_DxStem_714_261018",
+   "zh": "什么？“组织”楔子命令与杀气改造之法合二为一了？！",
+   "ja": "何だと？　「組織」の楔の命令と殺気改造の術が合わさって一つに！？"
+  },
+  {
+   "key": "Dlg_XG_Inanis_Hun_1",
+   "stem": "Vo_Plot_Seq025_DxStem_714_261010",
+   "zh": "虚空大人，好久不见。",
+   "ja": "虚空様、お久しぶりです。"
+  },
+  {
+   "key": "Dlg_XG_Inanis_Hun_2",
+   "stem": "Vo_Plot_Seq025_DxStem_714_261010",
+   "zh": "你还是无法在表武林中行动么？",
+   "ja": "まだ表武林では行動できないのですか？"
+  },
+  {
+   "key": "Dlg_FJZL_MSXZ1_Hun_3",
+   "stem": "Vo_Plot_Seq028_DxStem_714",
+   "zh": "尊驾看起来也颇具风雅，何故被关到此处？",
+   "ja": "お主もなかなか風流な人物のようだが、なぜこんなところに閉じ込められているのだ？"
+  },
+  {
+   "key": "Dlg_FJZL_MSXZ1_Hun_6",
+   "stem": "Vo_Plot_Seq028_DxStem_714",
+   "zh": "哦？进入庞镇的大桥已毁，你知道其他的路吗？",
+   "ja": "ほう？　龐鎮へ通じる大橋は崩れてしまったが、ほかに道を知らないか？"
+  },
+  {
+   "key": "Dlg_FJZL_HSPP_Hun_12",
+   "stem": "Vo_Plot_Seq035_DxStem_714_Ch_260403",
+   "zh": "你早已经被别的东西给控制了，还没意识到吗？",
+   "ja": "お前はとっくに別の何かに支配されているのだ。まだ気づかないのか？"
+  },
+  {
+   "key": "Dlg_LJC_Danghui_Hun_2",
+   "stem": "Vo_Plot_Seq040_DxStem_714",
+   "zh": "我听说你们的师门……在施行着某个禁忌法门。",
+   "ja": "お前たちの一派が……ある禁忌の術を行っていると聞いた。"
+  },
+  {
+   "key": "Dlg_LJC_HPMT_Hun_2",
+   "stem": "Vo_Plot_Seq048_DxStem_714",
+   "zh": "（如果进得庞镇，不知能否找到船老大的船坞？）",
+   "ja": "（龐鎮に入れれば、船頭の船着き場が見つかるだろうか？）"
+  },
+  {
+   "key": "Dlg_2DAnimation3_Hun_11",
+   "stem": "Vo_Plot_Seq049_DxStem_714",
+   "zh": "这次你已经超过我，看来我也不能落后了！",
+   "ja": "今回は君の勝ちだ。俺も後れを取るわけにはいかないな！"
+  },
+  {
+   "key": "Dlg_PZ_HGCDZ_Hun_1",
+   "stem": "Vo_Plot_Seq052_DxStem_714_Ch_260728",
+   "zh": "是他让你干的吗？",
+   "ja": "あいつの命令か？"
+  },
+  {
+   "key": "Dlg_PZ_HGCDZ_Hun_2",
+   "stem": "Vo_Plot_Seq052_DxStem_714_Ch_260728",
+   "zh": "“组织”的楔子命令……应当已禁止你伤害不会武功的平民，为什么……",
+   "ja": "「組織」の楔には、武芸を知らぬ民を傷つけるなと、命じられているはずだ。なぜ……"
+  },
+  {
+   "key": "Dlg_XiMeng_WuShiZunZhu_Hun_2",
+   "stem": "Vo_Plot_Seq064_DxStem_714_Ch_260729",
+   "zh": "多有得罪之处，请前辈多多包涵。",
+   "ja": "数々のご無礼、どうかお許しください。"
+  },
+  {
+   "key": "Dlg_Pangzhen_YEJ1a_Hun_2",
+   "stem": "Vo_Plot_Seq066-1-1_DxStem_714_Ch_260911",
+   "zh": "此物恐怕不是治病的罢。",
+   "ja": "これは、病を治す花ではないだろう。"
+  },
+  {
+   "key": "Dlg_Pangzhen_YEJ1a_Hun_4",
+   "stem": "Vo_Plot_Seq066-1-1_DxStem_714_Ch_260911",
+   "zh": "因为，我恰好还有一朵真的！",
+   "ja": "あいにく、本物をもう一輪、持っていてな！"
+  },
+  {
+   "key": "Dlg_Pangzhen_YEJ1a_Hun_5",
+   "stem": "Vo_Plot_Seq066-1-1_DxStem_714_Ch_260911",
+   "zh": "那孩子虽然遭了你的毒手，但是没有把此事透露给你。",
+   "ja": "あの子は、おまえの手にかかっても、このことだけは明かさなかった。"
+  },
+  {
+   "key": "Dlg_Pangzhen_YEJ2_Hun_2",
+   "stem": "Vo_Plot_Seq066-1-2_DxStem_714_Ch_261010",
+   "zh": "（看起来，这由血肉滋养的奇花，能够将那些被抽离注入人偶中的意识，重新填回人的体内去。）",
+   "ja": "血肉に育まれたこの奇花は、人形に移された意識を、人の体に戻せるようだ。"
+  },
+  {
+   "key": "Dlg_Pangzhen_YEJ2_Hun_3",
+   "stem": "Vo_Plot_Seq066-1-2_DxStem_714_Ch_261010",
+   "zh": "（唉，可惜此花一朵难求，否则那些人偶或许能够重获新生。）",
+   "ja": "……これほど手に入りにくくなければ、あの人形たちも、生まれ変われるかもしれないのに。"
+  },
+  {
+   "key": "Dlg_QSD_RongQiMiShiB_BOSSLeiDang_Hun_2",
+   "stem": "Vo_Plot_Seq123-4_DxStem_714_ver261003",
+   "zh": "你要完全舍弃虎炮，以独臂拳法战斗吗？",
+   "ja": "虎炮を捨て、片腕の拳法だけで戦うつもりか？"
+  },
+  {
+   "key": "Dlg_XiMeng_LeiDang4_Hun_1",
+   "stem": "Vo_Plot_Seq123-5_DxStem_714_ver261003",
+   "zh": "你服用的是真正的七巧玲珑？！",
+   "ja": "飲んだのは、本物の七巧玲瓏だったのか？！"
+  },
+  {
+   "key": "Dlg_XiMeng_LeiDang4_Hun_4",
+   "stem": "Vo_Plot_Seq123-5_DxStem_714_ver261003",
+   "zh": "这样，“组织”就再也压制不了他了……",
+   "ja": "もう「組織」に、奴を抑える力はなくなる……"
+  },
+  {
+   "key": "Dlg_YBZL_GJXZ5_Hun_6",
+   "stem": "Vo_Plot_Seq139_DxStem_714_ver261010",
+   "zh": "已经没有别的办法了吗？",
+   "ja": "ほかに、手はないのか？"
+  },
+  {
+   "key": "Dlg_YBZL_GJXZ5_Hun_11",
+   "stem": "Vo_Plot_Seq139_DxStem_714_ver261010",
+   "zh": "鬼兄，你是世间第一个摆脱了“楔子”之人！",
+   "ja": "兄貴は、この世で初めて「楔」から逃れた人だ！"
+  },
+  {
+   "key": "Dlg_End_CBA_LengTu3_Hun_1",
+   "stem": "Vo_Plot_Seq144_DxStem_714_Ch_261014",
+   "zh": "你小看了这个武林。",
+   "ja": "お前は、この武林を見くびっている。"
+  },
+  {
+   "key": "Dlg_DHSD_ShiFu_MuTianMiao_Hun_2",
+   "stem": "Vo_Plot_Seqs008_DxStem_714_ver261010",
+   "zh": "义……义父！",
+   "ja": "ち……義父上上！"
+  },
+  {
+   "key": "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_5",
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "zh": "这是我自己的战斗。",
+   "ja": "これは俺自身の戦いだ。"
+  },
+  {
+   "key": "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_7",
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "zh": "你有更重要的事情要做！",
+   "ja": "お前にはもっと果たすべき重大な役目があるはずだ！"
+  },
+  {
+   "key": "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_8",
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "zh": "若你此时贸然向他发难，“组织”的未来便会就此断送。",
+   "ja": "今お前がむやみに奴へ襲いかかれば、「組織」の未来はここでついえてしまう。"
+  },
+  {
+   "key": "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_9",
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "zh": "不但你自己会性命不保，还有那些犹豫不决的“组织”元老们，就会被迫与你切割，",
+   "ja": "お前自身の命が奪われるだけでなく、態度を決めかねている「組織」の元老たちも、お前との関係を絶たざるを得なくなる。"
+  },
+  {
+   "key": "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_10",
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "zh": "老冥主给你留下的一切都会灰飞烟灭。",
+   "ja": "先代の冥主がお前に残してくれたすべてが灰燼と帰すのだ。"
+  },
+  {
+   "key": "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_12",
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "zh": "我相信，如果他在世，一定希望你这么做。",
+   "ja": "あの方が存命であれば、そうすることを望むに違いない。"
+  },
+  {
+   "key": "Dlg_ZuZi_Conference3_Hun_5",
+   "stem": "Vo_Plot_Seqs017_DxStem_714_Ch_261016",
+   "zh": "可惜，不知道何时才能再见到义父了。",
+   "ja": "残念だ。次に会えるのは、いつになるかは……"
+  },
+  {
+   "key": "Dlg_ZuZi_Conference3_Hun_10",
+   "stem": "Vo_Plot_Seqs017_DxStem_714_Ch_261016",
+   "zh": "偶尔会梦到置身于一片火海之中，醒来后燥热异常，杀气也汹涌不安。",
+   "ja": "時折、炎の海に身を置いている夢を見る。目覚めても、ひどく体が熱く、殺気もまた、荒々しく騒ぎ立って収まらない。"
+  },
+  {
+   "key": "Dlg_ZuZi_Conference3_Hun_11",
+   "stem": "Vo_Plot_Seqs017_DxStem_714_Ch_261016",
+   "zh": "我还记得义父说的，我必须提防当年断魂崖的那口钟……",
+   "ja": "義父上の言葉は覚えている。かつて断魂崖にあった、あの鐘を警戒せよと……"
+  },
+  {
+   "key": "Dlg_ZuZi_Conference3_Hun_15",
+   "stem": "Vo_Plot_Seqs017_DxStem_714_Ch_261016",
+   "zh": "若真能如此……",
+   "ja": "それが叶うのなら……"
+  },
+  {
+   "key": "Dlg_XiMeng_DaMo_Hun_1",
+   "stem": "Vo_Plot_Seqs021-001_DxStem_714_261015",
+   "zh": "此地杀气弥漫，莫非就是义父所说之地。",
+   "ja": "この地には、殺気が満ちている。もしや、義父上の言っていた場所なのか。"
+  },
+  {
+   "key": "Dlg_DHSD_ShiFu_ZuoShang_Hun_8",
+   "stem": "Vo_Plot_Seqs021_DxStem_714_Ch_260703",
+   "zh": "一切……都是你的阴谋！",
+   "ja": "何もかも……お前の企みだったのか！"
+  },
+  {
+   "key": "Dlg_XiMeng_FenShen1_Hun_23",
+   "stem": "Vo_Plot_Seqs032_DxStem_714",
+   "zh": "你身后那具人偶……",
+   "ja": "お前の後ろにある、その人形は……"
+  },
+  {
+   "key": "Dlg_XG_ZhuiMing_Hun_2",
+   "stem": "Vo_Plot_ZhuiMing04_DxStem_714_260914",
+   "zh": "这些正道弟子……是你杀的？",
+   "ja": "この正道の弟子たちは……お前が殺したのか？"
+  },
+  {
+   "key": "Dlg_YBZL_GJXZ5_Hun_12",
+   "stem": "Vo_Plot_Seq139_DxStem_714_ver261010",
+   "zh": "你是个大英雄啊。",
+   "ja": "立派な英雄だよ。"
+  },
+  {
+   "key": "Dlg_2DAnimation1_Hun_10",
+   "stem": "Vo_Plot_G03_DxStem_714_261005",
+   "zh": "真疼啊。",
+   "ja": "痛ってぇ……"
+  },
+  {
+   "key": "Dlg_2DAnimation1_Hun_12",
+   "stem": "Vo_Plot_G03_DxStem_714_261005",
+   "zh": "那老鬼号称仙风剑客……竟也......",
+   "ja": "あのジジイ、仙風の剣客なんて呼ばれてたのに……まさか、あんな……"
+  },
+  {
+   "key": "Dlg_2DAnimation1_Hun_16",
+   "stem": "Vo_Plot_G03_DxStem_714_261005",
+   "zh": "就凭咱们……仙风剑客那等武学修为，怕也是此生无望吧……",
+   "ja": "でも俺たちじゃ……仙風の剣客ほどの武術なんて、一生かかったって……"
+  },
+  {
+   "key": "Dlg_Prologue04_GuanDao_Hun_4",
+   "stem": "Vo_Plot_Seq005-1_DxStem_714_Cn_1101wav",
+   "zh": "庞镇……究竟发生了什么？",
+   "ja": "龐鎮で…一体何が起きた？"
+  },
+  {
+   "key": "Dlg_FJZL_Quanchi_Hun_9",
+   "stem": "Vo_Plot_Seq031_DxStem_714",
+   "zh": "龙体改造……与“组织”有所牵连吗？",
+   "ja": "龍体改造は……「組織」と何か関係があるのか？"
+  },
+  {
+   "key": "Dlg_YBZL_GJXZ5_Hun_2",
+   "stem": "Vo_Plot_Seq139_DxStem_714_ver261010",
+   "zh": "鬼兄……让我替你止血。",
+   "ja": "兄貴……血を止めよう。"
+  },
+  {
+   "key": "Dlg_2DAnimation3_Hun_8",
+   "stem": "Vo_Plot_G02_DxStem_714_Ch_261017",
+   "zh": "来，我们再比一场。 我一定全力以赴。",
+   "ja": "さあ、もう一勝負しよう。今度は全力で行くぞ。"
+  },
+  {
+   "key": "Dlg_FJZL_Inanis_Hun_8",
+   "stem": "Vo_Plot_Seq032_DxStem_714_Ch_261008",
+   "zh": "我必当尽力。",
+   "ja": "約束しよう。"
+  },
+  {
+   "key": "Dlg_Prologue03_QiaoTou2_Hun_1",
+   "stem": "Vo_Plot_Seq001-1_DxStem_714_261001_7.1.4 Full Mix",
+   "zh": "下一招，一切就结束了。",
+   "ja": "これで、終わりだ"
+  },
+  {
+   "key": "Dlg_01-DDSD_LY_Hun_4",
+   "stem": "Vo_Plot_G03_DxStem_714_261005",
+   "zh": "不错。",
+   "ja": "そうだ。"
+  },
+  {
+   "key": "Dlg_MGUZX_HXMM_ZhiGaoZhe_Hun_1",
+   "stem": "Vo_Plot_Seq128_DxStem_714_Ch_260918",
+   "zh": "（这些“至高者”早已油尽灯枯，但他们的意识已经进入了人偶中，在另一个遥远的地方维持着“裂缝”。）",
+   "ja": "（これらの「至高者」はとうに力尽きている。だが、その意識はすでに人形へと移され、遠く離れた別の場所で「裂け目」を維持し続けている。）"
+  },
+  {
+   "key": "Dlg_MGUZX_HXMM_ZhiGaoZhe_Hun_2",
+   "stem": "Vo_Plot_Seq128_DxStem_714_Ch_260918",
+   "zh": "（只要我将他们的本体摧毁，裂缝就会永远关闭！）",
+   "ja": "（この本体さえ壊せば、裂け目は永遠に閉じる！）"
+  },
+  {
+   "key": "Dlg_ZuZi_Conference3_Hun_7",
+   "stem": "Vo_Plot_Seq124_DxStem_714_Ch_261024",
+   "zh": "这是……",
+   "ja": "これは……"
+  },
+  {
+   "key": "Dlg_End_B_ZuoShang1_Hun_2",
+   "stem": "Vo_Plot_Seqs023_DxStem_714_Ch_2610244",
+   "zh": "还不算晚。",
+   "ja": "まだ、遅くはない。"
+  },
+  {
+   "key": "Dlg_End_B_ZuoShang1_Hun_5",
+   "stem": "Vo_Plot_Seqs023_DxStem_714_Ch_2610244",
+   "zh": "他们失败了，你也会失败的。",
+   "ja": "奴らは失敗した。お前も、そうなる。"
+  },
+  {
+   "key": "Dlg_Prologue01_PangZhen_Hun_4",
+   "stem": "Vo_Plot_Seq001-1_DxStem_714_261001_7.1.4 Full Mix",
+   "zh": "模糊了我双眼的，是雨，还是血？",
+   "ja": "視界を霞ませたのは雨か、それとも血か"
+  },
+  {
+   "key": "Dlg_Prologue02_ZhuLin7_Hun_3",
+   "stem": "Vo_Plot_Seq004_DxStem_714",
+   "zh": "啊啊啊啊啊啊啊啊！",
+   "ja": "うわあああああああッ！"
+  },
+  {
+   "key": "Dlg_Prologue04_GuanDao_Hun_13",
+   "stem": "Vo_Plot_Seq005-1_DxStem_714_Cn_1101wav",
+   "zh": "（关外“囚命”一派的移魂之术，重现江湖了吗？）",
+   "ja": "（関外の「囚命」一派が使う移魂の術が、再び江湖に現れたというのか？）"
+  },
+  {
+   "key": "Dlg_XG_YE5_Hun_39",
+   "stem": "Vo_Plot_Seq012_DxStem_714",
+   "zh": "以后切记，在这江湖中，莫要流泪，要多笑笑。",
+   "ja": "覚えておけ。この江湖では、涙を流すのではなく、もっと笑顔でいろ。"
+  },
+  {
+   "key": "Dlg_NLES_LSZZM3_Hun_2",
+   "stem": "Vo_Plot_Seq024_DxStem_714_260901",
+   "zh": "杀气消散了？",
+   "ja": "殺気が……消えた？"
+  },
+  {
+   "key": "Dlg_FJZL_Quanchi_Hun_1",
+   "stem": "Vo_Plot_Seq030_DxStem_714",
+   "zh": "阁下以深厚定力，压制胸中杀气，却又何苦如此？",
+   "ja": "貴殿は強固な精神力で胸中の殺気を押さえこんでいる。なのに何故このような真似を？"
+  },
+  {
+   "key": "Dlg_FJZL_Quanchi_Hun_3",
+   "stem": "Vo_Plot_Seq030_DxStem_714",
+   "zh": "当年与你交战，感受到你正奋力压制杀气的躁动。",
+   "ja": "貴殿と戦っていた時、貴殿が必死に殺気の暴走を押さえ込んでいるのを感じていた。"
+  },
+  {
+   "key": "Dlg_LJC_HPMT_Hun_1",
+   "stem": "Vo_Plot_Seq048_DxStem_714",
+   "zh": "（看来，组织的秘密停泊点还在。但是湖面如此之大，若要快速穿行，非船老大的那些小玩具不可。）",
+   "ja": "（どうやら組織の秘密の波止場はまだ生きている。だがこの広さ、迅速に移動するには船頭の「おもちゃ」が必要だ。）"
+  },
+  {
+   "key": "Dlg_Pangzhen_YEJ2a_Hun_4",
+   "stem": "Vo_Plot_Seq066-1-3_DxStem_714_261014",
+   "zh": "（方才附身于她躯体上的东西，没能完全掌控她，难道她的意识还有残留？）",
+   "ja": "あの子の体に取り憑いたものは、完全には操れていなかった。まだ、あの子の意識が残っていたのか？"
+  },
+  {
+   "key": "Dlg_JYX_ShiTou2_LeiDang_Hun_2",
+   "stem": "Vo_Plot_Seq071_DxStem_714_260914",
+   "zh": "照猫画虎，只得其形，未得其神，见笑了。",
+   "ja": "見よう見まねだ。形をなぞっただけで、真髄には届かない。笑ってくれ。"
+  },
+  {
+   "key": "Dlg_DDSD_JiShaHuangXingZi_Hun_1",
+   "stem": "Vo_Plot_Seq095_DxStem_714_261007",
+   "zh": "为了所有被你害死的人……",
+   "ja": "お前に、命を奪われた者たちのために……"
+  },
+  {
+   "key": "Dlg_XiMeng_LeiDang4_Hun_3",
+   "stem": "Vo_Plot_Seq123-5_DxStem_714_ver261003",
+   "zh": "冷荼……想借你之手将我除掉，随后你毒发身亡，左殇也永远无法获得煌心。",
+   "ja": "冷荼は……お前に俺を殺させ、その後、お前も毒で死ぬ。そうすれば、左殤は煌心を、永遠に手にできない。"
+  },
+  {
+   "key": "Dlg_FXSD_ShanShenMiao_Hun_1",
+   "stem": "Vo_Plot_Seq135_DxStem_714_Ch_261024",
+   "zh": "（马上就是最后的战斗了……）",
+   "ja": "（いよいよ、最後の戦いか……）"
+  },
+  {
+   "key": "Dlg_XiMeng_DaMo_Hun_2",
+   "stem": "Vo_Plot_Seqs021-001_DxStem_714_261015",
+   "zh": "什么人？",
+   "ja": "何者だ？"
+  },
+  {
+   "key": "Dlg_DHSD_ShiFu_MuTianMiao_Hun_3",
+   "stem": "Vo_Plot_Seqs021_DxStem_714_Ch_260703",
+   "zh": "我……我究竟做了什么？",
+   "ja": "俺は……一体、何をしたんだ？"
+  },
+  {
+   "key": "Dlg_DHSD_ShiFu_MuTianMiao_Hun_4",
+   "stem": "Vo_Plot_Seqs021_DxStem_714_Ch_260703",
+   "zh": "义父，义父！",
+   "ja": "義父上上、義父上上！"
+  },
+  {
+   "key": "Dlg_DHSD_ShiFu_ZuoShang_Hun_4",
+   "stem": "Vo_Plot_Seqs021_DxStem_714_Ch_260703",
+   "zh": "左殇，你……",
+   "ja": "左殤、お前……"
+  },
+  {
+   "key": "Dlg_FJZL_Inanis_Hun_2",
+   "stem": "Vo_Plot_Seq032_DxStem_714_Ch_261008",
+   "zh": "虚空大人过奖了。",
+   "ja": "虚空様、おほめいただき恐縮です。"
+  },
+  {
+   "key": "Dlg_FXSD_YuCong3_Hun_3",
+   "stem": "Vo_Plot_Seqs029_DxStem_714_Ch_261026",
+   "zh": "真是一个可怕的强敌。",
+   "ja": "恐ろしい相手だった。"
+  },
+  {
+   "key": "Dlg_FXSD_YuCong3_Hun_4",
+   "stem": "Vo_Plot_Seqs029_DxStem_714_Ch_261026",
+   "zh": "幸好三位师太无法齐心协力……否则今日凶多吉少。",
+   "ja": "三人の師太の心が、一つにならなかったのが救いだ……でなければ、命はなかった。"
+  },
+  {
+   "key": "Dlg_XG_ZhuiMing_Hun_3",
+   "stem": "Vo_Plot_ZhuiMing04_DxStem_714_260914",
+   "zh": "你已经彻底疯了……",
+   "ja": "完全に狂ってしまったということか……"
+  },
+  {
+   "key": "Dlg_QSD_RongQiMiShiA_YuEr_Hun_3",
+   "stem": "Vo_Plot_Seq123-6_DxStem_714_Ch_261024",
+   "zh": "他……很好。",
+   "ja": "彼は……元気だ。"
+  },
+  {
+   "key": "Dlg_01-DDSD_LY_Hun_22",
+   "stem": "Vo_Plot_Seq_LiuYiZiSha_DxStem_714_260918",
+   "zh": "你……",
+   "ja": "何を……"
+  },
+  {
+   "key": "Dlg_FXSD_ShanShenMiao2_Hun_1",
+   "stem": "Vo_Plot_FXSD_Seq137_HunZiYan",
+   "zh": "（在生命结束之前，把一切都做个了断吧！）",
+   "ja": "（命が尽きる前に、すべてに決着をつけよう！）"
+  },
+  {
+   "key": "Local_HFZ_Seq100_Hun_1",
+   "stem": "Vo_Plot_HFZ_Seq100_HunZiYan",
+   "zh": "是雷当的虎卫。",
+   "ja": "雷当の虎衛だ。"
+  },
+  {
+   "key": "Local_HFZ_Seq100_Hun_2",
+   "stem": "Vo_Plot_HFZ_Seq100_HunZiYan",
+   "zh": "她也知道红房子的秘密了。",
+   "ja": "彼女も紅い屋敷の秘密を知ったか。"
+  },
+  {
+   "key": "Local_XSSL_Seq102_Hun_1",
+   "stem": "Vo_Plot_XSSL_Seq102_HunZiYan",
+   "zh": "此时还无法与此二人正面对抗，尤其是力者。",
+   "ja": "今はまだ、あの二人と正面からは戦えない。特に、力者は。"
+  },
+  {
+   "key": "Dlg_ZDDY_ChangHong3_Hun_7",
+   "stem": "Vo_Plot_XSSL_Seq108_HunZiYan",
+   "zh": "并不像被击败的样子……这是某种“考验”吗？长鸿除了为“组织”效力外，还有什么深意？",
+   "ja": "敗れた者の様子ではない……何かを「試した」のか？　長鴻は、「組織」の命に従うだけでなく、別の思惑があるのか？"
+  },
+  {
+   "key": "Local_XSSL_Seq117_Hun_1",
+   "stem": "Vo_Plot_XSSL_Seq117_HunZiYan",
+   "zh": "若有未竟之事，这也许是最后的时机处理了。",
+   "ja": "思い残したことがあるなら、片付ける好機は今しかないかもしれないわね。"
+  },
+  {
+   "key": "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_3",
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "zh": "有些事情，就算是无心之失，但结果已经无法挽回了。",
+   "ja": "どんな事であれ、たとえ無心の過ちであろうと、招いた結果を覆すことはできぬ。"
+  },
+  {
+   "key": "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_11",
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "zh": "离开这片是非之地，团结那些忠于老冥主的“组织”之人，培养力量，重建一个全新的“组织”。",
+   "ja": "この紛争の地を離れ、先代の冥主に忠誠を誓う「組織」の者たちを束ね、力を蓄えて新たなる「組織」を再興しろ。"
+  },
+  {
+   "key": "Dlg_XG_Inanis_Hun_5",
+   "stem": "Vo_Plot_Seq025_DxStem_714_261010",
+   "zh": "被左殇一剑刺穿，现下由鬼手以“毒心之术”压制。",
+   "ja": "左殤に刺し貫かれ、今は鬼手の「毒心の術」で抑え込んでいます。"
+  },
+  {
+   "key": "Dlg_FJZL_Quanchi_Hun_7",
+   "stem": "Vo_Plot_Seq031_DxStem_714",
+   "zh": "阁下本是拳法达到化境的高手，若不是杀气改造，想必不会落得如此境地。",
+   "ja": "貴殿は本来、拳法を極めた達人だった。殺気改造さえ受けていなければ、このような結末を迎えることもなかったろうに。"
+  },
+  {
+   "key": "Dlg_ZDDY_ChangHong1_Hun_7",
+   "stem": "Vo_Plot_Seq106_DxStem_714_261018",
+   "zh": "这只是个开始而已，其背后有一个天大的局，这个局对你们来说都太危险了。",
+   "ja": "あれは、ほんの始まりだ。背後には、途方もない企みがある。おまえたちを巻き込むには、危険すぎる。"
+  },
+  {
+   "key": "Dlg_FJZL_HSPP_Hun_11",
+   "stem": "Vo_Plot_Seq035_DxStem_714_Ch_260403",
+   "zh": "圣母娘娘？梦差大人？这是什么？",
+   "ja": "聖母？夢差様？これは一体……？"
+  },
+  {
+   "key": "Dlg_DHSD_ShiFu_MuTianMiao_Hun_5",
+   "stem": "Vo_Plot_Seqs021_DxStem_714_Ch_260703",
+   "zh": "左殇？忠叔？",
+   "ja": "左殤？　忠叔？"
+  },
+  {
+   "key": "Dlg_End_A_Inanis2_Hun_8",
+   "stem": "Vo_Plot_Seqmashup_bossrecap_mix_714_20261027",
+   "zh": "是啊，一个不可拒绝的“杀气改造”理由。",
+   "ja": "ああ。拒むことのできない、「殺気改造」の理由だ。"
+  },
+  {
+   "key": "Dlg_End_A_Inanis2_Hun_9",
+   "stem": "Vo_Plot_Seqmashup_bossrecap_mix_714_20261027",
+   "zh": "正如那些往日的正道英雄所面临的诱惑一样……",
+   "ja": "かつて、あの正道の英雄たちが直面した、誘惑と同じ……"
+  },
+  {
+   "key": "Dlg_End_A_Inanis2_Hun_10",
+   "stem": "Vo_Plot_Seqmashup_bossrecap_mix_714_20261027",
+   "zh": "我找回了心，是否又要舍弃心？",
+   "ja": "心を取り戻した俺が、また心を捨てるのか？"
+  }
+ ],
+ "blocks": [
+  {
+   "stem": "Vo_Plot_Seq039_DxStem_714",
+   "keys": [
+    "Dlg_FJZL_ZY_Hun_2"
+   ],
+   "start": 16.12,
+   "end": 17.92,
+   "next_start": 19.03,
+   "prev_end": 15.31
+  },
+  {
+   "stem": "Vo_Plot_Seq039_DxStem_714",
+   "keys": [
+    "Dlg_FJZL_ZY_Hun_3"
+   ],
+   "start": 19.04,
+   "end": 19.94,
+   "next_start": 20.34,
+   "prev_end": 17.92
+  },
+  {
+   "stem": "Vo_Plot_Seq081-2-2_DxStem_714_Ch_260730",
+   "keys": [
+    "Dlg_JMKD_JianOu2_Hun_2"
+   ],
+   "start": 18.98,
+   "end": 24.88,
+   "next_start": 25.24,
+   "prev_end": 13.85
+  },
+  {
+   "stem": "Vo_Plot_Seq046_DxStem_714_ver261019",
+   "keys": [
+    "Dlg_LJC_MXK2_Hun_1"
+   ],
+   "start": 3.65,
+   "end": 6.84,
+   "next_start": 7.85,
+   "prev_end": 1.83
+  },
+  {
+   "stem": "Vo_Plot_Seq046_DxStem_714_ver261019",
+   "keys": [
+    "Dlg_LJC_MXK2_Hun_3"
+   ],
+   "start": 36.33,
+   "end": 37.29,
+   "next_start": 38.58,
+   "prev_end": 22.37
+  },
+  {
+   "stem": "Vo_Plot_Seq047_DxStem_714_ver261010",
+   "keys": [
+    "Dlg_LJC_MXK3_Hun_2"
+   ],
+   "start": 12.11,
+   "end": 15.32,
+   "next_start": 16.13,
+   "prev_end": 11.64
+  },
+  {
+   "stem": "Vo_Plot_Seq047_DxStem_714_ver261010",
+   "keys": [
+    "Dlg_LJC_MXK3_Hun_7",
+    "Dlg_LJC_MXK3_Hun_8",
+    "Dlg_LJC_MXK3_Hun_9"
+   ],
+   "start": 62.5,
+   "end": 75.3,
+   "next_start": 77.7,
+   "prev_end": 49.2
+  },
+  {
+   "stem": "Vo_Plot_Seq045_DxStem_714_ver261023",
+   "keys": [
+    "Dlg_LJC_MXK_Hun_5"
+   ],
+   "start": 31.39,
+   "end": 33.56,
+   "next_start": 33.88,
+   "prev_end": 27.13
+  },
+  {
+   "stem": "Vo_Plot_Seq045_DxStem_714_ver261023",
+   "keys": [
+    "Dlg_LJC_MXK_Hun_8"
+   ],
+   "start": 45.71,
+   "end": 46.48,
+   "next_start": 47.41,
+   "prev_end": 40.92
+  },
+  {
+   "stem": "Vo_Plot_Seq045_DxStem_714_ver261023",
+   "keys": [
+    "Dlg_LJC_MXK_Hun_10"
+   ],
+   "start": 54.49,
+   "end": 55.03,
+   "next_start": 56.87,
+   "prev_end": 52.73
+  },
+  {
+   "stem": "Vo_Plot_Seq001-2+001-2b_DxStem_714_ver260930-1",
+   "keys": [
+    "Dlg_Prologue01_PangZhen_Hun_1"
+   ],
+   "start": 29.06,
+   "end": 31.74,
+   "next_start": 31.9,
+   "prev_end": 10.79
+  },
+  {
+   "stem": "Vo_Plot_Seq106_DxStem_714_261018",
+   "keys": [
+    "Dlg_ZDDY_ChangHong1_Hun_2"
+   ],
+   "start": 43.94,
+   "end": 46.96,
+   "next_start": 48.68,
+   "prev_end": 41.91
+  },
+  {
+   "stem": "Vo_Plot_Seq106_DxStem_714_261018",
+   "keys": [
+    "Dlg_ZDDY_ChangHong1_Hun_5"
+   ],
+   "start": 55.45,
+   "end": 57.85,
+   "next_start": 60.14,
+   "prev_end": 52.46
+  },
+  {
+   "stem": "Vo_Plot_Seq106_DxStem_714_261018",
+   "keys": [
+    "Dlg_ZDDY_ChangHong1_Hun_4"
+   ],
+   "start": 60.14,
+   "end": 61.32,
+   "next_start": 63.1,
+   "prev_end": 57.85
+  },
+  {
+   "stem": "Vo_Plot_Seq106_DxStem_714_261018",
+   "keys": [
+    "Dlg_ZDDY_ChangHong1_Hun_9"
+   ],
+   "start": 96.04,
+   "end": 103.12,
+   "next_start": 105.52,
+   "prev_end": 91.52
+  },
+  {
+   "stem": "Vo_Plot_Seq107_DxStem_714_261018",
+   "keys": [
+    "Dlg_ZDDY_ChangHong2_Hun_2"
+   ],
+   "start": 10.79,
+   "end": 13.37,
+   "next_start": 18.73,
+   "prev_end": 10.32
+  },
+  {
+   "stem": "Vo_Plot_Seq108_DxStem_714_261018",
+   "keys": [
+    "Dlg_ZDDY_ChangHong3_Hun_1"
+   ],
+   "start": 7.97,
+   "end": 9.29,
+   "next_start": 14.35,
+   "prev_end": 0.95
+  },
+  {
+   "stem": "Vo_Plot_Seq108_DxStem_714_261018",
+   "keys": [
+    "Dlg_ZDDY_ChangHong3_Hun_3"
+   ],
+   "start": 24.79,
+   "end": 28.52,
+   "next_start": 30.36,
+   "prev_end": 23.91
+  },
+  {
+   "stem": "Vo_Plot_Seqs017_DxStem_714_Ch_261016",
+   "keys": [
+    "Dlg_ZuZi_Conference3_Hun_3"
+   ],
+   "start": 13.11,
+   "end": 16.03,
+   "next_start": 16.45,
+   "prev_end": 11.46
+  },
+  {
+   "stem": "SFX_Video_Seq134_DxStem_714_260928",
+   "keys": [
+    "Dlg_FXSD_MuXiaoKui_Hun_20"
+   ],
+   "start": 73.03,
+   "end": 74.11,
+   "next_start": 75.9,
+   "prev_end": 63.57
+  },
+  {
+   "stem": "SFX_Video_Seq134_DxStem_714_260928",
+   "keys": [
+    "Dlg_FXSD_MuXiaoKui_Hun_21"
+   ],
+   "start": 75.9,
+   "end": 83.08,
+   "next_start": 84.12,
+   "prev_end": 74.11
+  },
+  {
+   "stem": "Vo_Plot_G02_DxStem_714_Ch_261017",
+   "keys": [
+    "Dlg_2DAnimation3_Hun_0"
+   ],
+   "start": 5.01,
+   "end": 10.01,
+   "next_start": 18.15,
+   "prev_end": 0.0
+  },
+  {
+   "stem": "Vo_Plot_G02_DxStem_714_Ch_261017",
+   "keys": [
+    "Dlg_2DAnimation3_Hun_9"
+   ],
+   "start": 112.11,
+   "end": 115.93,
+   "next_start": 117.04,
+   "prev_end": 110.66
+  },
+  {
+   "stem": "Vo_Plot_G03_DxStem_714_261005",
+   "keys": [
+    "Dlg_2DAnimation1_Hun_2"
+   ],
+   "start": 17.41,
+   "end": 19.91,
+   "next_start": 22.05,
+   "prev_end": 16.09
+  },
+  {
+   "stem": "Vo_Plot_G03_DxStem_714_261005",
+   "keys": [
+    "Dlg_2DAnimation1_Hun_8"
+   ],
+   "start": 61.62,
+   "end": 67.17,
+   "next_start": 67.86,
+   "prev_end": 60.83
+  },
+  {
+   "stem": "Vo_Plot_Seq003_DxStem_714",
+   "keys": [
+    "Dlg_Prologue02_ZhuLin3_Hun_3"
+   ],
+   "start": 12.91,
+   "end": 20.08,
+   "next_start": 22.96,
+   "prev_end": 11.55
+  },
+  {
+   "stem": "Vo_Plot_Seq003_DxStem_714",
+   "keys": [
+    "Dlg_Prologue02_ZhuLin3_Hun_2"
+   ],
+   "start": 24.42,
+   "end": 25.55,
+   "next_start": 26.87,
+   "prev_end": 23.29
+  },
+  {
+   "stem": "Vo_Plot_Seq003_DxStem_714",
+   "keys": [
+    "Dlg_XG_LieFeng2_Hun_1"
+   ],
+   "start": 51.47,
+   "end": 52.33,
+   "next_start": 52.74,
+   "prev_end": 50.38
+  },
+  {
+   "stem": "Vo_Plot_Seq003_DxStem_714",
+   "keys": [
+    "Dlg_Prologue02_ZhuLin3_Hun_7"
+   ],
+   "start": 52.74,
+   "end": 58.86,
+   "next_start": 59.88,
+   "prev_end": 52.33
+  },
+  {
+   "stem": "Vo_Plot_Seq003_DxStem_714",
+   "keys": [
+    "Dlg_Prologue02_ZhuLin3_Hun_8"
+   ],
+   "start": 59.88,
+   "end": 66.38,
+   "next_start": 66.92,
+   "prev_end": 58.92
+  },
+  {
+   "stem": "Vo_Plot_Seq005-1_DxStem_714_Cn_1101wav",
+   "keys": [
+    "Dlg_Prologue04_GuanDao_Hun_7"
+   ],
+   "start": 81.99,
+   "end": 88.77,
+   "next_start": 89.25,
+   "prev_end": 81.72
+  },
+  {
+   "stem": "Vo_Plot_Seq006_DxStem_714_7.1.4 Full Mix",
+   "keys": [
+    "Dlg_Prologue04_GuanDao2_Hun_2"
+   ],
+   "start": 32.4,
+   "end": 36.08,
+   "next_start": 36.21,
+   "prev_end": 30.03
+  },
+  {
+   "stem": "Vo_Plot_Seq008_DxStem_714",
+   "keys": [
+    "Dlg_XG_Hun1_Hun_2"
+   ],
+   "start": 6.21,
+   "end": 7.82,
+   "next_start": 9.36,
+   "prev_end": 0.0
+  },
+  {
+   "stem": "Vo_Plot_Seq008_DxStem_714",
+   "keys": [
+    "Dlg_XG_Hun1_Hun_3"
+   ],
+   "start": 9.36,
+   "end": 13.23,
+   "next_start": 14.23,
+   "prev_end": 7.82
+  },
+  {
+   "stem": "Vo_Plot_Seq011_DxStem_714_ver261014",
+   "keys": [
+    "Dlg_XG_YE0_Hun_2"
+   ],
+   "start": 19.11,
+   "end": 22.51,
+   "next_start": 23.51,
+   "prev_end": 18.63
+  },
+  {
+   "stem": "Vo_Plot_Seq012_DxStem_714",
+   "keys": [
+    "Dlg_XG_YE5_Hun_35"
+   ],
+   "start": 29.46,
+   "end": 31.87,
+   "next_start": 32.06,
+   "prev_end": 29.21
+  },
+  {
+   "stem": "Vo_Plot_Seq015_DxStem_714",
+   "keys": [
+    "Dlg_XG_GJXZ1_Hun_4"
+   ],
+   "start": 38.23,
+   "end": 41.26,
+   "next_start": 41.63,
+   "prev_end": 36.89
+  },
+  {
+   "stem": "Vo_Plot_Seq018_Mask_DxStem_CH_714_261022",
+   "keys": [
+    "Dlg_01-DDSD_LY_Hun_25"
+   ],
+   "start": 36.93,
+   "end": 38.64,
+   "next_start": 39.41,
+   "prev_end": 36.51
+  },
+  {
+   "stem": "Vo_Plot_Seq021_DxStem_714_261011",
+   "keys": [
+    "Dlg_XMJX_XMJX6b_Hun_5"
+   ],
+   "start": 53.11,
+   "end": 57.58,
+   "next_start": 58.12,
+   "prev_end": 45.54
+  },
+  {
+   "stem": "Vo_Plot_Seq021_DxStem_714_261011",
+   "keys": [
+    "Dlg_XMJX_XMJX6b_Hun_6"
+   ],
+   "start": 59.7,
+   "end": 65.26,
+   "next_start": 66.26,
+   "prev_end": 59.3
+  },
+  {
+   "stem": "Vo_Plot_Seq023_DxStem_714_261018",
+   "keys": [
+    "Dlg_NLES_LSZZM2_Hun_3"
+   ],
+   "start": 34.29,
+   "end": 38.58,
+   "next_start": 38.85,
+   "prev_end": 30.69
+  },
+  {
+   "stem": "Vo_Plot_Seq025_DxStem_714_261010",
+   "keys": [
+    "Dlg_XG_Inanis_Hun_1"
+   ],
+   "start": 22.2,
+   "end": 24.07,
+   "next_start": 25.73,
+   "prev_end": 0.0
+  },
+  {
+   "stem": "Vo_Plot_Seq025_DxStem_714_261010",
+   "keys": [
+    "Dlg_XG_Inanis_Hun_2"
+   ],
+   "start": 25.73,
+   "end": 27.6,
+   "next_start": 33.68,
+   "prev_end": 24.07
+  },
+  {
+   "stem": "Vo_Plot_Seq028_DxStem_714",
+   "keys": [
+    "Dlg_FJZL_MSXZ1_Hun_3"
+   ],
+   "start": 12.09,
+   "end": 16.16,
+   "next_start": 16.79,
+   "prev_end": 11.31
+  },
+  {
+   "stem": "Vo_Plot_Seq028_DxStem_714",
+   "keys": [
+    "Dlg_FJZL_MSXZ1_Hun_6"
+   ],
+   "start": 34.26,
+   "end": 37.85,
+   "next_start": 38.72,
+   "prev_end": 32.44
+  },
+  {
+   "stem": "Vo_Plot_Seq035_DxStem_714_Ch_260403",
+   "keys": [
+    "Dlg_FJZL_HSPP_Hun_11"
+   ],
+   "start": 40.89,
+   "end": 44.75,
+   "next_start": 46.49,
+   "prev_end": 39.9
+  },
+  {
+   "stem": "Vo_Plot_Seq035_DxStem_714_Ch_260403",
+   "keys": [
+    "Dlg_FJZL_HSPP_Hun_12"
+   ],
+   "start": 46.49,
+   "end": 49.8,
+   "next_start": 52.8,
+   "prev_end": 44.75
+  },
+  {
+   "stem": "Vo_Plot_Seq040_DxStem_714",
+   "keys": [
+    "Dlg_LJC_Danghui_Hun_2"
+   ],
+   "start": 40.53,
+   "end": 44.68,
+   "next_start": 55.49,
+   "prev_end": 36.4
+  },
+  {
+   "stem": "Vo_Plot_Seq048_DxStem_714",
+   "keys": [
+    "Dlg_LJC_HPMT_Hun_2"
+   ],
+   "start": 15.85,
+   "end": 20.0,
+   "next_start": 20.9,
+   "prev_end": 14.66
+  },
+  {
+   "stem": "Vo_Plot_Seq049_DxStem_714",
+   "keys": [
+    "Dlg_2DAnimation3_Hun_11"
+   ],
+   "start": 9.48,
+   "end": 13.63,
+   "next_start": 14.63,
+   "prev_end": 0.0
+  },
+  {
+   "stem": "Vo_Plot_Seq052_DxStem_714_Ch_260728",
+   "keys": [
+    "Dlg_PZ_HGCDZ_Hun_1"
+   ],
+   "start": 6.78,
+   "end": 7.96,
+   "next_start": 9.62,
+   "prev_end": 3.66
+  },
+  {
+   "stem": "Vo_Plot_Seq052_DxStem_714_Ch_260728",
+   "keys": [
+    "Dlg_PZ_HGCDZ_Hun_2"
+   ],
+   "start": 9.62,
+   "end": 13.85,
+   "next_start": 14.49,
+   "prev_end": 7.96
+  },
+  {
+   "stem": "Vo_Plot_Seq064_DxStem_714_Ch_260729",
+   "keys": [
+    "Dlg_XiMeng_WuShiZunZhu_Hun_2"
+   ],
+   "start": 20.45,
+   "end": 22.97,
+   "next_start": 23.95,
+   "prev_end": 17.9
+  },
+  {
+   "stem": "Vo_Plot_Seq066-1-1_DxStem_714_Ch_260911",
+   "keys": [
+    "Dlg_Pangzhen_YEJ1a_Hun_2"
+   ],
+   "start": 6.78,
+   "end": 8.28,
+   "next_start": 8.99,
+   "prev_end": 2.53
+  },
+  {
+   "stem": "Vo_Plot_Seq066-1-1_DxStem_714_Ch_260911",
+   "keys": [
+    "Dlg_Pangzhen_YEJ1a_Hun_4"
+   ],
+   "start": 19.12,
+   "end": 21.83,
+   "next_start": 22.63,
+   "prev_end": 18.44
+  },
+  {
+   "stem": "Vo_Plot_Seq066-1-1_DxStem_714_Ch_260911",
+   "keys": [
+    "Dlg_Pangzhen_YEJ1a_Hun_5"
+   ],
+   "start": 24.03,
+   "end": 28.4,
+   "next_start": 29.03,
+   "prev_end": 23.52
+  },
+  {
+   "stem": "Vo_Plot_Seq066-1-2_DxStem_714_Ch_261010",
+   "keys": [
+    "Dlg_Pangzhen_YEJ2_Hun_2"
+   ],
+   "start": 32.17,
+   "end": 41.85,
+   "next_start": 42.15,
+   "prev_end": 14.1
+  },
+  {
+   "stem": "Vo_Plot_Seq066-1-2_DxStem_714_Ch_261010",
+   "keys": [
+    "Dlg_Pangzhen_YEJ2_Hun_3"
+   ],
+   "start": 42.15,
+   "end": 48.82,
+   "next_start": 49.94,
+   "prev_end": 41.85
+  },
+  {
+   "stem": "Vo_Plot_Seq123-4_DxStem_714_ver261003",
+   "keys": [
+    "Dlg_QSD_RongQiMiShiB_BOSSLeiDang_Hun_2"
+   ],
+   "start": 26.38,
+   "end": 29.91,
+   "next_start": 31.92,
+   "prev_end": 25.92
+  },
+  {
+   "stem": "Vo_Plot_Seq123-5_DxStem_714_ver261003",
+   "keys": [
+    "Dlg_XiMeng_LeiDang4_Hun_1"
+   ],
+   "start": 14.15,
+   "end": 15.82,
+   "next_start": 16.31,
+   "prev_end": 13.41
+  },
+  {
+   "stem": "Vo_Plot_Seq123-5_DxStem_714_ver261003",
+   "keys": [
+    "Dlg_XiMeng_LeiDang4_Hun_4"
+   ],
+   "start": 36.52,
+   "end": 38.42,
+   "next_start": 40.81,
+   "prev_end": 36.14
+  },
+  {
+   "stem": "Vo_Plot_Seq139_DxStem_714_ver261010",
+   "keys": [
+    "Dlg_YBZL_GJXZ5_Hun_6"
+   ],
+   "start": 48.36,
+   "end": 49.55,
+   "next_start": 50.23,
+   "prev_end": 47.85
+  },
+  {
+   "stem": "Vo_Plot_Seq139_DxStem_714_ver261010",
+   "keys": [
+    "Dlg_YBZL_GJXZ5_Hun_11",
+    "Dlg_YBZL_GJXZ5_Hun_12"
+   ],
+   "start": 86.61,
+   "end": 94.92,
+   "next_start": 95.43,
+   "prev_end": 86.25
+  },
+  {
+   "stem": "Vo_Plot_Seq144_DxStem_714_Ch_261014",
+   "keys": [
+    "Dlg_End_CBA_LengTu3_Hun_1"
+   ],
+   "start": 1.98,
+   "end": 3.33,
+   "next_start": 4.61,
+   "prev_end": 0.0
+  },
+  {
+   "stem": "Vo_Plot_Seqs008_DxStem_714_ver261010",
+   "keys": [
+    "Dlg_DHSD_ShiFu_MuTianMiao_Hun_2"
+   ],
+   "start": 90.04,
+   "end": 90.71,
+   "next_start": 91.27,
+   "prev_end": 82.16
+  },
+  {
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "keys": [
+    "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_3"
+   ],
+   "start": 16.43,
+   "end": 23.75,
+   "next_start": 29.18,
+   "prev_end": 15.62
+  },
+  {
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "keys": [
+    "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_5"
+   ],
+   "start": 33.78,
+   "end": 34.95,
+   "next_start": 37.58,
+   "prev_end": 33.27
+  },
+  {
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "keys": [
+    "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_7"
+   ],
+   "start": 43.95,
+   "end": 46.27,
+   "next_start": 47.36,
+   "prev_end": 43.48
+  },
+  {
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "keys": [
+    "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_8"
+   ],
+   "start": 47.36,
+   "end": 51.27,
+   "next_start": 51.85,
+   "prev_end": 46.27
+  },
+  {
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "keys": [
+    "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_9"
+   ],
+   "start": 51.85,
+   "end": 57.64,
+   "next_start": 58.74,
+   "prev_end": 51.27
+  },
+  {
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "keys": [
+    "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_10"
+   ],
+   "start": 58.74,
+   "end": 61.07,
+   "next_start": 63.3,
+   "prev_end": 57.64
+  },
+  {
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "keys": [
+    "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_12"
+   ],
+   "start": 72.22,
+   "end": 77.66,
+   "next_start": 79.54,
+   "prev_end": 70.81
+  },
+  {
+   "stem": "Vo_Plot_Seqs017_DxStem_714_Ch_261016",
+   "keys": [
+    "Dlg_ZuZi_Conference3_Hun_5"
+   ],
+   "start": 27.49,
+   "end": 32.11,
+   "next_start": 33.59,
+   "prev_end": 26.86
+  },
+  {
+   "stem": "Vo_Plot_Seqs017_DxStem_714_Ch_261016",
+   "keys": [
+    "Dlg_ZuZi_Conference3_Hun_10"
+   ],
+   "start": 64.6,
+   "end": 71.15,
+   "next_start": 73.5,
+   "prev_end": 62.28
+  },
+  {
+   "stem": "Vo_Plot_Seqs017_DxStem_714_Ch_261016",
+   "keys": [
+    "Dlg_ZuZi_Conference3_Hun_11"
+   ],
+   "start": 75.2,
+   "end": 79.16,
+   "next_start": 81.53,
+   "prev_end": 74.27
+  },
+  {
+   "stem": "Vo_Plot_Seqs017_DxStem_714_Ch_261016",
+   "keys": [
+    "Dlg_ZuZi_Conference3_Hun_15"
+   ],
+   "start": 107.38,
+   "end": 108.6,
+   "next_start": 109.6,
+   "prev_end": 102.08
+  },
+  {
+   "stem": "Vo_Plot_Seqs021-001_DxStem_714_261015",
+   "keys": [
+    "Dlg_XiMeng_DaMo_Hun_1"
+   ],
+   "start": 15.64,
+   "end": 19.72,
+   "next_start": 53.03,
+   "prev_end": 6.78
+  },
+  {
+   "stem": "Vo_Plot_Seqs021_DxStem_714_Ch_260703",
+   "keys": [
+    "Dlg_DHSD_ShiFu_ZuoShang_Hun_8"
+   ],
+   "start": 87.04,
+   "end": 91.65,
+   "next_start": 92.7,
+   "prev_end": 86.71
+  },
+  {
+   "stem": "Vo_Plot_Seqs032_DxStem_714",
+   "keys": [
+    "Dlg_XiMeng_FenShen1_Hun_23"
+   ],
+   "start": 152.77,
+   "end": 154.77,
+   "next_start": 155.43,
+   "prev_end": 151.74
+  },
+  {
+   "stem": "Vo_Plot_ZhuiMing04_DxStem_714_260914",
+   "keys": [
+    "Dlg_XG_ZhuiMing_Hun_2"
+   ],
+   "start": 24.75,
+   "end": 27.38,
+   "next_start": 28.05,
+   "prev_end": 11.3
+  },
+  {
+   "stem": "Vo_Plot_G03_DxStem_714_261005",
+   "keys": [
+    "Dlg_2DAnimation1_Hun_10"
+   ],
+   "start": 113.39,
+   "end": 115.92,
+   "next_start": 116.52,
+   "prev_end": 99.0
+  },
+  {
+   "stem": "Vo_Plot_G03_DxStem_714_261005",
+   "keys": [
+    "Dlg_2DAnimation1_Hun_12"
+   ],
+   "start": 126.03,
+   "end": 130.63,
+   "next_start": 131.98,
+   "prev_end": 123.68
+  },
+  {
+   "stem": "Vo_Plot_G03_DxStem_714_261005",
+   "keys": [
+    "Dlg_2DAnimation1_Hun_16"
+   ],
+   "start": 145.2,
+   "end": 151.73,
+   "next_start": 153.68,
+   "prev_end": 143.16
+  },
+  {
+   "stem": "Vo_Plot_Seq005-1_DxStem_714_Cn_1101wav",
+   "keys": [
+    "Dlg_Prologue04_GuanDao_Hun_4"
+   ],
+   "start": 57.33,
+   "end": 59.8,
+   "next_start": 61.09,
+   "prev_end": 57.28
+  },
+  {
+   "stem": "Vo_Plot_Seq031_DxStem_714",
+   "keys": [
+    "Dlg_FJZL_Quanchi_Hun_9"
+   ],
+   "start": 32.65,
+   "end": 35.52,
+   "next_start": 36.35,
+   "prev_end": 31.21
+  },
+  {
+   "stem": "Vo_Plot_Seq051_DxStem_714",
+   "keys": [
+    "Dlg_XG_YE5_Hun_35"
+   ],
+   "start": 40.3,
+   "end": 42.75,
+   "next_start": 42.9,
+   "prev_end": 35.43
+  },
+  {
+   "stem": "Vo_Plot_Seq139_DxStem_714_ver261010",
+   "keys": [
+    "Dlg_YBZL_GJXZ5_Hun_2"
+   ],
+   "start": 13.55,
+   "end": 16.11,
+   "next_start": 16.35,
+   "prev_end": 13.45
+  },
+  {
+   "stem": "Vo_Plot_G02_DxStem_714_Ch_261017",
+   "keys": [
+    "Dlg_2DAnimation3_Hun_8"
+   ],
+   "start": 101.43,
+   "end": 105.08,
+   "next_start": 105.69,
+   "prev_end": 98.46
+  },
+  {
+   "stem": "Vo_Plot_Seqs016_DxStem_714_Ch_261024",
+   "keys": [
+    "Dlg_DHSD_ShiFu_MuTianMiao_Hun_2"
+   ],
+   "start": 64.19,
+   "end": 66.31,
+   "next_start": 66.87,
+   "prev_end": 63.77
+  },
+  {
+   "stem": "Vo_Plot_Seq032_DxStem_714_Ch_261008",
+   "keys": [
+    "Dlg_FJZL_Inanis_Hun_8"
+   ],
+   "start": 74.25,
+   "end": 75.1,
+   "next_start": 77.0,
+   "prev_end": 73.37
+  },
+  {
+   "stem": "Vo_Plot_Seq001-1_DxStem_714_261001_7.1.4 Full Mix",
+   "keys": [
+    "Dlg_Prologue03_QiaoTou2_Hun_1"
+   ],
+   "start": 18.73,
+   "end": 23.34,
+   "next_start": 24.16,
+   "prev_end": 18.59
+  },
+  {
+   "stem": "Vo_Plot_G03_DxStem_714_261005",
+   "keys": [
+    "Dlg_01-DDSD_LY_Hun_4"
+   ],
+   "start": 156.75,
+   "end": 157.35,
+   "next_start": 160.57,
+   "prev_end": 154.37
+  },
+  {
+   "stem": "Vo_Plot_Seq128_DxStem_714_Ch_260918",
+   "keys": [
+    "Dlg_MGUZX_HXMM_ZhiGaoZhe_Hun_1",
+    "Dlg_MGUZX_HXMM_ZhiGaoZhe_Hun_2"
+   ],
+   "start": 25.67,
+   "end": 44.53,
+   "next_start": 50.0,
+   "prev_end": 25.0
+  },
+  {
+   "stem": "Vo_Plot_Seq124_DxStem_714_Ch_261024",
+   "keys": [
+    "Dlg_ZuZi_Conference3_Hun_7"
+   ],
+   "start": 34.27,
+   "end": 34.81,
+   "next_start": 35.34,
+   "prev_end": 33.74
+  },
+  {
+   "stem": "Vo_Plot_Seqs014_DxStem_714_ver261016",
+   "keys": [
+    "Dlg_LJC_MXK_Hun_10"
+   ],
+   "start": 137.79,
+   "end": 138.42,
+   "next_start": 138.59,
+   "prev_end": 136.61
+  },
+  {
+   "stem": "Vo_Plot_Seqs023_DxStem_714_Ch_2610244",
+   "keys": [
+    "Dlg_End_B_ZuoShang1_Hun_2"
+   ],
+   "start": 21.95,
+   "end": 22.74,
+   "next_start": 26.04,
+   "prev_end": 18.38,
+   "channels": [
+    0,
+    1
+   ]
+  },
+  {
+   "stem": "Vo_Plot_Seqs023_DxStem_714_Ch_2610244",
+   "keys": [
+    "Dlg_End_B_ZuoShang1_Hun_5"
+   ],
+   "start": 45.24,
+   "end": 48.32,
+   "next_start": 49.33,
+   "prev_end": 41.9,
+   "channels": [
+    0,
+    1
+   ]
+  },
+  {
+   "stem": "Vo_Plot_Seq001-1_DxStem_714_261001_7.1.4 Full Mix",
+   "keys": [
+    "Dlg_Prologue01_PangZhen_Hun_4"
+   ],
+   "start": 54.29,
+   "end": 61.91,
+   "next_start": 62.5,
+   "prev_end": 47.5
+  },
+  {
+   "stem": "Vo_Plot_Seq004_DxStem_714",
+   "keys": [
+    "Dlg_Prologue02_ZhuLin7_Hun_3"
+   ],
+   "start": 14.45,
+   "end": 23.36,
+   "next_start": 25.9,
+   "prev_end": 13.84
+  },
+  {
+   "stem": "Vo_Plot_Seq004_DxStem_Stereo",
+   "keys": [
+    "Dlg_Prologue02_ZhuLin7_Hun_3"
+   ],
+   "start": 14.36,
+   "end": 21.89,
+   "next_start": 22.2,
+   "prev_end": 13.92,
+   "channels": [
+    0
+   ]
+  },
+  {
+   "stem": "Vo_Plot_Seq005-1_DxStem_714_Cn_1101wav",
+   "keys": [
+    "Dlg_Prologue04_GuanDao_Hun_13"
+   ],
+   "start": 114.71,
+   "end": 119.9,
+   "next_start": 120.05,
+   "prev_end": 114.29
+  },
+  {
+   "stem": "Vo_Plot_Seq012_DxStem_714",
+   "keys": [
+    "Dlg_XG_YE5_Hun_39"
+   ],
+   "start": 32.06,
+   "end": 38.28,
+   "next_start": 38.7,
+   "prev_end": 31.87
+  },
+  {
+   "stem": "Vo_Plot_Seq051_DxStem_714",
+   "keys": [
+    "Dlg_XG_YE5_Hun_39"
+   ],
+   "start": 42.9,
+   "end": 50.0,
+   "next_start": 51.9,
+   "prev_end": 42.75
+  },
+  {
+   "stem": "Vo_Plot_Seq024_DxStem_714_260901",
+   "keys": [
+    "Dlg_NLES_LSZZM3_Hun_2"
+   ],
+   "start": 13.22,
+   "end": 15.23,
+   "next_start": 15.37,
+   "prev_end": 13.06
+  },
+  {
+   "stem": "Vo_Plot_Seq030_DxStem_714",
+   "keys": [
+    "Dlg_FJZL_Quanchi_Hun_1"
+   ],
+   "start": 11.54,
+   "end": 17.36,
+   "next_start": 17.83,
+   "prev_end": 8.78
+  },
+  {
+   "stem": "Vo_Plot_Seq030_DxStem_714",
+   "keys": [
+    "Dlg_FJZL_Quanchi_Hun_3"
+   ],
+   "start": 23.92,
+   "end": 27.76,
+   "next_start": 29.69,
+   "prev_end": 23.26
+  },
+  {
+   "stem": "Vo_Plot_Seq048_DxStem_714",
+   "keys": [
+    "Dlg_LJC_HPMT_Hun_1"
+   ],
+   "start": 3.88,
+   "end": 14.66,
+   "next_start": 15.85,
+   "prev_end": 3.0
+  },
+  {
+   "stem": "Vo_Plot_Seq066-1-3_DxStem_714_261014",
+   "keys": [
+    "Dlg_Pangzhen_YEJ2a_Hun_4"
+   ],
+   "start": 46.33,
+   "end": 53.81,
+   "next_start": 56.6,
+   "prev_end": 45.0
+  },
+  {
+   "stem": "Vo_Plot_Seq071_DxStem_714_260914",
+   "keys": [
+    "Dlg_JYX_ShiTou2_LeiDang_Hun_2"
+   ],
+   "start": 27.12,
+   "end": 32.29,
+   "next_start": 34.5,
+   "prev_end": 26.5
+  },
+  {
+   "stem": "Vo_Plot_Seq095_DxStem_714_261007",
+   "keys": [
+    "Dlg_DDSD_JiShaHuangXingZi_Hun_1"
+   ],
+   "start": 18.49,
+   "end": 20.83,
+   "next_start": 21.97,
+   "prev_end": 16.0
+  },
+  {
+   "stem": "Vo_Plot_Seq123-5_DxStem_714_ver261003",
+   "keys": [
+    "Dlg_XiMeng_LeiDang4_Hun_3"
+   ],
+   "start": 26.07,
+   "end": 35.54,
+   "next_start": 35.77,
+   "prev_end": 24.93
+  },
+  {
+   "stem": "Vo_Plot_Seq135_DxStem_714_Ch_261024",
+   "keys": [
+    "Dlg_FXSD_ShanShenMiao_Hun_1"
+   ],
+   "start": 17.52,
+   "end": 19.93,
+   "next_start": 22.2,
+   "prev_end": 15.79
+  },
+  {
+   "stem": "Vo_Plot_Seqs021-001_DxStem_714_261015",
+   "keys": [
+    "Dlg_XiMeng_DaMo_Hun_2"
+   ],
+   "start": 53.7,
+   "end": 54.06,
+   "next_start": 55.61,
+   "prev_end": 53.24
+  },
+  {
+   "stem": "Vo_Plot_Seqs021_DxStem_714_Ch_260703",
+   "keys": [
+    "Dlg_DHSD_ShiFu_MuTianMiao_Hun_2",
+    "Dlg_DHSD_ShiFu_MuTianMiao_Hun_3",
+    "Dlg_DHSD_ShiFu_MuTianMiao_Hun_4"
+   ],
+   "start": 20.29,
+   "end": 28.49,
+   "next_start": 31.28,
+   "prev_end": 19.14
+  },
+  {
+   "stem": "Vo_Plot_Seqs021_DxStem_714_Ch_260703",
+   "keys": [
+    "Dlg_DHSD_ShiFu_ZuoShang_Hun_4"
+   ],
+   "start": 69.08,
+   "end": 70.78,
+   "next_start": 71.47,
+   "prev_end": 68.64
+  },
+  {
+   "stem": "Vo_Plot_Seq032_DxStem_714_Ch_261008",
+   "keys": [
+    "Dlg_FJZL_Inanis_Hun_2"
+   ],
+   "start": 20.55,
+   "end": 21.68,
+   "next_start": 23.2,
+   "prev_end": 18.75
+  },
+  {
+   "stem": "Vo_Plot_Seqs029_DxStem_714_Ch_261026",
+   "keys": [
+    "Dlg_FXSD_YuCong3_Hun_3",
+    "Dlg_FXSD_YuCong3_Hun_4"
+   ],
+   "start": 23.46,
+   "end": 30.47,
+   "next_start": 32.0,
+   "prev_end": 23.3
+  },
+  {
+   "stem": "Vo_Plot_ZhuiMing04_DxStem_714_260914",
+   "keys": [
+    "Dlg_XG_ZhuiMing_Hun_3"
+   ],
+   "start": 28.14,
+   "end": 29.61,
+   "next_start": 33.11,
+   "prev_end": 27.38
+  },
+  {
+   "stem": "Vo_Plot_Seq123-6_DxStem_714_Ch_261024",
+   "keys": [
+    "Dlg_QSD_RongQiMiShiA_YuEr_Hun_3"
+   ],
+   "start": 21.06,
+   "end": 23.75,
+   "next_start": 24.62,
+   "prev_end": 20.81
+  },
+  {
+   "stem": "Vo_Plot_Seq_LiuYiZiSha_DxStem_714_260918",
+   "keys": [
+    "Dlg_01-DDSD_LY_Hun_22"
+   ],
+   "start": 28.1,
+   "end": 28.75,
+   "next_start": 28.99,
+   "prev_end": 28.05
+  },
+  {
+   "stem": "Vo_Plot_FXSD_Seq137_HunZiYan",
+   "keys": [
+    "Dlg_FXSD_ShanShenMiao2_Hun_1"
+   ],
+   "start": 0.34,
+   "end": 5.27,
+   "next_start": 5.27,
+   "prev_end": 0.0,
+   "channels": [
+    0
+   ]
+  },
+  {
+   "stem": "Vo_Plot_HFZ_Seq100_HunZiYan",
+   "keys": [
+    "Local_HFZ_Seq100_Hun_1"
+   ],
+   "start": 16.63,
+   "end": 18.1,
+   "next_start": 18.28,
+   "prev_end": 0.0,
+   "channels": [
+    0
+   ]
+  },
+  {
+   "stem": "Vo_Plot_HFZ_Seq100_HunZiYan",
+   "keys": [
+    "Local_HFZ_Seq100_Hun_2"
+   ],
+   "start": 21.59,
+   "end": 23.96,
+   "next_start": 24.12,
+   "prev_end": 18.1,
+   "channels": [
+    0
+   ]
+  },
+  {
+   "stem": "Vo_Plot_Meiguhu_Seq128_HunZiYan",
+   "keys": [
+    "Dlg_MGUZX_HXMM_ZhiGaoZhe_Hun_1"
+   ],
+   "start": 25.74,
+   "end": 36.94,
+   "next_start": 36.95,
+   "prev_end": 0.0,
+   "channels": [
+    0
+   ]
+  },
+  {
+   "stem": "Vo_Plot_Meiguhu_Seq128_HunZiYan",
+   "keys": [
+    "Dlg_MGUZX_HXMM_ZhiGaoZhe_Hun_2"
+   ],
+   "start": 38.79,
+   "end": 43.14,
+   "next_start": 43.17,
+   "prev_end": 36.94,
+   "channels": [
+    0
+   ]
+  },
+  {
+   "stem": "Vo_Plot_XSSL_Seq102_HunZiYan",
+   "keys": [
+    "Local_XSSL_Seq102_Hun_1"
+   ],
+   "start": 55.24,
+   "end": 60.81,
+   "next_start": 60.88,
+   "prev_end": 0.0,
+   "channels": [
+    0
+   ]
+  },
+  {
+   "stem": "Vo_Plot_XSSL_Seq108_HunZiYan",
+   "keys": [
+    "Dlg_ZDDY_ChangHong3_Hun_7"
+   ],
+   "start": 58.74,
+   "end": 69.6,
+   "next_start": 69.65,
+   "prev_end": 0.0,
+   "channels": [
+    0
+   ]
+  },
+  {
+   "stem": "Vo_Plot_XSSL_Seq117_HunZiYan",
+   "keys": [
+    "Local_XSSL_Seq117_Hun_1"
+   ],
+   "start": 42.02,
+   "end": 47.04,
+   "next_start": 47.1,
+   "prev_end": 0.0,
+   "channels": [
+    0
+   ]
+  },
+  {
+   "stem": "Vo_Plot_Seqs015_DxStem_714",
+   "keys": [
+    "Dlg_XSSL_ShaQiTa_MuXuaoKui_Hun_11"
+   ],
+   "start": 63.3,
+   "end": 71.23,
+   "next_start": 72.22,
+   "prev_end": 61.4
+  },
+  {
+   "stem": "Vo_Plot_Seq025_DxStem_714_261010",
+   "keys": [
+    "Dlg_XG_Inanis_Hun_5"
+   ],
+   "start": 47.77,
+   "end": 56.7,
+   "next_start": 72.57,
+   "prev_end": 44.9
+  },
+  {
+   "stem": "Vo_Plot_Seq031_DxStem_714",
+   "keys": [
+    "Dlg_FJZL_Quanchi_Hun_7"
+   ],
+   "start": 8.11,
+   "end": 15.43,
+   "next_start": 16.39,
+   "prev_end": 7.43
+  },
+  {
+   "stem": "Vo_Plot_Seq106_DxStem_714_261018",
+   "keys": [
+    "Dlg_ZDDY_ChangHong1_Hun_7"
+   ],
+   "start": 77.54,
+   "end": 87.37,
+   "next_start": 89.44,
+   "prev_end": 75.52
+  },
+  {
+   "stem": "Vo_Plot_Seqs021_DxStem_714_Ch_260703",
+   "keys": [
+    "Dlg_DHSD_ShiFu_MuTianMiao_Hun_5"
+   ],
+   "start": 46.64,
+   "end": 49.12,
+   "next_start": 49.85,
+   "prev_end": 42.8
+  },
+  {
+   "stem": "Vo_Plot_Seqs017_DxStem_714_Ch_261016",
+   "keys": [
+    "Dlg_ZuZi_Conference3_Hun_7"
+   ],
+   "start": 50.84,
+   "end": 51.47,
+   "next_start": 52.8,
+   "prev_end": 42.0
+  },
+  {
+   "stem": "Vo_Plot_Seqmashup_bossrecap_mix_714_20261027",
+   "keys": [
+    "Dlg_End_A_Inanis2_Hun_8"
+   ],
+   "start": 3.59,
+   "end": 8.75,
+   "next_start": 9.7,
+   "prev_end": 0.0
+  },
+  {
+   "stem": "Vo_Plot_Seqmashup_bossrecap_mix_714_20261027",
+   "keys": [
+    "Dlg_End_A_Inanis2_Hun_9"
+   ],
+   "start": 9.7,
+   "end": 14.55,
+   "next_start": 15.22,
+   "prev_end": 8.75
+  },
+  {
+   "stem": "Vo_Plot_Seqmashup_bossrecap_mix_714_20261027",
+   "keys": [
+    "Dlg_End_A_Inanis2_Hun_10"
+   ],
+   "start": 15.22,
+   "end": 21.2,
+   "next_start": 25.42,
+   "prev_end": 14.55
+  },
+  {
+   "stem": "Vo_Plot_Seq152_recap_Hun",
+   "keys": [
+    "Dlg_DHSD_ShiFu_MuTianMiao_Hun_4"
+   ],
+   "start": 22.4,
+   "end": 26.1,
+   "next_start": 27.0,
+   "prev_end": 20.5,
+   "channels": [
+    0
+   ]
+  }
+ ],
+ "mutes": [
+  {
+   "stem": "Vo_Plot_Seq151_DxStem_714_Ch_261010",
+   "start": 0.47,
+   "end": 6.71,
+   "next_start": 9.22,
+   "source": "Vo_Plot_End_Seq151_Hun"
+  },
+  {
+   "stem": "Vo_Plot_Seq151_DxStem_714_Ch_261010",
+   "start": 26.19,
+   "end": 32.65,
+   "source": "Vo_Plot_End_Seq151_Hun"
+  },
+  {
+   "stem": "Vo_Plot_Seqs019_DxStem_714_261018",
+   "start": 71.36,
+   "end": 72.26,
+   "next_start": 72.88,
+   "source": "Vo_Plot_XiMeng_Seqs019_2_Hun"
+  },
+  {
+   "stem": "Vo_Plot_Seqs019_DxStem_714_261018",
+   "start": 72.88,
+   "end": 73.76,
+   "next_start": 76.59,
+   "source": "Vo_Plot_XiMeng_Seqs019_2_Hun"
+  },
+  {
+   "stem": "Vo_Plot_Seqs021-002_DxStem_714_Ch_260630",
+   "start": 0.41,
+   "end": 1.03,
+   "next_start": 1.35,
+   "source": "Vo_Plot_Prologue_Seqs021_flash002_Hun"
+  },
+  {
+   "stem": "Vo_Plot_Seqs021-002_DxStem_714_Ch_260630",
+   "start": 1.35,
+   "end": 2.97,
+   "next_start": 3.35,
+   "source": "Vo_Plot_Prologue_Seqs021_flash002_Hun"
+  },
+  {
+   "stem": "Vo_Plot_Seqs021-002_DxStem_714_Ch_260630",
+   "start": 3.35,
+   "end": 8.11,
+   "next_start": 8.33,
+   "source": "Vo_Plot_Prologue_Seqs021_flash002_Hun"
+  },
+  {
+   "stem": "Vo_Plot_Seqs021-002_DxStem_714_Ch_260630",
+   "start": 8.33,
+   "end": 9.11,
+   "next_start": 9.49,
+   "source": "Vo_Plot_Prologue_Seqs021_flash002_Hun"
+  },
+  {
+   "stem": "Vo_Plot_Seqs021-002_DxStem_714_Ch_260630",
+   "start": 9.49,
+   "end": 11.29,
+   "next_start": 11.63,
+   "source": "Vo_Plot_Prologue_Seqs021_flash002_Hun"
+  },
+  {
+   "stem": "Vo_Plot_Seqs021-002_DxStem_714_Ch_260630",
+   "start": 11.63,
+   "end": 12.21,
+   "next_start": 12.55,
+   "source": "Vo_Plot_Prologue_Seqs021_flash002_Hun"
+  },
+  {
+   "stem": "Vo_Plot_Seqs021-002_DxStem_714_Ch_260630",
+   "start": 12.55,
+   "end": 14.25,
+   "next_start": 14.49,
+   "source": "Vo_Plot_Prologue_Seqs021_flash002_Hun"
+  },
+  {
+   "stem": "Vo_Plot_Seqs021-002_DxStem_714_Ch_260630",
+   "start": 14.49,
+   "end": 24.45,
+   "source": "Vo_Plot_Prologue_Seqs021_flash002_Hun"
+  },
+  {
+   "stem": "Vo_Plot_Seq152_recap_Hun",
+   "start": 16.7,
+   "end": 20.4,
+   "channels": [
+    0
+   ]
+  },
+  {
+   "stem": "Vo_Plot_XiMeng_Seqs019-1_Hun",
+   "start": 20.3,
+   "end": 22.7,
+   "channels": [
+    0
+   ]
+  },
+  {
+   "stem": "Vo_Plot_XiMeng_Seqs019-1_Hun",
+   "start": 31.8,
+   "end": 37.6,
+   "channels": [
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,503 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_VO_Hun_Hurt",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_VO_Hun_Hurt",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 1548921999,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1548921999,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_Hurt",
+                "PackagedFile": {
+                  "Hash": 1794572243,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 218697108,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Plot\\VS2\\Vo_Plot_Hun_01.wav",
+                "PackagedFile": {
+                  "Hash": 894181796,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 305115903,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_10.wav",
+                "PackagedFile": {
+                  "Hash": 4271499582,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 399644099,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_05.wav",
+                "PackagedFile": {
+                  "Hash": 2820428986,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 406564100,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_11.wav",
+                "PackagedFile": {
+                  "Hash": 3056513517,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 482997804,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_01.wav",
+                "PackagedFile": {
+                  "Hash": 2881450883,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 492999035,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_06.wav",
+                "PackagedFile": {
+                  "Hash": 3878142853,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 553493946,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_03.wav",
+                "PackagedFile": {
+                  "Hash": 424996226,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 561848804,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_14.wav",
+                "PackagedFile": {
+                  "Hash": 4208959564,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 657813612,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Plot\\VS2\\Vo_Plot_Hun_01.wav",
+                "PackagedFile": {
+                  "Hash": 1797245590,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 786127936,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_08.wav",
+                "PackagedFile": {
+                  "Hash": 1053667021,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 794125695,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_02.wav",
+                "PackagedFile": {
+                  "Hash": 2798959689,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 796966531,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_16.wav",
+                "PackagedFile": {
+                  "Hash": 3468555059,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 891557095,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_12.wav",
+                "PackagedFile": {
+                  "Hash": 2206292398,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 899417076,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_09.wav",
+                "PackagedFile": {
+                  "Hash": 689472229,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 954183454,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_07.wav",
+                "PackagedFile": {
+                  "Hash": 83139237,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1020017718,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_ShouShang_01.wav",
+                "PackagedFile": {
+                  "Hash": 1554613418,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_Hurt"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 1548921999,
+            "SoundBanks": [
+              {
+                "SoundBankId": 1548921999,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_Hurt",
+                "PackagedFile": {
+                  "Hash": 2320758952,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 23543544,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_10_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 215346936,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 116229022,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_16_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 431527115,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 146714102,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_12_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 2553346676,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 200703181,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_14_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 421254978,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 213867596,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_02_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 1771496711,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 243022157,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_09_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 327370577,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 265185130,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_03_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 378263050,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 307972090,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_11_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 4237198260,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 529927797,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_ShouShang_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 288785584,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 555622478,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Plot\\VS2\\Vo_Plot_Hun_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1251599043,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 624548809,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Plot\\VS2\\Vo_Plot_Hun_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 3496112538,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 670741602,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_05_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 3007317824,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 822439884,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_08_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 1801534214,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 989686118,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_01_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 1966865009,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1026844749,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_06_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 3077942467,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1057183941,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\Vo_Int_Hun_Battle_Hurt_07_ver20261005.wav",
+                "PackagedFile": {
+                  "Hash": 892865102,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_Hurt"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_Hurt",
+      "EventId": 1548921999
+    },
+    "MaximumDuration": 1.3406956,
+    "MinimumDuration": 0.0,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

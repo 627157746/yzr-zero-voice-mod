@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>manifestgen</AssemblyName>
+  </PropertyGroup>
+  <PropertyGroup>
+    <PbzUERoot>$(PBZ_UE_ROOT)</PbzUERoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EpicGames.Serialization">
+      <HintPath>$(PbzUERoot)\Engine\Binaries\DotNET\AutomationTool\AutomationScripts\CookedEditor\EpicGames.Serialization.dll</HintPath>
+    </Reference>
+    <Reference Include="EpicGames.Core">
+      <HintPath>$(PbzUERoot)\Engine\Binaries\DotNET\AutomationTool\AutomationScripts\ICVFX\EpicGames.Core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <Target Name="CheckUERoot" BeforeTargets="Restore;BeforeBuild">
+    <Error Condition="'$(PBZ_UE_ROOT)' == ''" Text="未设置 PBZ_UE_ROOT，请先在 PowerShell 中执行 . .\env.ps1" />
+  </Target>
+</Project>

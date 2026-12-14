@@ -1,0 +1,269 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_VO_Hun_ChuZhao_02",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_VO_Hun_ChuZhao_02",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 713812877,
+            "SoundBanks": [
+              {
+                "SoundBankId": 713812877,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_ChuZhao_02",
+                "PackagedFile": {
+                  "Hash": 1441729398,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 55658029,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Heavy_07.wav",
+                "PackagedFile": {
+                  "Hash": 602787249,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 557008885,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Ti_01.wav",
+                "PackagedFile": {
+                  "Hash": 1561068862,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 710191326,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Heavy_05.wav",
+                "PackagedFile": {
+                  "Hash": 1806904226,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 712562340,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Heavy_13.wav",
+                "PackagedFile": {
+                  "Hash": 1567632181,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 793300167,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Ti_02.wav",
+                "PackagedFile": {
+                  "Hash": 3490048540,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 999770054,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_XieLi_01.wav",
+                "PackagedFile": {
+                  "Hash": 2948124841,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1001118831,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_09.wav",
+                "PackagedFile": {
+                  "Hash": 507503744,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_ChuZhao_02"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 713812877,
+            "SoundBanks": [
+              {
+                "SoundBankId": 713812877,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_ChuZhao_02",
+                "PackagedFile": {
+                  "Hash": 630676318,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 424532557,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Ti_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1894183694,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 453534851,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Heavy_05_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 758283936,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 548766762,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Light_09_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 3150302446,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 607624936,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_XieLi_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1456709014,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 856861812,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Heavy_07_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 4168302108,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1000585552,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Heavy_13_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 248062897,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1030139028,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Ti_02_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 428233846,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_ChuZhao_02"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_ChuZhao_02",
+      "EventId": 713812877
+    },
+    "MaximumDuration": 1.4357709,
+    "MinimumDuration": 0.1719375,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

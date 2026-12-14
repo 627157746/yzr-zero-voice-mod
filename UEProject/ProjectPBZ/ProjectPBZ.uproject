@@ -1,0 +1,33 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.7",
+  "Category": "",
+  "Description": "Phantom Blade Zero: Battle Voice Replacement Mod (Wwise re-authoring)",
+  "Plugins": [
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true
+    },
+    {
+      "Name": "EditorScriptingUtilities",
+      "Enabled": true
+    },
+    {
+      "Name": "WwiseSoundEngine",
+      "Enabled": true,
+      "Optional": true
+    },
+    {
+      "Name": "Wwise",
+      "Enabled": true,
+      "Optional": true
+    }
+  ],
+  "Modules": [
+    {
+      "Name": "ProjectPBZ",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

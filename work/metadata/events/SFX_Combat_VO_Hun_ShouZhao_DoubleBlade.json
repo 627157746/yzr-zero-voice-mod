@@ -1,0 +1,243 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_VO_Hun_ShouZhao_DoubleBlade",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_VO_Hun_ShouZhao_DoubleBlade",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 3030376889,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3030376889,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_ShouZhao_DoubleBlade",
+                "PackagedFile": {
+                  "Hash": 520325869,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 113555336,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_07.wav",
+                "PackagedFile": {
+                  "Hash": 3733731682,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 403946025,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_ChuZhao_01.wav",
+                "PackagedFile": {
+                  "Hash": 1173563985,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 624821033,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Heavy_21.wav",
+                "PackagedFile": {
+                  "Hash": 3225849163,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 840574953,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_10.wav",
+                "PackagedFile": {
+                  "Hash": 3655564993,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 944007637,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Heavy_18.wav",
+                "PackagedFile": {
+                  "Hash": 3241784216,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 980794987,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_09.wav",
+                "PackagedFile": {
+                  "Hash": 2326672456,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_ShouZhao_DoubleBlade"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 3030376889,
+            "SoundBanks": [
+              {
+                "SoundBankId": 3030376889,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_ShouZhao_DoubleBlade",
+                "PackagedFile": {
+                  "Hash": 3030774828,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 276258134,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_07_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 3826937921,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 398314451,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_10_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 2933502480,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 628115361,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Heavy_21_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 210705562,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 763865196,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_09_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 368861787,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 848750420,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_ChuZhao_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 3078618910,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 936472202,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Heavy_18_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 2845028990,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_ShouZhao_DoubleBlade"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_ShouZhao_DoubleBlade",
+      "EventId": 3030376889
+    },
+    "MaximumDuration": 0.990625,
+    "MinimumDuration": 0.22964583,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

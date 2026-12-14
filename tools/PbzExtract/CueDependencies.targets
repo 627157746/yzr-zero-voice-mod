@@ -1,0 +1,11 @@
+<Project>
+  <!-- IndexRange 1.1.0 间接引入的 9.0.0 受 GHSA-73j8-2gch-69rq 影响。
+       CUE4Parse 采用集中包版本管理，需通过 VersionOverride 指定版本。 -->
+  <PropertyGroup>
+    <PbzBclMemoryVersion>9.0.14</PbzBclMemoryVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Bcl.Memory" Version="$(PbzBclMemoryVersion)" Condition="'$(MSBuildProjectName)' == 'PbzExtract'" />
+    <PackageReference Include="Microsoft.Bcl.Memory" VersionOverride="$(PbzBclMemoryVersion)" Condition="'$(MSBuildProjectName)' == 'CUE4Parse'" />
+  </ItemGroup>
+</Project>

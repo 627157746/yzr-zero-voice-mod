@@ -1,0 +1,3473 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}" SchemaVersion="123">
+	<AudioObjects>
+		<WorkUnit Name="Default Work Unit" ID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="VO" ID="{B218F6BE-CE62-4ABA-B065-9CADAEC9C1E8}" ShortID="326242610">
+					<ChildrenList>
+						<Folder Name="Hun" ID="{AEFBF277-2936-421A-BE04-9EC3FE954E15}" ShortID="573972641">
+							<ChildrenList>
+								<RandomSequenceContainer Name="SFX_Combat_Vo_Hun_Attack_Short" ID="{F3CCF0B3-2766-4258-B4AA-5D210D640D3D}" ShortID="98944541">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_SFX_Combat_VO_Hun_Attack_Light_11 (Chinese)" ID="{0B187457-4F82-4BFA-A50D-9D0A49730D50}" ShortID="714517346">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_SFX_Combat_VO_Hun_Attack_Light_11 (Chinese)" ID="{7FB84596-9BF6-4B65-9EC3-B0CBD7763523}">
+													<Language>Chinese</Language>
+													<AudioFile>000_SFX_Combat_VO_Hun_Attack_Light_11 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="328279725"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_SFX_Combat_VO_Hun_Attack_Light_11 (Chinese)" ID="{7FB84596-9BF6-4B65-9EC3-B0CBD7763523}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_SFX_Combat_VO_Hun_Attack_Light_02 (Chinese)" ID="{99D7EE53-5B90-429A-90D1-3E08931E003A}" ShortID="629219225">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_SFX_Combat_VO_Hun_Attack_Light_02 (Chinese)" ID="{787D4A6F-092B-41EB-BAC9-3B48CCBB5D98}">
+													<Language>Chinese</Language>
+													<AudioFile>001_SFX_Combat_VO_Hun_Attack_Light_02 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="169057966"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_SFX_Combat_VO_Hun_Attack_Light_02 (Chinese)" ID="{787D4A6F-092B-41EB-BAC9-3B48CCBB5D98}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_SFX_Combat_VO_Hun_Attack_Light_15 (Chinese)" ID="{5D681956-5FAE-45ED-9A7E-1061EEFF33AF}" ShortID="547671181">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_SFX_Combat_VO_Hun_Attack_Light_15 (Chinese)" ID="{A59258ED-D756-4B21-87FC-9713AAA35525}">
+													<Language>Chinese</Language>
+													<AudioFile>002_SFX_Combat_VO_Hun_Attack_Light_15 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="179019452"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_SFX_Combat_VO_Hun_Attack_Light_15 (Chinese)" ID="{A59258ED-D756-4B21-87FC-9713AAA35525}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_SFX_Combat_VO_Hun_Attack_Light_10 (Chinese)" ID="{256884B7-14CB-42BA-A0EC-25BA4731189A}" ShortID="1063313285">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_SFX_Combat_VO_Hun_Attack_Light_10 (Chinese)" ID="{D990ACF8-B74D-4EA5-B439-84617B7C1ADF}">
+													<Language>Chinese</Language>
+													<AudioFile>003_SFX_Combat_VO_Hun_Attack_Light_10 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="996039591"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_SFX_Combat_VO_Hun_Attack_Light_10 (Chinese)" ID="{D990ACF8-B74D-4EA5-B439-84617B7C1ADF}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_SFX_Combat_VO_Hun_Attack_Light_01 (Chinese)" ID="{565B21AE-9A3E-4955-BAC4-7BF0E4AB0C73}" ShortID="691108849">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_SFX_Combat_VO_Hun_Attack_Light_01 (Chinese)" ID="{183BA380-902B-46DC-A07F-7D5468FA5CCD}">
+													<Language>Chinese</Language>
+													<AudioFile>004_SFX_Combat_VO_Hun_Attack_Light_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="580469923"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_SFX_Combat_VO_Hun_Attack_Light_01 (Chinese)" ID="{183BA380-902B-46DC-A07F-7D5468FA5CCD}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_SFX_Combat_VO_Hun_Attack_Light_12 (Chinese)" ID="{B3608471-CD21-43D1-A867-E708C0B862CC}" ShortID="939486482">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_SFX_Combat_VO_Hun_Attack_Light_12 (Chinese)" ID="{792EB744-5365-4BC1-B7B1-F761516C5352}">
+													<Language>Chinese</Language>
+													<AudioFile>005_SFX_Combat_VO_Hun_Attack_Light_12 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="552632119"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_SFX_Combat_VO_Hun_Attack_Light_12 (Chinese)" ID="{792EB744-5365-4BC1-B7B1-F761516C5352}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_SFX_Combat_VO_Hun_Attack_Light_16 (Chinese)" ID="{B3D2F170-C5C1-4A63-BCDD-BFE17CFFE7BC}" ShortID="198020116">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_SFX_Combat_VO_Hun_Attack_Light_16 (Chinese)" ID="{E5EE8BB3-3483-434C-95CF-03D9C8A8D378}">
+													<Language>Chinese</Language>
+													<AudioFile>006_SFX_Combat_VO_Hun_Attack_Light_16 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="436560376"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_SFX_Combat_VO_Hun_Attack_Light_16 (Chinese)" ID="{E5EE8BB3-3483-434C-95CF-03D9C8A8D378}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_SFX_Combat_VO_Hun_Attack_Light_13 (Chinese)" ID="{778358D3-0900-49AE-AEAC-05018AFCE800}" ShortID="319698939">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_SFX_Combat_VO_Hun_Attack_Light_13 (Chinese)" ID="{507C181D-A89A-4C1D-B47C-2E6256E94AB2}">
+													<Language>Chinese</Language>
+													<AudioFile>007_SFX_Combat_VO_Hun_Attack_Light_13 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="787824777"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_SFX_Combat_VO_Hun_Attack_Light_13 (Chinese)" ID="{507C181D-A89A-4C1D-B47C-2E6256E94AB2}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="008_SFX_Combat_VO_Hun_Attack_Light_03 (Chinese)" ID="{09CE1C70-648E-41D8-81D3-5133B8FECA3E}" ShortID="961621059">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="008_SFX_Combat_VO_Hun_Attack_Light_03 (Chinese)" ID="{8A2C6FBC-BD6E-4F4C-BB74-B11C4C70BED9}">
+													<Language>Chinese</Language>
+													<AudioFile>008_SFX_Combat_VO_Hun_Attack_Light_03 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="617386110"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="008_SFX_Combat_VO_Hun_Attack_Light_03 (Chinese)" ID="{8A2C6FBC-BD6E-4F4C-BB74-B11C4C70BED9}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SFX_Combat_VO_Hun_BiQi_02_Long" ID="{C58BD1D7-B6A7-46EB-8FBC-3E937C8E0467}" ShortID="598161853">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_12 (Chinese)" ID="{4A8E3471-7361-4287-9FD8-0537968B6088}" ShortID="472752463">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_12 (Chinese)" ID="{3C311A73-ED7B-4209-8285-A8AFE2F7431B}">
+													<Language>Chinese</Language>
+													<AudioFile>000_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_12 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="849956570"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_12 (Chinese)" ID="{3C311A73-ED7B-4209-8285-A8AFE2F7431B}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_SFX_Combat_VO_Hun_Charge_Short_03 (Chinese)" ID="{9298B893-FC63-484C-938D-B7C360F62372}" ShortID="381027626">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_SFX_Combat_VO_Hun_Charge_Short_03 (Chinese)" ID="{6D4B3903-2F30-4482-9BEE-A4D500E5174F}">
+													<Language>Chinese</Language>
+													<AudioFile>001_SFX_Combat_VO_Hun_Charge_Short_03 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="827236411"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_SFX_Combat_VO_Hun_Charge_Short_03 (Chinese)" ID="{6D4B3903-2F30-4482-9BEE-A4D500E5174F}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_SFX_Combat_VO_Hun_Charge_Short_02 (Chinese)" ID="{2E8F5AD3-4B77-427F-BA8C-D814542451B9}" ShortID="19588742">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_SFX_Combat_VO_Hun_Charge_Short_02 (Chinese)" ID="{1AA033E8-821F-468C-A243-7537CFB550B1}">
+													<Language>Chinese</Language>
+													<AudioFile>002_SFX_Combat_VO_Hun_Charge_Short_02 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="275931179"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_SFX_Combat_VO_Hun_Charge_Short_02 (Chinese)" ID="{1AA033E8-821F-468C-A243-7537CFB550B1}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_SFX_Combat_VO_Hun_Charge_Short_01 (Chinese)" ID="{208631FF-BC33-4E95-A9DA-8ADEEB55ABB2}" ShortID="584748398">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_SFX_Combat_VO_Hun_Charge_Short_01 (Chinese)" ID="{7562C30C-C7AD-4E72-B50F-487654053B95}">
+													<Language>Chinese</Language>
+													<AudioFile>003_SFX_Combat_VO_Hun_Charge_Short_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="982560409"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_SFX_Combat_VO_Hun_Charge_Short_01 (Chinese)" ID="{7562C30C-C7AD-4E72-B50F-487654053B95}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_11 (Chinese)" ID="{2B05D938-A1C6-4C8E-96D3-3E989D366105}" ShortID="810347990">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_11 (Chinese)" ID="{43DE92BC-03EE-4C13-82D5-CC43E1207D58}">
+													<Language>Chinese</Language>
+													<AudioFile>004_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_11 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="719322647"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_11 (Chinese)" ID="{43DE92BC-03EE-4C13-82D5-CC43E1207D58}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_SFX_Combat_VO_Hun_Charge_Short_06 (Chinese)" ID="{2AE6AECE-C9CC-4E5C-A333-6982FD2CF4B9}" ShortID="669379568">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_SFX_Combat_VO_Hun_Charge_Short_06 (Chinese)" ID="{D63C4949-D48B-43B4-A997-7D08ED6C9C45}">
+													<Language>Chinese</Language>
+													<AudioFile>005_SFX_Combat_VO_Hun_Charge_Short_06 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="275749122"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_SFX_Combat_VO_Hun_Charge_Short_06 (Chinese)" ID="{D63C4949-D48B-43B4-A997-7D08ED6C9C45}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_SFX_Combat_VO_Hun_Charge_Short_04 (Chinese)" ID="{549BFB99-75B6-472E-8982-5C68AB99EF5C}" ShortID="947517113">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_SFX_Combat_VO_Hun_Charge_Short_04 (Chinese)" ID="{5526AC74-BBB5-402C-96E5-6CAFD6EFB55C}">
+													<Language>Chinese</Language>
+													<AudioFile>006_SFX_Combat_VO_Hun_Charge_Short_04 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="192847080"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_SFX_Combat_VO_Hun_Charge_Short_04 (Chinese)" ID="{5526AC74-BBB5-402C-96E5-6CAFD6EFB55C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_SFX_Combat_VO_Hun_Charge_Short_05 (Chinese)" ID="{8AE86C5B-9757-4BC9-A663-82B0FC21898D}" ShortID="943321457">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_SFX_Combat_VO_Hun_Charge_Short_05 (Chinese)" ID="{9794715C-8EF7-46A9-A2B9-3A8A0D95F4BC}">
+													<Language>Chinese</Language>
+													<AudioFile>007_SFX_Combat_VO_Hun_Charge_Short_05 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="226785650"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_SFX_Combat_VO_Hun_Charge_Short_05 (Chinese)" ID="{9794715C-8EF7-46A9-A2B9-3A8A0D95F4BC}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SFX_Combat_VO_Hun_Break" ID="{C6ECA0C5-E6FC-4E56-8AB3-EEC8478B88C7}" ShortID="954786026">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_Vo_Int_Hun_Battle_Break_11 (Chinese)" ID="{8F2772E6-CFE1-464A-A811-96B6850193EE}" ShortID="312681282">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_Vo_Int_Hun_Battle_Break_11 (Chinese)" ID="{F1F13FE1-FE7E-4817-8255-FC75461948A4}">
+													<Language>Chinese</Language>
+													<AudioFile>000_Vo_Int_Hun_Battle_Break_11 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="727795740"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_Vo_Int_Hun_Battle_Break_11 (Chinese)" ID="{F1F13FE1-FE7E-4817-8255-FC75461948A4}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_Vo_Int_Hun_Battle_Break_09 (Chinese)" ID="{15B5DF72-7D59-475D-8C5C-45FDD0E8C560}" ShortID="587028937">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_Vo_Int_Hun_Battle_Break_09 (Chinese)" ID="{6F60CF60-F7AA-41F7-BB96-D82B3770736F}">
+													<Language>Chinese</Language>
+													<AudioFile>001_Vo_Int_Hun_Battle_Break_09 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1071335683"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_Vo_Int_Hun_Battle_Break_09 (Chinese)" ID="{6F60CF60-F7AA-41F7-BB96-D82B3770736F}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_Vo_Int_Hun_Battle_Break_04 (Chinese)" ID="{4C1789A6-0FEC-432F-A186-6989CBCAD694}" ShortID="1031544030">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_Vo_Int_Hun_Battle_Break_04 (Chinese)" ID="{F0EF4EE3-C3F0-498F-9812-A081BB07C3EB}">
+													<Language>Chinese</Language>
+													<AudioFile>002_Vo_Int_Hun_Battle_Break_04 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="341758981"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_Vo_Int_Hun_Battle_Break_04 (Chinese)" ID="{F0EF4EE3-C3F0-498F-9812-A081BB07C3EB}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_Vo_Int_Hun_Battle_Break_15 (Chinese)" ID="{AD56DC0F-C3DA-4CC4-AEFF-A5242FE75839}" ShortID="662863605">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_Vo_Int_Hun_Battle_Break_15 (Chinese)" ID="{BBD2683C-34FA-4740-A996-75BC0B8EC640}">
+													<Language>Chinese</Language>
+													<AudioFile>003_Vo_Int_Hun_Battle_Break_15 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="887669118"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_Vo_Int_Hun_Battle_Break_15 (Chinese)" ID="{BBD2683C-34FA-4740-A996-75BC0B8EC640}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_Vo_Int_Hun_Battle_Break_10 (Chinese)" ID="{C7521D2A-84E8-47CA-A456-3385A003BBAF}" ShortID="805630703">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_Vo_Int_Hun_Battle_Break_10 (Chinese)" ID="{89E7197C-9F8E-41D3-B02E-6E577BF3BA09}">
+													<Language>Chinese</Language>
+													<AudioFile>004_Vo_Int_Hun_Battle_Break_10 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="895133165"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_Vo_Int_Hun_Battle_Break_10 (Chinese)" ID="{89E7197C-9F8E-41D3-B02E-6E577BF3BA09}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_Vo_Int_Hun_Battle_Break_02 (Chinese)" ID="{D5156DAD-BD65-4854-9E23-31514808AE2A}" ShortID="295662336">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_Vo_Int_Hun_Battle_Break_02 (Chinese)" ID="{5118A017-B70E-4451-8B7F-DD3EA895DF1D}">
+													<Language>Chinese</Language>
+													<AudioFile>005_Vo_Int_Hun_Battle_Break_02 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1021693644"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_Vo_Int_Hun_Battle_Break_02 (Chinese)" ID="{5118A017-B70E-4451-8B7F-DD3EA895DF1D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_Vo_Int_Hun_Battle_Break_06 (Chinese)" ID="{442C6104-10D0-47FA-9A78-8CE0BE2C9673}" ShortID="865922544">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_Vo_Int_Hun_Battle_Break_06 (Chinese)" ID="{DA2FAD98-7A14-4802-B428-3DBB71D23DDD}">
+													<Language>Chinese</Language>
+													<AudioFile>006_Vo_Int_Hun_Battle_Break_06 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="384476375"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_Vo_Int_Hun_Battle_Break_06 (Chinese)" ID="{DA2FAD98-7A14-4802-B428-3DBB71D23DDD}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_Vo_Int_Hun_Battle_Break_01 (Chinese)" ID="{D7A87E4B-E7CC-4DB8-B0F4-AF1F8EBDB448}" ShortID="175043725">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_Vo_Int_Hun_Battle_Break_01 (Chinese)" ID="{04312EB4-D6C0-4D1B-9FAF-05FBC5E8E4C3}">
+													<Language>Chinese</Language>
+													<AudioFile>007_Vo_Int_Hun_Battle_Break_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="528885375"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_Vo_Int_Hun_Battle_Break_01 (Chinese)" ID="{04312EB4-D6C0-4D1B-9FAF-05FBC5E8E4C3}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="008_Vo_Int_Hun_Battle_Break_14 (Chinese)" ID="{1D256369-7407-4FCB-B101-DE9C10B46E76}" ShortID="1018378925">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="008_Vo_Int_Hun_Battle_Break_14 (Chinese)" ID="{7C2FA13E-54F0-4858-A576-78C99A300787}">
+													<Language>Chinese</Language>
+													<AudioFile>008_Vo_Int_Hun_Battle_Break_14 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="963252065"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="008_Vo_Int_Hun_Battle_Break_14 (Chinese)" ID="{7C2FA13E-54F0-4858-A576-78C99A300787}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="009_Vo_Int_Hun_Battle_Break_05 (Chinese)" ID="{21675491-C7F6-4B46-8329-F73292289E79}" ShortID="802964212">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="009_Vo_Int_Hun_Battle_Break_05 (Chinese)" ID="{31E8CB3C-6F87-404E-A333-CE51B0489FC9}">
+													<Language>Chinese</Language>
+													<AudioFile>009_Vo_Int_Hun_Battle_Break_05 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="406115067"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="009_Vo_Int_Hun_Battle_Break_05 (Chinese)" ID="{31E8CB3C-6F87-404E-A333-CE51B0489FC9}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="010_Vo_Int_Hun_Battle_Break_13 (Chinese)" ID="{D1A06712-E2B7-422F-A743-8E2185C9594A}" ShortID="418677269">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="010_Vo_Int_Hun_Battle_Break_13 (Chinese)" ID="{E2C69452-C04A-4F87-9756-A342D5136240}">
+													<Language>Chinese</Language>
+													<AudioFile>010_Vo_Int_Hun_Battle_Break_13 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="57597022"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="010_Vo_Int_Hun_Battle_Break_13 (Chinese)" ID="{E2C69452-C04A-4F87-9756-A342D5136240}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SFX_Combat_Vo_Hun_Charge_Release_Heavy" ID="{587435C6-A533-4C4F-B681-8EEEAF51BC81}" ShortID="399405085">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_Vo_Int_Hun_Battle_Charge_Release_Heavy_04 (Chinese)" ID="{76A1012B-AD02-4977-B99F-A6DC81E3A1BB}" ShortID="557287010">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_Vo_Int_Hun_Battle_Charge_Release_Heavy_04 (Chinese)" ID="{3B62B64E-CD43-44C3-B0C6-1ADF5ACE066D}">
+													<Language>Chinese</Language>
+													<AudioFile>000_Vo_Int_Hun_Battle_Charge_Release_Heavy_04 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="676543466"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_Vo_Int_Hun_Battle_Charge_Release_Heavy_04 (Chinese)" ID="{3B62B64E-CD43-44C3-B0C6-1ADF5ACE066D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_Vo_Int_Hun_Battle_Charge_Release_Heavy_03 (Chinese)" ID="{4BF3973C-AAFE-45EE-9107-4E504AC3A0AE}" ShortID="496015265">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_Vo_Int_Hun_Battle_Charge_Release_Heavy_03 (Chinese)" ID="{3294402D-B3B6-474E-9BE4-B458D093994D}">
+													<Language>Chinese</Language>
+													<AudioFile>001_Vo_Int_Hun_Battle_Charge_Release_Heavy_03 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="523421329"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_Vo_Int_Hun_Battle_Charge_Release_Heavy_03 (Chinese)" ID="{3294402D-B3B6-474E-9BE4-B458D093994D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_Vo_Int_Hun_Battle_Charge_Release_Heavy_09 (Chinese)" ID="{FC69E56D-5024-4688-BF20-A5B4C3FA436B}" ShortID="393989088">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_Vo_Int_Hun_Battle_Charge_Release_Heavy_09 (Chinese)" ID="{78C5407D-8E72-416C-A9D5-2B061A1A6398}">
+													<Language>Chinese</Language>
+													<AudioFile>002_Vo_Int_Hun_Battle_Charge_Release_Heavy_09 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="906070936"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_Vo_Int_Hun_Battle_Charge_Release_Heavy_09 (Chinese)" ID="{78C5407D-8E72-416C-A9D5-2B061A1A6398}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_Vo_Int_Hun_Battle_Charge_Release_Heavy_05 (Chinese)" ID="{5066AC31-C0D5-43FE-858A-8DB6FD0A5FCF}" ShortID="654055296">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_Vo_Int_Hun_Battle_Charge_Release_Heavy_05 (Chinese)" ID="{F975B626-F70C-4914-981D-6DE0C7821A45}">
+													<Language>Chinese</Language>
+													<AudioFile>003_Vo_Int_Hun_Battle_Charge_Release_Heavy_05 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="259421291"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_Vo_Int_Hun_Battle_Charge_Release_Heavy_05 (Chinese)" ID="{F975B626-F70C-4914-981D-6DE0C7821A45}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_Vo_Int_Hun_Battle_Charge_Release_Heavy_11 (Chinese)" ID="{062A37B6-ADF0-4CCD-81A7-EEC9C19600B5}" ShortID="727263369">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_Vo_Int_Hun_Battle_Charge_Release_Heavy_11 (Chinese)" ID="{E6F03E07-3A1A-475E-A719-5561471C5E28}">
+													<Language>Chinese</Language>
+													<AudioFile>004_Vo_Int_Hun_Battle_Charge_Release_Heavy_11 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="733346002"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_Vo_Int_Hun_Battle_Charge_Release_Heavy_11 (Chinese)" ID="{E6F03E07-3A1A-475E-A719-5561471C5E28}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_Vo_Int_Hun_Battle_Charge_Release_Heavy_06 (Chinese)" ID="{D7BB1D4D-524E-40D6-9D72-AA186F9EB335}" ShortID="513840675">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_Vo_Int_Hun_Battle_Charge_Release_Heavy_06 (Chinese)" ID="{4E0F4853-C36E-42AA-9307-019BD58E4164}">
+													<Language>Chinese</Language>
+													<AudioFile>005_Vo_Int_Hun_Battle_Charge_Release_Heavy_06 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="829826719"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_Vo_Int_Hun_Battle_Charge_Release_Heavy_06 (Chinese)" ID="{4E0F4853-C36E-42AA-9307-019BD58E4164}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_Vo_Int_Hun_Battle_Charge_Release_Heavy_07 (Chinese)" ID="{97B8F7B5-17FC-40D1-AD28-3992ADB71748}" ShortID="346107922">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_Vo_Int_Hun_Battle_Charge_Release_Heavy_07 (Chinese)" ID="{7415297D-F44B-49BF-8B03-FC9E121373C9}">
+													<Language>Chinese</Language>
+													<AudioFile>006_Vo_Int_Hun_Battle_Charge_Release_Heavy_07 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="580386909"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_Vo_Int_Hun_Battle_Charge_Release_Heavy_07 (Chinese)" ID="{7415297D-F44B-49BF-8B03-FC9E121373C9}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_Vo_Int_Hun_Battle_Charge_Release_Heavy_02 (Chinese)" ID="{AA92FC3A-FCDD-4666-93C6-69C5053AC934}" ShortID="379351721">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_Vo_Int_Hun_Battle_Charge_Release_Heavy_02 (Chinese)" ID="{DE7C6558-7C70-4508-9F78-55B7429AE198}">
+													<Language>Chinese</Language>
+													<AudioFile>007_Vo_Int_Hun_Battle_Charge_Release_Heavy_02 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="476947756"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_Vo_Int_Hun_Battle_Charge_Release_Heavy_02 (Chinese)" ID="{DE7C6558-7C70-4508-9F78-55B7429AE198}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="008_Vo_Int_Hun_Battle_Charge_Release_Heavy_01 (Chinese)" ID="{122AAB9A-E086-437E-A297-DA1443EB1CAB}" ShortID="1071716992">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="008_Vo_Int_Hun_Battle_Charge_Release_Heavy_01 (Chinese)" ID="{B9E8336C-88F2-4B65-8017-483363F13411}">
+													<Language>Chinese</Language>
+													<AudioFile>008_Vo_Int_Hun_Battle_Charge_Release_Heavy_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="725696809"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="008_Vo_Int_Hun_Battle_Charge_Release_Heavy_01 (Chinese)" ID="{B9E8336C-88F2-4B65-8017-483363F13411}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="009_Vo_Int_Hun_Battle_Charge_Release_Heavy_10 (Chinese)" ID="{B8D4EF9F-59C4-4751-A56C-844CC4C9D352}" ShortID="1013083479">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="009_Vo_Int_Hun_Battle_Charge_Release_Heavy_10 (Chinese)" ID="{2BC6FAE4-9E58-4CE6-B669-6D210A05AC1A}">
+													<Language>Chinese</Language>
+													<AudioFile>009_Vo_Int_Hun_Battle_Charge_Release_Heavy_10 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="361529652"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="009_Vo_Int_Hun_Battle_Charge_Release_Heavy_10 (Chinese)" ID="{2BC6FAE4-9E58-4CE6-B669-6D210A05AC1A}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="010_Vo_Int_Hun_Battle_Charge_Release_Heavy_08 (Chinese)" ID="{26C92DE4-BB5A-4B9B-933C-F9149FA38A3A}" ShortID="276287">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="010_Vo_Int_Hun_Battle_Charge_Release_Heavy_08 (Chinese)" ID="{FD67158E-438B-4035-BFFA-3E8F388A2453}">
+													<Language>Chinese</Language>
+													<AudioFile>010_Vo_Int_Hun_Battle_Charge_Release_Heavy_08 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="630157706"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="010_Vo_Int_Hun_Battle_Charge_Release_Heavy_08 (Chinese)" ID="{FD67158E-438B-4035-BFFA-3E8F388A2453}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SFX_Combat_Vo_Hun_Charge_Release_Light" ID="{77D1403E-7FE0-4B88-AC02-20F95117D8DC}" ShortID="983710374">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_Vo_Int_Hun_Battle_Charge_Release_Light_01 (Chinese)" ID="{110B02A7-029E-479D-86DA-7FE34A15A8C9}" ShortID="192643586">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_Vo_Int_Hun_Battle_Charge_Release_Light_01 (Chinese)" ID="{68A396E9-703D-499D-8B0F-8A56E48812D4}">
+													<Language>Chinese</Language>
+													<AudioFile>000_Vo_Int_Hun_Battle_Charge_Release_Light_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="139493047"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_Vo_Int_Hun_Battle_Charge_Release_Light_01 (Chinese)" ID="{68A396E9-703D-499D-8B0F-8A56E48812D4}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_Vo_Int_Hun_Battle_Charge_Release_Light_06 (Chinese)" ID="{05259412-1FD5-4782-82B8-B40E95CFF8D3}" ShortID="324886166">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_Vo_Int_Hun_Battle_Charge_Release_Light_06 (Chinese)" ID="{C10ADC43-0945-4A4E-9561-86E09D2552F9}">
+													<Language>Chinese</Language>
+													<AudioFile>001_Vo_Int_Hun_Battle_Charge_Release_Light_06 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="7748693"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_Vo_Int_Hun_Battle_Charge_Release_Light_06 (Chinese)" ID="{C10ADC43-0945-4A4E-9561-86E09D2552F9}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_Vo_Int_Hun_Battle_Charge_Release_Light_05 (Chinese)" ID="{E44989DE-8BC8-4DE7-877F-C732B026918D}" ShortID="817233456">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_Vo_Int_Hun_Battle_Charge_Release_Light_05 (Chinese)" ID="{AA6EE710-7C94-44C7-8B51-90BA556C5B87}">
+													<Language>Chinese</Language>
+													<AudioFile>002_Vo_Int_Hun_Battle_Charge_Release_Light_05 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1004190655"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_Vo_Int_Hun_Battle_Charge_Release_Light_05 (Chinese)" ID="{AA6EE710-7C94-44C7-8B51-90BA556C5B87}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_Vo_Int_Hun_Battle_Charge_Release_Light_08 (Chinese)" ID="{6F8BE724-AD1C-47AC-8265-A27834FC77E1}" ShortID="461149221">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_Vo_Int_Hun_Battle_Charge_Release_Light_08 (Chinese)" ID="{5F2A43E3-9C07-498F-A308-DCBFD9E1F1DE}">
+													<Language>Chinese</Language>
+													<AudioFile>003_Vo_Int_Hun_Battle_Charge_Release_Light_08 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="397032425"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_Vo_Int_Hun_Battle_Charge_Release_Light_08 (Chinese)" ID="{5F2A43E3-9C07-498F-A308-DCBFD9E1F1DE}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_Vo_Int_Hun_Battle_Charge_Release_Light_04 (Chinese)" ID="{A0C7E09E-E6DF-4100-B0BC-EF25EC533E20}" ShortID="839468474">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_Vo_Int_Hun_Battle_Charge_Release_Light_04 (Chinese)" ID="{F7288378-234B-419C-BA47-239D08ADC603}">
+													<Language>Chinese</Language>
+													<AudioFile>004_Vo_Int_Hun_Battle_Charge_Release_Light_04 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="420786419"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_Vo_Int_Hun_Battle_Charge_Release_Light_04 (Chinese)" ID="{F7288378-234B-419C-BA47-239D08ADC603}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_Vo_Int_Hun_Battle_Charge_Release_Light_03 (Chinese)" ID="{6FF09F86-EE5A-4C24-B812-424C2718582B}" ShortID="961385897">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_Vo_Int_Hun_Battle_Charge_Release_Light_03 (Chinese)" ID="{91E8636B-5B9B-4D6B-B5C4-F5F7DADF79B3}">
+													<Language>Chinese</Language>
+													<AudioFile>005_Vo_Int_Hun_Battle_Charge_Release_Light_03 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="682270693"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_Vo_Int_Hun_Battle_Charge_Release_Light_03 (Chinese)" ID="{91E8636B-5B9B-4D6B-B5C4-F5F7DADF79B3}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_Vo_Int_Hun_Battle_Charge_Release_Light_07 (Chinese)" ID="{AEA45679-62BA-4EB9-98CC-F997B86F6550}" ShortID="288258227">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_Vo_Int_Hun_Battle_Charge_Release_Light_07 (Chinese)" ID="{D225844D-DF73-4BF9-9CC6-8EFB5E5EBF92}">
+													<Language>Chinese</Language>
+													<AudioFile>006_Vo_Int_Hun_Battle_Charge_Release_Light_07 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="440325325"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_Vo_Int_Hun_Battle_Charge_Release_Light_07 (Chinese)" ID="{D225844D-DF73-4BF9-9CC6-8EFB5E5EBF92}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_Vo_Int_Hun_Battle_Charge_Release_Light_02 (Chinese)" ID="{096A12A6-7DEB-4E73-B3C7-D7E009A4084B}" ShortID="310420941">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_Vo_Int_Hun_Battle_Charge_Release_Light_02 (Chinese)" ID="{893336A9-BBD1-48AC-A451-60078C42FD3D}">
+													<Language>Chinese</Language>
+													<AudioFile>007_Vo_Int_Hun_Battle_Charge_Release_Light_02 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="402228612"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_Vo_Int_Hun_Battle_Charge_Release_Light_02 (Chinese)" ID="{893336A9-BBD1-48AC-A451-60078C42FD3D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SFX_Combat_Vo_Hun_Charge_Short" ID="{F84DD93C-D9DE-4520-ADEF-38BC473FA844}" ShortID="942051811">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_Vo_Int_Hun_Battle_Charge_Short_07 (Chinese)" ID="{638D6C4E-3F82-485E-80C5-F5DF18CA60B8}" ShortID="994248516">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_Vo_Int_Hun_Battle_Charge_Short_07 (Chinese)" ID="{FF282B23-F772-4D7B-B3ED-E0A30FC4D7A3}">
+													<Language>Chinese</Language>
+													<AudioFile>000_Vo_Int_Hun_Battle_Charge_Short_07 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="429584830"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_Vo_Int_Hun_Battle_Charge_Short_07 (Chinese)" ID="{FF282B23-F772-4D7B-B3ED-E0A30FC4D7A3}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_Vo_Int_Hun_Battle_Charge_Short_04 (Chinese)" ID="{2A385848-B35F-4598-8470-E70C9B0A203F}" ShortID="1041814304">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_Vo_Int_Hun_Battle_Charge_Short_04 (Chinese)" ID="{57930852-7262-4929-BC92-770CB807471E}">
+													<Language>Chinese</Language>
+													<AudioFile>001_Vo_Int_Hun_Battle_Charge_Short_04 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="794826582"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_Vo_Int_Hun_Battle_Charge_Short_04 (Chinese)" ID="{57930852-7262-4929-BC92-770CB807471E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_Vo_Int_Hun_Battle_Charge_Short_05 (Chinese)" ID="{3AA46968-54DD-4B74-98F2-AF46643C2A1E}" ShortID="492690190">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_Vo_Int_Hun_Battle_Charge_Short_05 (Chinese)" ID="{9772172E-70E1-4A55-8FE1-5DFFD5867F07}">
+													<Language>Chinese</Language>
+													<AudioFile>002_Vo_Int_Hun_Battle_Charge_Short_05 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="294123439"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_Vo_Int_Hun_Battle_Charge_Short_05 (Chinese)" ID="{9772172E-70E1-4A55-8FE1-5DFFD5867F07}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_Vo_Int_Hun_Battle_Charge_Short_08 (Chinese)" ID="{8B3EAEB2-4E99-494D-9F49-62A7DB89CF20}" ShortID="296320369">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_Vo_Int_Hun_Battle_Charge_Short_08 (Chinese)" ID="{F7865A6D-0F7C-4543-B827-8291F0877360}">
+													<Language>Chinese</Language>
+													<AudioFile>003_Vo_Int_Hun_Battle_Charge_Short_08 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="634411664"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_Vo_Int_Hun_Battle_Charge_Short_08 (Chinese)" ID="{F7865A6D-0F7C-4543-B827-8291F0877360}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_Vo_Int_Hun_Battle_Charge_Short_06 (Chinese)" ID="{F7AC6291-1F89-4376-892D-FC42A0D108D2}" ShortID="227740254">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_Vo_Int_Hun_Battle_Charge_Short_06 (Chinese)" ID="{B675921D-84C7-44B5-BD34-1FC28C7BD767}">
+													<Language>Chinese</Language>
+													<AudioFile>004_Vo_Int_Hun_Battle_Charge_Short_06 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="879420733"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_Vo_Int_Hun_Battle_Charge_Short_06 (Chinese)" ID="{B675921D-84C7-44B5-BD34-1FC28C7BD767}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_Vo_Int_Hun_Battle_Charge_Short_01 (Chinese)" ID="{BAD6B22C-6E04-48CA-A9F9-7BD038B9BCB7}" ShortID="963827934">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_Vo_Int_Hun_Battle_Charge_Short_01 (Chinese)" ID="{98B780F9-5ED9-4E8D-B2C7-298501722385}">
+													<Language>Chinese</Language>
+													<AudioFile>005_Vo_Int_Hun_Battle_Charge_Short_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="785141218"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_Vo_Int_Hun_Battle_Charge_Short_01 (Chinese)" ID="{98B780F9-5ED9-4E8D-B2C7-298501722385}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_Vo_Int_Hun_Battle_Charge_Short_09 (Chinese)" ID="{A7BF4983-0000-4327-83C9-31BA50ED1402}" ShortID="890714163">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_Vo_Int_Hun_Battle_Charge_Short_09 (Chinese)" ID="{CA9245AA-39EA-4DE5-BFB7-140CA77BA116}">
+													<Language>Chinese</Language>
+													<AudioFile>006_Vo_Int_Hun_Battle_Charge_Short_09 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="489214299"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_Vo_Int_Hun_Battle_Charge_Short_09 (Chinese)" ID="{CA9245AA-39EA-4DE5-BFB7-140CA77BA116}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_Vo_Int_Hun_Battle_Charge_Short_02 (Chinese)" ID="{ABA672E5-13F0-4E84-A6BE-0F82616FFE54}" ShortID="433895570">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_Vo_Int_Hun_Battle_Charge_Short_02 (Chinese)" ID="{F221073C-A71A-4FCC-A13C-517241B5E10E}">
+													<Language>Chinese</Language>
+													<AudioFile>007_Vo_Int_Hun_Battle_Charge_Short_02 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="753558574"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_Vo_Int_Hun_Battle_Charge_Short_02 (Chinese)" ID="{F221073C-A71A-4FCC-A13C-517241B5E10E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="008_Vo_Int_Hun_Battle_Charge_Short_03 (Chinese)" ID="{E158DD89-AE19-4DA1-941C-94857538EC96}" ShortID="890173157">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="008_Vo_Int_Hun_Battle_Charge_Short_03 (Chinese)" ID="{D12405E0-CD1B-4776-8014-0387DF02027C}">
+													<Language>Chinese</Language>
+													<AudioFile>008_Vo_Int_Hun_Battle_Charge_Short_03 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="414285572"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="008_Vo_Int_Hun_Battle_Charge_Short_03 (Chinese)" ID="{D12405E0-CD1B-4776-8014-0387DF02027C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SFX_Combat_VO_Hun_ChuZhao_01_DuanCu" ID="{74889031-2C92-4313-A72C-C7D678C9DCFC}" ShortID="824787598">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_72 (Chinese)" ID="{B3F0B4B4-0582-45A4-808E-DD992F0FE916}" ShortID="322466898">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_72 (Chinese)" ID="{54D2D81F-901E-4D73-A853-3CE18B839755}">
+													<Language>Chinese</Language>
+													<AudioFile>000_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_72 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="392800102"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_72 (Chinese)" ID="{54D2D81F-901E-4D73-A853-3CE18B839755}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_Vo_DuanCu_02 (Chinese)" ID="{DAE5351F-EBC3-457E-8C98-37EBE873FC96}" ShortID="429520449">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_Vo_DuanCu_02 (Chinese)" ID="{B2A4B16E-972D-4409-8365-0FFA7C1D4A8D}">
+													<Language>Chinese</Language>
+													<AudioFile>001_Vo_DuanCu_02 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="838566742"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_Vo_DuanCu_02 (Chinese)" ID="{B2A4B16E-972D-4409-8365-0FFA7C1D4A8D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_74 (Chinese)" ID="{C9F26E48-7A7A-41C3-A3EB-A61FC1A9201C}" ShortID="941023758">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_74 (Chinese)" ID="{F4255109-D156-40CB-9A32-6A00687772DD}">
+													<Language>Chinese</Language>
+													<AudioFile>002_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_74 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1002356895"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_74 (Chinese)" ID="{F4255109-D156-40CB-9A32-6A00687772DD}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_71 (Chinese)" ID="{E7419E71-7BF6-4C57-BB0D-1973F74304F6}" ShortID="35285273">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_71 (Chinese)" ID="{1FB9CA67-5924-41AD-A184-AE01838CCC4B}">
+													<Language>Chinese</Language>
+													<AudioFile>003_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_71 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="187620171"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_71 (Chinese)" ID="{1FB9CA67-5924-41AD-A184-AE01838CCC4B}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_Vo_DuanCu_01 (Chinese)" ID="{E61FE7EF-1397-447A-B7D4-26C6CF911171}" ShortID="994502862">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_Vo_DuanCu_01 (Chinese)" ID="{9DE11AA3-E003-4AB6-BFA8-88AFDE759ACE}">
+													<Language>Chinese</Language>
+													<AudioFile>004_Vo_DuanCu_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="194734280"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_Vo_DuanCu_01 (Chinese)" ID="{9DE11AA3-E003-4AB6-BFA8-88AFDE759ACE}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_73 (Chinese)" ID="{C0970951-C491-4026-8E78-B716947E56B8}" ShortID="1071190416">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_73 (Chinese)" ID="{8230988B-6D38-4AEA-B778-7FCAEDEBA2FC}">
+													<Language>Chinese</Language>
+													<AudioFile>005_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_73 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="654541870"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_73 (Chinese)" ID="{8230988B-6D38-4AEA-B778-7FCAEDEBA2FC}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_76 (Chinese)" ID="{9B3A7335-0C49-4AF7-9CC0-3B621D079057}" ShortID="329072313">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_76 (Chinese)" ID="{8BEF320E-DBA3-42A5-8702-FB3943E02E45}">
+													<Language>Chinese</Language>
+													<AudioFile>006_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_76 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="147269066"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_76 (Chinese)" ID="{8BEF320E-DBA3-42A5-8702-FB3943E02E45}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_75 (Chinese)" ID="{1D1323F0-B071-4D58-9458-A1705F68EDDE}" ShortID="500371783">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_75 (Chinese)" ID="{E61A2D11-2413-46F3-BDA7-F6F5C2DE723A}">
+													<Language>Chinese</Language>
+													<AudioFile>007_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_75 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1071744649"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_75 (Chinese)" ID="{E61A2D11-2413-46F3-BDA7-F6F5C2DE723A}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="008_Vo_DuanCu_03 (Chinese)" ID="{EA6E429C-073E-4817-B4F1-4BC2A9C96A29}" ShortID="508172904">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="008_Vo_DuanCu_03 (Chinese)" ID="{5C7D2704-825C-489B-B743-CF29F508858E}">
+													<Language>Chinese</Language>
+													<AudioFile>008_Vo_DuanCu_03 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="501577473"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="008_Vo_DuanCu_03 (Chinese)" ID="{5C7D2704-825C-489B-B743-CF29F508858E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="009_Vo_ShouShang_01 (Chinese)" ID="{B8349B15-492D-4E73-8540-89CD55DF7B64}" ShortID="1017691163">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="009_Vo_ShouShang_01 (Chinese)" ID="{FF806328-05BA-4367-9813-7372AFB30F20}">
+													<Language>Chinese</Language>
+													<AudioFile>009_Vo_ShouShang_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="444075135"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="009_Vo_ShouShang_01 (Chinese)" ID="{FF806328-05BA-4367-9813-7372AFB30F20}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SFX_Combat_Vo_Hun_Cough" ID="{13E5AE77-391C-48D0-9967-753EABC7EA33}" ShortID="126101427">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_Vo_Int_Hun_Battle_Cough_06 (Chinese)" ID="{0596DC55-50DD-4F72-A247-93AB28AE8947}" ShortID="625518850">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_Vo_Int_Hun_Battle_Cough_06 (Chinese)" ID="{CA12940E-2849-49A3-841F-8B5F57DF3A68}">
+													<Language>Chinese</Language>
+													<AudioFile>000_Vo_Int_Hun_Battle_Cough_06 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1004995030"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_Vo_Int_Hun_Battle_Cough_06 (Chinese)" ID="{CA12940E-2849-49A3-841F-8B5F57DF3A68}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_Vo_Int_Hun_Battle_Cough_08 (Chinese)" ID="{02346AB2-495F-47C6-805C-ABDE728BB26A}" ShortID="1011777048">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_Vo_Int_Hun_Battle_Cough_08 (Chinese)" ID="{13C4E2A9-0B85-4125-B572-94AFED34F3EE}">
+													<Language>Chinese</Language>
+													<AudioFile>001_Vo_Int_Hun_Battle_Cough_08 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="966290224"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_Vo_Int_Hun_Battle_Cough_08 (Chinese)" ID="{13C4E2A9-0B85-4125-B572-94AFED34F3EE}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_Vo_Int_Hun_Battle_Cough_03 (Chinese)" ID="{59DFB2B7-EDB7-4D5D-BD26-3F66D530569B}" ShortID="851536863">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_Vo_Int_Hun_Battle_Cough_03 (Chinese)" ID="{0951F9C7-4E98-48BD-B052-467E1A62CB53}">
+													<Language>Chinese</Language>
+													<AudioFile>002_Vo_Int_Hun_Battle_Cough_03 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="586145561"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_Vo_Int_Hun_Battle_Cough_03 (Chinese)" ID="{0951F9C7-4E98-48BD-B052-467E1A62CB53}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_Vo_Int_Hun_Battle_Cough_04 (Chinese)" ID="{505235F0-B169-4634-A2E9-61AF2040A5C0}" ShortID="470894214">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_Vo_Int_Hun_Battle_Cough_04 (Chinese)" ID="{4CC45C3A-46FC-42B6-8B75-C185E58C41C1}">
+													<Language>Chinese</Language>
+													<AudioFile>003_Vo_Int_Hun_Battle_Cough_04 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="236105144"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_Vo_Int_Hun_Battle_Cough_04 (Chinese)" ID="{4CC45C3A-46FC-42B6-8B75-C185E58C41C1}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_Vo_Int_Hun_Battle_Cough_07 (Chinese)" ID="{41CC8BB9-984F-4C40-AE30-E4C6B08374C1}" ShortID="853338831">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_Vo_Int_Hun_Battle_Cough_07 (Chinese)" ID="{B2762786-AFB0-48EF-BB0E-2BCFF4284A10}">
+													<Language>Chinese</Language>
+													<AudioFile>004_Vo_Int_Hun_Battle_Cough_07 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="366650890"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_Vo_Int_Hun_Battle_Cough_07 (Chinese)" ID="{B2762786-AFB0-48EF-BB0E-2BCFF4284A10}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_Vo_Int_Hun_Battle_Cough_02 (Chinese)" ID="{EC1C4CEE-EA80-4ABD-8274-BA1393EDF8E5}" ShortID="641534614">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_Vo_Int_Hun_Battle_Cough_02 (Chinese)" ID="{6515B59D-0D5A-4BE8-AA7E-B24FC86CDE8E}">
+													<Language>Chinese</Language>
+													<AudioFile>005_Vo_Int_Hun_Battle_Cough_02 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="358765068"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_Vo_Int_Hun_Battle_Cough_02 (Chinese)" ID="{6515B59D-0D5A-4BE8-AA7E-B24FC86CDE8E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_Vo_Int_Hun_Battle_Cough_01 (Chinese)" ID="{5E021E66-AC8F-49C8-B022-F9DFE26F0CD7}" ShortID="879564016">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_Vo_Int_Hun_Battle_Cough_01 (Chinese)" ID="{30DE9B87-6FD3-41FE-AFE4-3FE472B0DEAF}">
+													<Language>Chinese</Language>
+													<AudioFile>006_Vo_Int_Hun_Battle_Cough_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="436817965"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_Vo_Int_Hun_Battle_Cough_01 (Chinese)" ID="{30DE9B87-6FD3-41FE-AFE4-3FE472B0DEAF}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_Vo_Int_Hun_Battle_Cough_05 (Chinese)" ID="{5ECF6B72-C1B5-4F02-89A7-2FF394514B70}" ShortID="290063188">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_Vo_Int_Hun_Battle_Cough_05 (Chinese)" ID="{FF760C79-7BA0-4F19-921F-DC6859438050}">
+													<Language>Chinese</Language>
+													<AudioFile>007_Vo_Int_Hun_Battle_Cough_05 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="4306719"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_Vo_Int_Hun_Battle_Cough_05 (Chinese)" ID="{FF760C79-7BA0-4F19-921F-DC6859438050}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SFX_Combat_VO_Hun_Hurt" ID="{8329037B-6B46-4550-ADB4-40E463A8253A}" ShortID="957505336">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_Vo_Plot_Hun_01 (Chinese)" ID="{BDE390C3-62ED-42B5-A947-100C8962A457}" ShortID="838764325">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_Vo_Plot_Hun_01 (Chinese)" ID="{E43831C6-8C7C-4BA6-A140-4EE41222B1CF}">
+													<Language>Chinese</Language>
+													<AudioFile>000_Vo_Plot_Hun_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="784549095"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_Vo_Plot_Hun_01 (Chinese)" ID="{E43831C6-8C7C-4BA6-A140-4EE41222B1CF}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_Vo_Int_Hun_Battle_Hurt_10 (Chinese)" ID="{F19F5E49-C0B0-4128-AFEE-79AE383F6BC0}" ShortID="409620157">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_Vo_Int_Hun_Battle_Hurt_10 (Chinese)" ID="{50D2B049-EBEE-4D93-A4D6-CD261026466E}">
+													<Language>Chinese</Language>
+													<AudioFile>001_Vo_Int_Hun_Battle_Hurt_10 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="815979267"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_Vo_Int_Hun_Battle_Hurt_10 (Chinese)" ID="{50D2B049-EBEE-4D93-A4D6-CD261026466E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_Vo_Int_Hun_Battle_Hurt_05 (Chinese)" ID="{461BCC1B-FC5F-40EC-A466-74464EAB3553}" ShortID="1044211817">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_Vo_Int_Hun_Battle_Hurt_05 (Chinese)" ID="{0F315DD1-9B41-40A7-AEA1-D21EF8FA52CD}">
+													<Language>Chinese</Language>
+													<AudioFile>002_Vo_Int_Hun_Battle_Hurt_05 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="482939369"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_Vo_Int_Hun_Battle_Hurt_05 (Chinese)" ID="{0F315DD1-9B41-40A7-AEA1-D21EF8FA52CD}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_Vo_Int_Hun_Battle_Hurt_11 (Chinese)" ID="{EE8B8105-74DF-4A91-B6EF-E214BDF9B2BC}" ShortID="495784594">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_Vo_Int_Hun_Battle_Hurt_11 (Chinese)" ID="{FAA3EB29-9B98-4BCB-882F-0EFE8C5621D3}">
+													<Language>Chinese</Language>
+													<AudioFile>003_Vo_Int_Hun_Battle_Hurt_11 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1016014788"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_Vo_Int_Hun_Battle_Hurt_11 (Chinese)" ID="{FAA3EB29-9B98-4BCB-882F-0EFE8C5621D3}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_Vo_Int_Hun_Battle_Hurt_01 (Chinese)" ID="{C49C4FCD-0BFF-4181-A8D9-45E6AF3D00BE}" ShortID="643006155">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_Vo_Int_Hun_Battle_Hurt_01 (Chinese)" ID="{D6078798-2773-4344-99B7-09B2BA0F667B}">
+													<Language>Chinese</Language>
+													<AudioFile>004_Vo_Int_Hun_Battle_Hurt_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="356415844"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_Vo_Int_Hun_Battle_Hurt_01 (Chinese)" ID="{D6078798-2773-4344-99B7-09B2BA0F667B}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_Vo_Int_Hun_Battle_Hurt_06 (Chinese)" ID="{EB597092-3A73-4149-938E-840ED56615AD}" ShortID="539389734">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_Vo_Int_Hun_Battle_Hurt_06 (Chinese)" ID="{3C77D222-8C9F-4EEB-B19E-675529DCA9EB}">
+													<Language>Chinese</Language>
+													<AudioFile>005_Vo_Int_Hun_Battle_Hurt_06 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="846523529"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_Vo_Int_Hun_Battle_Hurt_06 (Chinese)" ID="{3C77D222-8C9F-4EEB-B19E-675529DCA9EB}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_Vo_Int_Hun_Battle_Hurt_03 (Chinese)" ID="{9723DD40-286C-44B4-9FD7-757B9F0F3A50}" ShortID="760930454">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_Vo_Int_Hun_Battle_Hurt_03 (Chinese)" ID="{D4A0B6F3-B40A-4180-B59D-E9F81C685B34}">
+													<Language>Chinese</Language>
+													<AudioFile>006_Vo_Int_Hun_Battle_Hurt_03 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="808271018"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_Vo_Int_Hun_Battle_Hurt_03 (Chinese)" ID="{D4A0B6F3-B40A-4180-B59D-E9F81C685B34}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_Vo_Int_Hun_Battle_Hurt_14 (Chinese)" ID="{CB4E28EC-9C65-4A99-BB9D-25CEB3908F4E}" ShortID="190548920">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_Vo_Int_Hun_Battle_Hurt_14 (Chinese)" ID="{0534FBD0-9E63-4BC5-AA33-B04E722A5D5E}">
+													<Language>Chinese</Language>
+													<AudioFile>007_Vo_Int_Hun_Battle_Hurt_14 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="858091802"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_Vo_Int_Hun_Battle_Hurt_14 (Chinese)" ID="{0534FBD0-9E63-4BC5-AA33-B04E722A5D5E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="008_Vo_Plot_Hun_01 (Chinese)" ID="{68337EB3-EC86-45D4-B30E-791AA5A82396}" ShortID="1000446135">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="008_Vo_Plot_Hun_01 (Chinese)" ID="{607D0B11-CBD3-4376-9FBB-2B23A161629C}">
+													<Language>Chinese</Language>
+													<AudioFile>008_Vo_Plot_Hun_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="78819150"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="008_Vo_Plot_Hun_01 (Chinese)" ID="{607D0B11-CBD3-4376-9FBB-2B23A161629C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="009_Vo_Int_Hun_Battle_Hurt_08 (Chinese)" ID="{CBE89D38-DB17-478E-8DFA-146A50C19F50}" ShortID="101025067">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="009_Vo_Int_Hun_Battle_Hurt_08 (Chinese)" ID="{ED99A11A-E61C-4A64-B0E7-CD7A9F62DB6D}">
+													<Language>Chinese</Language>
+													<AudioFile>009_Vo_Int_Hun_Battle_Hurt_08 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="487064311"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="009_Vo_Int_Hun_Battle_Hurt_08 (Chinese)" ID="{ED99A11A-E61C-4A64-B0E7-CD7A9F62DB6D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="010_Vo_Int_Hun_Battle_Hurt_02 (Chinese)" ID="{D99F4B10-1389-4D4E-AD0F-E4D3574AF620}" ShortID="962719995">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="010_Vo_Int_Hun_Battle_Hurt_02 (Chinese)" ID="{C5C1F0C4-21B0-457A-BABA-B56D19563869}">
+													<Language>Chinese</Language>
+													<AudioFile>010_Vo_Int_Hun_Battle_Hurt_02 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="913485811"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="010_Vo_Int_Hun_Battle_Hurt_02 (Chinese)" ID="{C5C1F0C4-21B0-457A-BABA-B56D19563869}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="011_Vo_Int_Hun_Battle_Hurt_16 (Chinese)" ID="{4C4CE2B0-6F01-4A74-896D-0360FE690647}" ShortID="600130226">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="011_Vo_Int_Hun_Battle_Hurt_16 (Chinese)" ID="{7979E63B-1FB9-43A5-8E4A-0EA8F355F2E8}">
+													<Language>Chinese</Language>
+													<AudioFile>011_Vo_Int_Hun_Battle_Hurt_16 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="158168184"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="011_Vo_Int_Hun_Battle_Hurt_16 (Chinese)" ID="{7979E63B-1FB9-43A5-8E4A-0EA8F355F2E8}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="012_Vo_Int_Hun_Battle_Hurt_12 (Chinese)" ID="{6E73399F-3DFA-49BA-B066-BB3564AD7A77}" ShortID="697443147">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="012_Vo_Int_Hun_Battle_Hurt_12 (Chinese)" ID="{BEF86440-0920-4B5A-BE38-7A305B776A90}">
+													<Language>Chinese</Language>
+													<AudioFile>012_Vo_Int_Hun_Battle_Hurt_12 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="937003765"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="012_Vo_Int_Hun_Battle_Hurt_12 (Chinese)" ID="{BEF86440-0920-4B5A-BE38-7A305B776A90}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="013_Vo_Int_Hun_Battle_Hurt_09 (Chinese)" ID="{92F46579-B2AC-4A41-BC36-67C1B838DB0B}" ShortID="858809755">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="013_Vo_Int_Hun_Battle_Hurt_09 (Chinese)" ID="{0EBE9586-A883-4BA5-B6CD-BF50F9F61A14}">
+													<Language>Chinese</Language>
+													<AudioFile>013_Vo_Int_Hun_Battle_Hurt_09 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="741090855"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="013_Vo_Int_Hun_Battle_Hurt_09 (Chinese)" ID="{0EBE9586-A883-4BA5-B6CD-BF50F9F61A14}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="014_Vo_Int_Hun_Battle_Hurt_07 (Chinese)" ID="{27A66C1A-4C0D-4819-8610-D2C2E1D30CBE}" ShortID="776239269">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="014_Vo_Int_Hun_Battle_Hurt_07 (Chinese)" ID="{DEE7A2A4-BD03-4680-8988-39862F0C33E3}">
+													<Language>Chinese</Language>
+													<AudioFile>014_Vo_Int_Hun_Battle_Hurt_07 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="448203489"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="014_Vo_Int_Hun_Battle_Hurt_07 (Chinese)" ID="{DEE7A2A4-BD03-4680-8988-39862F0C33E3}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="015_Vo_ShouShang_01 (Chinese)" ID="{505CB7FC-963F-4255-A121-76396E64C3EE}" ShortID="917092206">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="015_Vo_ShouShang_01 (Chinese)" ID="{90F120ED-33D4-4C65-8764-32555F87349B}">
+													<Language>Chinese</Language>
+													<AudioFile>015_Vo_ShouShang_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1058194146"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="015_Vo_ShouShang_01 (Chinese)" ID="{90F120ED-33D4-4C65-8764-32555F87349B}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SFX_Combat_VO_Hun_Hurt_Heavy_Mix" ID="{24004C5D-EEC8-42C6-8A44-BD7BC6EC1E0F}" ShortID="447655771">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_Vo_Int_Hun_Battle_Hurt_Heavy_13 (Chinese)" ID="{116E7CD9-DBCF-4D3F-994C-BB0408CF7739}" ShortID="818569042">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_Vo_Int_Hun_Battle_Hurt_Heavy_13 (Chinese)" ID="{5F816A64-8539-4233-9B90-0BBABA9B3441}">
+													<Language>Chinese</Language>
+													<AudioFile>000_Vo_Int_Hun_Battle_Hurt_Heavy_13 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="732112249"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_Vo_Int_Hun_Battle_Hurt_Heavy_13 (Chinese)" ID="{5F816A64-8539-4233-9B90-0BBABA9B3441}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_Vo_Int_Hun_Battle_Hurt_Heavy_15 (Chinese)" ID="{B3D9A9FD-CAC4-49F4-9014-EE354C8AA830}" ShortID="845403586">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_Vo_Int_Hun_Battle_Hurt_Heavy_15 (Chinese)" ID="{9435F0B6-994A-41E3-BC3E-8582802B3318}">
+													<Language>Chinese</Language>
+													<AudioFile>001_Vo_Int_Hun_Battle_Hurt_Heavy_15 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="401306230"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_Vo_Int_Hun_Battle_Hurt_Heavy_15 (Chinese)" ID="{9435F0B6-994A-41E3-BC3E-8582802B3318}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_Vo_Int_Hun_Battle_Hurt_Heavy_09 (Chinese)" ID="{B7C1502C-EBAA-4F21-A77F-108EC3DD5DD6}" ShortID="650975783">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_Vo_Int_Hun_Battle_Hurt_Heavy_09 (Chinese)" ID="{5FC79975-F1BA-456B-82FA-FD4DD54B1ABF}">
+													<Language>Chinese</Language>
+													<AudioFile>002_Vo_Int_Hun_Battle_Hurt_Heavy_09 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="808855117"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_Vo_Int_Hun_Battle_Hurt_Heavy_09 (Chinese)" ID="{5FC79975-F1BA-456B-82FA-FD4DD54B1ABF}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_Vo_Int_Hun_Battle_Hurt_Heavy_07 (Chinese)" ID="{DE997EBD-2153-4973-9C80-B6E6EDE46341}" ShortID="909634875">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_Vo_Int_Hun_Battle_Hurt_Heavy_07 (Chinese)" ID="{6CDB8331-D6C8-47C2-98F8-4761FFD19FD5}">
+													<Language>Chinese</Language>
+													<AudioFile>003_Vo_Int_Hun_Battle_Hurt_Heavy_07 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="896970926"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_Vo_Int_Hun_Battle_Hurt_Heavy_07 (Chinese)" ID="{6CDB8331-D6C8-47C2-98F8-4761FFD19FD5}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_Vo_Int_Hun_Battle_Hurt_Heavy_10 (Chinese)" ID="{B0C306FB-24CF-40BD-B79B-88101088C9C2}" ShortID="247126447">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_Vo_Int_Hun_Battle_Hurt_Heavy_10 (Chinese)" ID="{30F64900-C6A6-4C1B-852B-5BB1EFD5F282}">
+													<Language>Chinese</Language>
+													<AudioFile>004_Vo_Int_Hun_Battle_Hurt_Heavy_10 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="240241180"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_Vo_Int_Hun_Battle_Hurt_Heavy_10 (Chinese)" ID="{30F64900-C6A6-4C1B-852B-5BB1EFD5F282}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_Vo_Int_Hun_Battle_Hurt_Heavy_14 (Chinese)" ID="{AA4E0145-13F3-46CC-96A0-6C44C2D8417B}" ShortID="1043200409">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_Vo_Int_Hun_Battle_Hurt_Heavy_14 (Chinese)" ID="{8740C4AF-327F-4E0A-8829-81799511A968}">
+													<Language>Chinese</Language>
+													<AudioFile>005_Vo_Int_Hun_Battle_Hurt_Heavy_14 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="145556127"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_Vo_Int_Hun_Battle_Hurt_Heavy_14 (Chinese)" ID="{8740C4AF-327F-4E0A-8829-81799511A968}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_Vo_Int_Hun_Battle_Hurt_Heavy_01 (Chinese)" ID="{2966314F-64D3-4AFC-8611-1A3A7DA4D88F}" ShortID="666929809">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_Vo_Int_Hun_Battle_Hurt_Heavy_01 (Chinese)" ID="{84B22CB7-55D4-4428-B958-8CA689D7D5D6}">
+													<Language>Chinese</Language>
+													<AudioFile>006_Vo_Int_Hun_Battle_Hurt_Heavy_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="438359718"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_Vo_Int_Hun_Battle_Hurt_Heavy_01 (Chinese)" ID="{84B22CB7-55D4-4428-B958-8CA689D7D5D6}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_Vo_Int_Hun_Battle_Hurt_Heavy_03 (Chinese)" ID="{D7F2D1FB-4667-48D0-915D-B3ABA7808F8B}" ShortID="348118876">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_Vo_Int_Hun_Battle_Hurt_Heavy_03 (Chinese)" ID="{624EF623-85C2-48B3-A839-6739B08DD5C4}">
+													<Language>Chinese</Language>
+													<AudioFile>007_Vo_Int_Hun_Battle_Hurt_Heavy_03 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="873795392"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_Vo_Int_Hun_Battle_Hurt_Heavy_03 (Chinese)" ID="{624EF623-85C2-48B3-A839-6739B08DD5C4}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="008_Vo_Int_Hun_Battle_Hurt_Heavy_11 (Chinese)" ID="{C1644C63-E419-4700-AAC8-8906F838CE0E}" ShortID="412969499">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="008_Vo_Int_Hun_Battle_Hurt_Heavy_11 (Chinese)" ID="{A9D45593-B0F8-4F41-BD03-B57E64B55991}">
+													<Language>Chinese</Language>
+													<AudioFile>008_Vo_Int_Hun_Battle_Hurt_Heavy_11 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="783817670"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="008_Vo_Int_Hun_Battle_Hurt_Heavy_11 (Chinese)" ID="{A9D45593-B0F8-4F41-BD03-B57E64B55991}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="009_Vo_Int_Hun_Battle_Hurt_Heavy_05 (Chinese)" ID="{F4E0D4D7-05EA-4E1D-B12E-5F885B87B630}" ShortID="534156355">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="009_Vo_Int_Hun_Battle_Hurt_Heavy_05 (Chinese)" ID="{B278177A-401A-456E-BF24-EFEB86B85D5D}">
+													<Language>Chinese</Language>
+													<AudioFile>009_Vo_Int_Hun_Battle_Hurt_Heavy_05 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="797675530"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="009_Vo_Int_Hun_Battle_Hurt_Heavy_05 (Chinese)" ID="{B278177A-401A-456E-BF24-EFEB86B85D5D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="010_Vo_Int_Hun_Battle_Hurt_Heavy_12 (Chinese)" ID="{E35BB6FE-E026-4E51-8F61-7D6511CD1461}" ShortID="120610314">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="010_Vo_Int_Hun_Battle_Hurt_Heavy_12 (Chinese)" ID="{C35F87EB-F6C2-4024-A44D-7EA2646A48C7}">
+													<Language>Chinese</Language>
+													<AudioFile>010_Vo_Int_Hun_Battle_Hurt_Heavy_12 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="919534131"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="010_Vo_Int_Hun_Battle_Hurt_Heavy_12 (Chinese)" ID="{C35F87EB-F6C2-4024-A44D-7EA2646A48C7}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="011_Vo_Int_Hun_Battle_Hurt_Heavy_04 (Chinese)" ID="{A524BE6D-95A8-48CF-A0C0-3CE6E819598D}" ShortID="836578075">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="011_Vo_Int_Hun_Battle_Hurt_Heavy_04 (Chinese)" ID="{D40CBFDF-E10D-430D-8BD2-EB7CCE65F6F9}">
+													<Language>Chinese</Language>
+													<AudioFile>011_Vo_Int_Hun_Battle_Hurt_Heavy_04 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="24726313"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="011_Vo_Int_Hun_Battle_Hurt_Heavy_04 (Chinese)" ID="{D40CBFDF-E10D-430D-8BD2-EB7CCE65F6F9}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="012_Vo_Int_Hun_Battle_Hurt_Heavy_06 (Chinese)" ID="{EF222298-2D19-4031-A1B6-7D32C479AF07}" ShortID="480906222">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="012_Vo_Int_Hun_Battle_Hurt_Heavy_06 (Chinese)" ID="{3D74BBD4-D2F5-4AD1-B040-7B62B84D0A85}">
+													<Language>Chinese</Language>
+													<AudioFile>012_Vo_Int_Hun_Battle_Hurt_Heavy_06 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="193349749"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="012_Vo_Int_Hun_Battle_Hurt_Heavy_06 (Chinese)" ID="{3D74BBD4-D2F5-4AD1-B040-7B62B84D0A85}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="013_Vo_Int_Hun_Battle_Hurt_Heavy_02 (Chinese)" ID="{4F398DB9-F11E-4086-BC63-201BE411BEBE}" ShortID="839939917">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="013_Vo_Int_Hun_Battle_Hurt_Heavy_02 (Chinese)" ID="{6AAE4A3B-15C8-4093-9ABC-DCB096441089}">
+													<Language>Chinese</Language>
+													<AudioFile>013_Vo_Int_Hun_Battle_Hurt_Heavy_02 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="287292262"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="013_Vo_Int_Hun_Battle_Hurt_Heavy_02 (Chinese)" ID="{6AAE4A3B-15C8-4093-9ABC-DCB096441089}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="014_Vo_Int_Hun_Battle_Hurt_Heavy_08 (Chinese)" ID="{363A7A43-3018-4DE0-B99C-54BC812B508F}" ShortID="575755755">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="014_Vo_Int_Hun_Battle_Hurt_Heavy_08 (Chinese)" ID="{6FE0016C-E420-4115-9F6A-28C3BDF1C877}">
+													<Language>Chinese</Language>
+													<AudioFile>014_Vo_Int_Hun_Battle_Hurt_Heavy_08 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="406808548"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="014_Vo_Int_Hun_Battle_Hurt_Heavy_08 (Chinese)" ID="{6FE0016C-E420-4115-9F6A-28C3BDF1C877}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SFX_Combat_VO_Hun_ShouZhao_LongBlade" ID="{D98D9E34-CDE3-430D-BACB-90964630CBDC}" ShortID="464112012">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_SFX_Combat_VO_Hun_Attack_Heavy_25 (Chinese)" ID="{31D47CDC-61FC-49C6-B45E-8A669C046CB8}" ShortID="491259740">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_SFX_Combat_VO_Hun_Attack_Heavy_25 (Chinese)" ID="{5A416565-F856-496C-8816-1F13A7FBB138}">
+													<Language>Chinese</Language>
+													<AudioFile>000_SFX_Combat_VO_Hun_Attack_Heavy_25 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="837962957"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_SFX_Combat_VO_Hun_Attack_Heavy_25 (Chinese)" ID="{5A416565-F856-496C-8816-1F13A7FBB138}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_SFX_Combat_VO_Hun_Attack_Heavy_17 (Chinese)" ID="{EEBE0A47-3FB8-40EB-9F32-240E58E7D2B0}" ShortID="109380774">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_SFX_Combat_VO_Hun_Attack_Heavy_17 (Chinese)" ID="{F8443F94-58DA-4EEB-B566-225A4EE10B6D}">
+													<Language>Chinese</Language>
+													<AudioFile>001_SFX_Combat_VO_Hun_Attack_Heavy_17 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="699350961"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_SFX_Combat_VO_Hun_Attack_Heavy_17 (Chinese)" ID="{F8443F94-58DA-4EEB-B566-225A4EE10B6D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_SFX_Combat_VO_Hun_Attack_Heavy_11 (Chinese)" ID="{67AE4C30-5848-4512-B18B-941540B7357F}" ShortID="982122194">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_SFX_Combat_VO_Hun_Attack_Heavy_11 (Chinese)" ID="{DF7C6C07-1F2F-4BBB-8D45-18996E12106E}">
+													<Language>Chinese</Language>
+													<AudioFile>002_SFX_Combat_VO_Hun_Attack_Heavy_11 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="702129165"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_SFX_Combat_VO_Hun_Attack_Heavy_11 (Chinese)" ID="{DF7C6C07-1F2F-4BBB-8D45-18996E12106E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_SFX_Combat_VO_Hun_Attack_Heavy_01 (Chinese)" ID="{0E11EFAC-2EAB-49E5-BC15-E2223FF3EB6E}" ShortID="288487484">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_SFX_Combat_VO_Hun_Attack_Heavy_01 (Chinese)" ID="{16F679B8-0C72-4CBE-A52C-D6044F44A2BE}">
+													<Language>Chinese</Language>
+													<AudioFile>003_SFX_Combat_VO_Hun_Attack_Heavy_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="829283879"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_SFX_Combat_VO_Hun_Attack_Heavy_01 (Chinese)" ID="{16F679B8-0C72-4CBE-A52C-D6044F44A2BE}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_SFX_Combat_VO_Hun_Attack_Heavy_24 (Chinese)" ID="{3B9939BA-5209-443E-A5D2-63E7299E353C}" ShortID="476010506">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_SFX_Combat_VO_Hun_Attack_Heavy_24 (Chinese)" ID="{06F5D497-8F0A-41F3-B9C0-735DF62D082E}">
+													<Language>Chinese</Language>
+													<AudioFile>004_SFX_Combat_VO_Hun_Attack_Heavy_24 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="670968023"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_SFX_Combat_VO_Hun_Attack_Heavy_24 (Chinese)" ID="{06F5D497-8F0A-41F3-B9C0-735DF62D082E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_SFX_Combat_VO_Hun_Attack_Heavy_23 (Chinese)" ID="{F995DCE3-86C5-4C5B-AD46-29671A2DFE94}" ShortID="401186848">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_SFX_Combat_VO_Hun_Attack_Heavy_23 (Chinese)" ID="{A7513CC9-7BC9-4B9A-9CBA-F68E12948179}">
+													<Language>Chinese</Language>
+													<AudioFile>005_SFX_Combat_VO_Hun_Attack_Heavy_23 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="26072389"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_SFX_Combat_VO_Hun_Attack_Heavy_23 (Chinese)" ID="{A7513CC9-7BC9-4B9A-9CBA-F68E12948179}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_SFX_Combat_VO_Hun_Attack_Heavy_26 (Chinese)" ID="{DE2ED3FB-C949-42E2-988B-B51BB4AFF4CA}" ShortID="952659018">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_SFX_Combat_VO_Hun_Attack_Heavy_26 (Chinese)" ID="{B187CDE8-309A-4EF0-8554-E0FA439ACA7A}">
+													<Language>Chinese</Language>
+													<AudioFile>006_SFX_Combat_VO_Hun_Attack_Heavy_26 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="198694224"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_SFX_Combat_VO_Hun_Attack_Heavy_26 (Chinese)" ID="{B187CDE8-309A-4EF0-8554-E0FA439ACA7A}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_SFX_Combat_VO_Hun_Attack_Heavy_14 (Chinese)" ID="{D62377F5-A346-4CB8-87F1-F5CB48075762}" ShortID="963106253">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_SFX_Combat_VO_Hun_Attack_Heavy_14 (Chinese)" ID="{ED0B805B-76C2-4868-BBFE-141678F36A9B}">
+													<Language>Chinese</Language>
+													<AudioFile>007_SFX_Combat_VO_Hun_Attack_Heavy_14 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1031361323"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_SFX_Combat_VO_Hun_Attack_Heavy_14 (Chinese)" ID="{ED0B805B-76C2-4868-BBFE-141678F36A9B}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="008_SFX_Combat_VO_Hun_Attack_Heavy_03 (Chinese)" ID="{1B0D45CE-D551-4EF5-B51C-8404DDAE4524}" ShortID="71254295">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="008_SFX_Combat_VO_Hun_Attack_Heavy_03 (Chinese)" ID="{6FB7358F-C915-4925-8405-36BC1E1F80DD}">
+													<Language>Chinese</Language>
+													<AudioFile>008_SFX_Combat_VO_Hun_Attack_Heavy_03 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="211541767"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="008_SFX_Combat_VO_Hun_Attack_Heavy_03 (Chinese)" ID="{6FB7358F-C915-4925-8405-36BC1E1F80DD}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SFX_Combat_VO_Hun_XiQi_01" ID="{6084CE92-EBFE-46C0-8632-EEC1B9A31A9B}" ShortID="241740824">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_SFX_Combat_VO_Hun_DuanCuHuXi_12 (Chinese)" ID="{B60579EF-12CE-4D50-916A-DEB55AD1A7BA}" ShortID="509959599">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_SFX_Combat_VO_Hun_DuanCuHuXi_12 (Chinese)" ID="{B94978B8-2EA9-4558-8DD8-BC5F558C36EE}">
+													<Language>Chinese</Language>
+													<AudioFile>000_SFX_Combat_VO_Hun_DuanCuHuXi_12 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="195184353"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_SFX_Combat_VO_Hun_DuanCuHuXi_12 (Chinese)" ID="{B94978B8-2EA9-4558-8DD8-BC5F558C36EE}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_SFX_Combat_VO_Hun_DuanCuHuXi_01 (Chinese)" ID="{93433730-224A-4CAC-B49A-022F832FE2EB}" ShortID="342573845">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_SFX_Combat_VO_Hun_DuanCuHuXi_01 (Chinese)" ID="{FB65238D-C40C-405C-9898-C41E198AD881}">
+													<Language>Chinese</Language>
+													<AudioFile>001_SFX_Combat_VO_Hun_DuanCuHuXi_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="63950593"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_SFX_Combat_VO_Hun_DuanCuHuXi_01 (Chinese)" ID="{FB65238D-C40C-405C-9898-C41E198AD881}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_SFX_Combat_VO_Hun_DuanCuHuXi_10 (Chinese)" ID="{34188527-F61A-4DDC-8C9B-E7BA779F950D}" ShortID="709829318">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_SFX_Combat_VO_Hun_DuanCuHuXi_10 (Chinese)" ID="{10CD41FF-2268-47C6-A4CF-BCB79B2F6984}">
+													<Language>Chinese</Language>
+													<AudioFile>002_SFX_Combat_VO_Hun_DuanCuHuXi_10 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="381083156"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_SFX_Combat_VO_Hun_DuanCuHuXi_10 (Chinese)" ID="{10CD41FF-2268-47C6-A4CF-BCB79B2F6984}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_SFX_Combat_VO_Hun_DuanCuHuXi_15 (Chinese)" ID="{02B68B3C-F59E-4772-9767-F20875C81EED}" ShortID="336153282">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_SFX_Combat_VO_Hun_DuanCuHuXi_15 (Chinese)" ID="{C1418B53-B9FD-471F-99A0-E7F6D8F3B27C}">
+													<Language>Chinese</Language>
+													<AudioFile>003_SFX_Combat_VO_Hun_DuanCuHuXi_15 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="73131953"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_SFX_Combat_VO_Hun_DuanCuHuXi_15 (Chinese)" ID="{C1418B53-B9FD-471F-99A0-E7F6D8F3B27C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_SFX_Combat_VO_Hun_DuanCuHuXi_14 (Chinese)" ID="{65B9390B-E0D5-4CAD-8517-C306B5887301}" ShortID="387422819">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_SFX_Combat_VO_Hun_DuanCuHuXi_14 (Chinese)" ID="{AA82AF6C-9B52-4595-9B7D-879A44966833}">
+													<Language>Chinese</Language>
+													<AudioFile>004_SFX_Combat_VO_Hun_DuanCuHuXi_14 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="388401012"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_SFX_Combat_VO_Hun_DuanCuHuXi_14 (Chinese)" ID="{AA82AF6C-9B52-4595-9B7D-879A44966833}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_SFX_Combat_VO_Hun_DuanCuHuXi_09 (Chinese)" ID="{A70680CA-BC62-46AD-B946-0022E79D545F}" ShortID="187146242">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_SFX_Combat_VO_Hun_DuanCuHuXi_09 (Chinese)" ID="{7FEE29F2-AA37-4D7E-B380-8CF775A8684C}">
+													<Language>Chinese</Language>
+													<AudioFile>005_SFX_Combat_VO_Hun_DuanCuHuXi_09 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="582949094"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_SFX_Combat_VO_Hun_DuanCuHuXi_09 (Chinese)" ID="{7FEE29F2-AA37-4D7E-B380-8CF775A8684C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_SFX_Combat_VO_Hun_DuanCuHuXi_05 (Chinese)" ID="{995B8882-549D-4C98-BF64-6C43E971B324}" ShortID="257658626">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_SFX_Combat_VO_Hun_DuanCuHuXi_05 (Chinese)" ID="{980E82BF-AB21-4815-916D-DF58A4E621F5}">
+													<Language>Chinese</Language>
+													<AudioFile>006_SFX_Combat_VO_Hun_DuanCuHuXi_05 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1013467479"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_SFX_Combat_VO_Hun_DuanCuHuXi_05 (Chinese)" ID="{980E82BF-AB21-4815-916D-DF58A4E621F5}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_SFX_Combat_VO_Hun_DuanCuHuXi_07 (Chinese)" ID="{25B96FE9-679F-49C9-8095-207090813252}" ShortID="669916555">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_SFX_Combat_VO_Hun_DuanCuHuXi_07 (Chinese)" ID="{9A100B0A-3173-46EB-B78B-23E6A106CA4C}">
+													<Language>Chinese</Language>
+													<AudioFile>007_SFX_Combat_VO_Hun_DuanCuHuXi_07 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="47200846"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_SFX_Combat_VO_Hun_DuanCuHuXi_07 (Chinese)" ID="{9A100B0A-3173-46EB-B78B-23E6A106CA4C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="008_SFX_Combat_VO_Hun_DuanCuHuXi_08 (Chinese)" ID="{8B89F6AA-94D9-4018-894B-6420F8F49810}" ShortID="671887225">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="008_SFX_Combat_VO_Hun_DuanCuHuXi_08 (Chinese)" ID="{068D0800-76F6-47C6-A56C-D872E1CBC807}">
+													<Language>Chinese</Language>
+													<AudioFile>008_SFX_Combat_VO_Hun_DuanCuHuXi_08 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="647706825"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="008_SFX_Combat_VO_Hun_DuanCuHuXi_08 (Chinese)" ID="{068D0800-76F6-47C6-A56C-D872E1CBC807}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="009_SFX_Combat_VO_Hun_DuanCuHuXi_11 (Chinese)" ID="{70401304-85A0-42B0-A0DA-92842A24E5EB}" ShortID="635749898">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="009_SFX_Combat_VO_Hun_DuanCuHuXi_11 (Chinese)" ID="{8D6CE86C-8713-45F9-9C23-BF7E9F183805}">
+													<Language>Chinese</Language>
+													<AudioFile>009_SFX_Combat_VO_Hun_DuanCuHuXi_11 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="551730902"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="009_SFX_Combat_VO_Hun_DuanCuHuXi_11 (Chinese)" ID="{8D6CE86C-8713-45F9-9C23-BF7E9F183805}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SFX_Combat_VO_Hun_ZhongZhuan" ID="{49FA38F3-2FCE-45E2-AE8C-1ACB434A3255}" ShortID="238955035">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="000_Vo_Zhongzhuan_01 (Chinese)" ID="{B3304E6F-C871-4B8E-AF85-CA154C451CC9}" ShortID="68922980">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="000_Vo_Zhongzhuan_01 (Chinese)" ID="{8BE5ABD4-4B97-43E1-BC27-001BFAC07DE3}">
+													<Language>Chinese</Language>
+													<AudioFile>000_Vo_Zhongzhuan_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1070842951"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="000_Vo_Zhongzhuan_01 (Chinese)" ID="{8BE5ABD4-4B97-43E1-BC27-001BFAC07DE3}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="001_SFX_Combat_VO_Hun_Charge_07 (Chinese)" ID="{0CA0891F-2C53-419D-904F-DA3A9E60BC41}" ShortID="112232082">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="001_SFX_Combat_VO_Hun_Charge_07 (Chinese)" ID="{16773C50-60BF-44A8-A390-16D54DA9E988}">
+													<Language>Chinese</Language>
+													<AudioFile>001_SFX_Combat_VO_Hun_Charge_07 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="440112166"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="001_SFX_Combat_VO_Hun_Charge_07 (Chinese)" ID="{16773C50-60BF-44A8-A390-16D54DA9E988}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="002_SFX_Combat_VO_Hun_Charge_04 (Chinese)" ID="{F983B1F9-88EB-4E7B-BAEB-1D0F0BF092E1}" ShortID="217451505">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="002_SFX_Combat_VO_Hun_Charge_04 (Chinese)" ID="{1CF67E17-9694-4F3A-9111-AC0611340B7C}">
+													<Language>Chinese</Language>
+													<AudioFile>002_SFX_Combat_VO_Hun_Charge_04 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="268322163"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="002_SFX_Combat_VO_Hun_Charge_04 (Chinese)" ID="{1CF67E17-9694-4F3A-9111-AC0611340B7C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="003_SFX_Combat_VO_Hun_Charge_05 (Chinese)" ID="{0F1C0B15-5376-4984-B405-935C6B51A5D6}" ShortID="746343666">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="003_SFX_Combat_VO_Hun_Charge_05 (Chinese)" ID="{0082EFAD-1534-41C6-8E0F-1461D79EB6F1}">
+													<Language>Chinese</Language>
+													<AudioFile>003_SFX_Combat_VO_Hun_Charge_05 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="482779589"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="003_SFX_Combat_VO_Hun_Charge_05 (Chinese)" ID="{0082EFAD-1534-41C6-8E0F-1461D79EB6F1}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="004_SFX_Combat_VO_Hun_Charge_10 (Chinese)" ID="{14FD0D30-C5E5-4B70-9376-10B9CA7F244B}" ShortID="551652951">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="004_SFX_Combat_VO_Hun_Charge_10 (Chinese)" ID="{DDF4B19C-B64A-4565-AA7B-268341FB4DAB}">
+													<Language>Chinese</Language>
+													<AudioFile>004_SFX_Combat_VO_Hun_Charge_10 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="891670814"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="004_SFX_Combat_VO_Hun_Charge_10 (Chinese)" ID="{DDF4B19C-B64A-4565-AA7B-268341FB4DAB}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="005_SFX_Combat_VO_Hun_Charge_09 (Chinese)" ID="{9F57773D-38E3-4C70-8392-5E92F38B5088}" ShortID="695141306">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="005_SFX_Combat_VO_Hun_Charge_09 (Chinese)" ID="{5238F23A-12F0-4AA3-B72B-8D6005AB3454}">
+													<Language>Chinese</Language>
+													<AudioFile>005_SFX_Combat_VO_Hun_Charge_09 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="810890966"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="005_SFX_Combat_VO_Hun_Charge_09 (Chinese)" ID="{5238F23A-12F0-4AA3-B72B-8D6005AB3454}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="006_Vo_HenShiLi_01 (Chinese)" ID="{499BFEC4-A6FD-4CCA-BD6D-8F954027EB55}" ShortID="367494182">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="006_Vo_HenShiLi_01 (Chinese)" ID="{17E1DAC3-91B0-464E-B71F-4B06CFABA765}">
+													<Language>Chinese</Language>
+													<AudioFile>006_Vo_HenShiLi_01 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="39463132"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="006_Vo_HenShiLi_01 (Chinese)" ID="{17E1DAC3-91B0-464E-B71F-4B06CFABA765}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="007_SFX_Combat_VO_Hun_Charge_06 (Chinese)" ID="{BB5CC0C7-3A9B-4F13-AC53-9E8935A775F7}" ShortID="704420622">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{BD30D9CB-3870-4E4E-A157-D6EDFEC123CC}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79A3F547-34CE-40DC-AE32-6EB20018626C}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="007_SFX_Combat_VO_Hun_Charge_06 (Chinese)" ID="{265F742B-A264-4E9F-ABE7-88B64A2315A1}">
+													<Language>Chinese</Language>
+													<AudioFile>007_SFX_Combat_VO_Hun_Charge_06 (Chinese).wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="40878377"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="007_SFX_Combat_VO_Hun_Charge_06 (Chinese)" ID="{265F742B-A264-4E9F-ABE7-88B64A2315A1}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

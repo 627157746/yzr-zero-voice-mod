@@ -1,0 +1,12 @@
+# 影之刃零语音 Mod 构建环境依赖
+#
+# 安装： pip install -r requirements.txt
+#
+# 日常制作使用本文件。运行离线测试请安装 requirements-dev.txt。
+
+# --- 音频处理 ---
+numpy>=1.24.0
+scipy>=1.10.0
+soundfile>=0.12.0
+
+# 语音生成工具按需安装，见制作教程。导入 WAV 和打包无需安装合成服务客户端。

@@ -1,0 +1,993 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" SchemaVersion="123">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="VO" ID="{0314DADF-4E55-4326-AD81-5F04BBF0A758}" ShortID="322242105">
+					<ChildrenList>
+						<Folder Name="Hun" ID="{4E624322-A3E5-4FCC-B6AD-5EF4D51110F9}" ShortID="445463732">
+							<ChildrenList>
+								<Event Name="SFX_Combat_Vo_Hun_Attack_Short" ID="{2A3A06EA-7FFF-4137-A4F7-B107479019E1}">
+									<ChildrenList>
+										<Action Name="" ID="{EF1B74A5-1F7E-4C61-A7E1-C54B2C6279A3}" ShortID="12123875">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_SFX_Combat_VO_Hun_Attack_Light_11 (Chinese)" ID="{0B187457-4F82-4BFA-A50D-9D0A49730D50}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{BC816C2D-574E-4A5F-8A6B-0ED82515B9AD}" ShortID="549103135">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_SFX_Combat_VO_Hun_Attack_Light_02 (Chinese)" ID="{99D7EE53-5B90-429A-90D1-3E08931E003A}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{064EDD67-4899-46B7-8C00-48CDE08F2F27}" ShortID="369125509">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_SFX_Combat_VO_Hun_Attack_Light_15 (Chinese)" ID="{5D681956-5FAE-45ED-9A7E-1061EEFF33AF}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{99ECC39C-A65E-4241-9A5A-0DA8D1E0B42C}" ShortID="670075543">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_SFX_Combat_VO_Hun_Attack_Light_10 (Chinese)" ID="{256884B7-14CB-42BA-A0EC-25BA4731189A}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{B641BC13-C662-4A78-AB63-CF19A4ABA004}" ShortID="935937442">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_SFX_Combat_VO_Hun_Attack_Light_01 (Chinese)" ID="{565B21AE-9A3E-4955-BAC4-7BF0E4AB0C73}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{0053ECDD-767F-46E3-9128-D89170374D1D}" ShortID="127705263">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_SFX_Combat_VO_Hun_Attack_Light_12 (Chinese)" ID="{B3608471-CD21-43D1-A867-E708C0B862CC}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{5521B338-17D5-4D71-98C9-A4766E08CF3F}" ShortID="92620161">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_SFX_Combat_VO_Hun_Attack_Light_16 (Chinese)" ID="{B3D2F170-C5C1-4A63-BCDD-BFE17CFFE7BC}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{B8328570-0B06-4A29-8F8C-5D4093F80E62}" ShortID="680426347">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_SFX_Combat_VO_Hun_Attack_Light_13 (Chinese)" ID="{778358D3-0900-49AE-AEAC-05018AFCE800}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{D5736F2E-1D2E-422C-B6CC-2B07F7952D61}" ShortID="997956360">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="008_SFX_Combat_VO_Hun_Attack_Light_03 (Chinese)" ID="{09CE1C70-648E-41D8-81D3-5133B8FECA3E}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Combat_VO_Hun_BiQi_02_Long" ID="{0D29D4DD-EB76-47D6-93E7-A5C50CE4D84B}">
+									<ChildrenList>
+										<Action Name="" ID="{E364EDB8-2B7D-4FE6-8CC1-6B40D6061825}" ShortID="884717611">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_12 (Chinese)" ID="{4A8E3471-7361-4287-9FD8-0537968B6088}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{279C8E6D-A715-4C05-8450-4831DE886C4E}" ShortID="345875354">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_SFX_Combat_VO_Hun_Charge_Short_03 (Chinese)" ID="{9298B893-FC63-484C-938D-B7C360F62372}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{21A5B1C6-51D3-4233-B756-16FE7CBBC6B5}" ShortID="304273196">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_SFX_Combat_VO_Hun_Charge_Short_02 (Chinese)" ID="{2E8F5AD3-4B77-427F-BA8C-D814542451B9}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{B1ED3C78-EA9A-4616-BAFA-47C77898A290}" ShortID="790517468">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_SFX_Combat_VO_Hun_Charge_Short_01 (Chinese)" ID="{208631FF-BC33-4E95-A9DA-8ADEEB55ABB2}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{CCB74247-CE05-4E32-917E-934B7F6093C6}" ShortID="715368449">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_11 (Chinese)" ID="{2B05D938-A1C6-4C8E-96D3-3E989D366105}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{098BCAC8-F03D-42D6-ACD7-3355C5FD935C}" ShortID="510858456">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_SFX_Combat_VO_Hun_Charge_Short_06 (Chinese)" ID="{2AE6AECE-C9CC-4E5C-A333-6982FD2CF4B9}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{F7B01045-DA9E-482E-9BEE-913C54482E4F}" ShortID="68210312">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_SFX_Combat_VO_Hun_Charge_Short_04 (Chinese)" ID="{549BFB99-75B6-472E-8982-5C68AB99EF5C}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{4867C81E-07A6-408C-91F3-78B7C7738D86}" ShortID="1021018543">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_SFX_Combat_VO_Hun_Charge_Short_05 (Chinese)" ID="{8AE86C5B-9757-4BC9-A663-82B0FC21898D}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Combat_VO_Hun_Break" ID="{25155EF9-66DE-480E-BA3D-653F6A2EFA8E}">
+									<ChildrenList>
+										<Action Name="" ID="{B1D075D4-B9EC-4560-ADBD-59316BB4D360}" ShortID="362435597">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_Vo_Int_Hun_Battle_Break_11 (Chinese)" ID="{8F2772E6-CFE1-464A-A811-96B6850193EE}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{8F00F9DB-F505-4C74-BDDC-1AAFE2EEAF6D}" ShortID="804504647">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_Vo_Int_Hun_Battle_Break_09 (Chinese)" ID="{15B5DF72-7D59-475D-8C5C-45FDD0E8C560}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{0D6AD891-1328-4053-BDF7-EE82844804CD}" ShortID="824288399">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_Vo_Int_Hun_Battle_Break_04 (Chinese)" ID="{4C1789A6-0FEC-432F-A186-6989CBCAD694}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{1C64A539-97D3-47BD-A85A-B96963DE2440}" ShortID="694699440">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_Vo_Int_Hun_Battle_Break_15 (Chinese)" ID="{AD56DC0F-C3DA-4CC4-AEFF-A5242FE75839}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{71AE4D27-2FB4-407E-9897-FBAAF3CB85EE}" ShortID="615720832">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_Vo_Int_Hun_Battle_Break_10 (Chinese)" ID="{C7521D2A-84E8-47CA-A456-3385A003BBAF}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{9D285348-BF69-4CAE-88C9-D279770EB6F0}" ShortID="57199460">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_Vo_Int_Hun_Battle_Break_02 (Chinese)" ID="{D5156DAD-BD65-4854-9E23-31514808AE2A}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{65847C9C-97D1-403A-87D5-78E370222A9D}" ShortID="197135734">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_Vo_Int_Hun_Battle_Break_06 (Chinese)" ID="{442C6104-10D0-47FA-9A78-8CE0BE2C9673}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{DFA2C9FD-A8AE-469D-89F0-A987325F7037}" ShortID="352713896">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_Vo_Int_Hun_Battle_Break_01 (Chinese)" ID="{D7A87E4B-E7CC-4DB8-B0F4-AF1F8EBDB448}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{0896CC61-78E6-442F-B3BF-F6123CA75892}" ShortID="80215341">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="008_Vo_Int_Hun_Battle_Break_14 (Chinese)" ID="{1D256369-7407-4FCB-B101-DE9C10B46E76}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{D2E5E701-1E5D-4E4B-9D0A-FD5947F29E5D}" ShortID="518493308">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="009_Vo_Int_Hun_Battle_Break_05 (Chinese)" ID="{21675491-C7F6-4B46-8329-F73292289E79}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{2E258669-D48E-4ED5-8F5D-F0A9B60F862A}" ShortID="58216803">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="010_Vo_Int_Hun_Battle_Break_13 (Chinese)" ID="{D1A06712-E2B7-422F-A743-8E2185C9594A}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Combat_Vo_Hun_Charge_Release_Heavy" ID="{B1B0921A-B74A-4031-A1A6-11ED1B4A9FCC}">
+									<ChildrenList>
+										<Action Name="" ID="{41DB5BF1-648A-4BE2-B653-623F29408676}" ShortID="538519773">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_Vo_Int_Hun_Battle_Charge_Release_Heavy_04 (Chinese)" ID="{76A1012B-AD02-4977-B99F-A6DC81E3A1BB}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{E42C4ADB-88CF-48F0-A80E-1C7652DEBB32}" ShortID="749699825">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_Vo_Int_Hun_Battle_Charge_Release_Heavy_03 (Chinese)" ID="{4BF3973C-AAFE-45EE-9107-4E504AC3A0AE}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{E742D53C-B82B-4B46-B905-1370922D93CA}" ShortID="456356760">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_Vo_Int_Hun_Battle_Charge_Release_Heavy_09 (Chinese)" ID="{FC69E56D-5024-4688-BF20-A5B4C3FA436B}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{64129C01-6235-4BD4-B5D1-77BD8F4637E3}" ShortID="604803156">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_Vo_Int_Hun_Battle_Charge_Release_Heavy_05 (Chinese)" ID="{5066AC31-C0D5-43FE-858A-8DB6FD0A5FCF}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{509D0F84-5139-426E-9512-519B29C00021}" ShortID="123113107">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_Vo_Int_Hun_Battle_Charge_Release_Heavy_11 (Chinese)" ID="{062A37B6-ADF0-4CCD-81A7-EEC9C19600B5}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{45823AB9-300C-4FA7-9536-0EE2FDA6859F}" ShortID="45274456">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_Vo_Int_Hun_Battle_Charge_Release_Heavy_06 (Chinese)" ID="{D7BB1D4D-524E-40D6-9D72-AA186F9EB335}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{1DBD906F-D3BE-479F-A317-BE35D0B5EA6F}" ShortID="1053217568">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_Vo_Int_Hun_Battle_Charge_Release_Heavy_07 (Chinese)" ID="{97B8F7B5-17FC-40D1-AD28-3992ADB71748}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{6A12655F-599F-439D-9BA3-E26E7E17D950}" ShortID="199658073">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_Vo_Int_Hun_Battle_Charge_Release_Heavy_02 (Chinese)" ID="{AA92FC3A-FCDD-4666-93C6-69C5053AC934}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{9F7F5512-B389-4918-93AA-660F92A3DFA3}" ShortID="777379786">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="008_Vo_Int_Hun_Battle_Charge_Release_Heavy_01 (Chinese)" ID="{122AAB9A-E086-437E-A297-DA1443EB1CAB}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{59CA298C-6FD8-4C93-B468-4C0C5226F110}" ShortID="236718346">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="009_Vo_Int_Hun_Battle_Charge_Release_Heavy_10 (Chinese)" ID="{B8D4EF9F-59C4-4751-A56C-844CC4C9D352}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{B385E9FD-F4E8-4BE0-A1E9-E1A590CB439F}" ShortID="621665020">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="010_Vo_Int_Hun_Battle_Charge_Release_Heavy_08 (Chinese)" ID="{26C92DE4-BB5A-4B9B-933C-F9149FA38A3A}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Combat_Vo_Hun_Charge_Release_Light" ID="{C9261DCF-944A-4B07-ABD5-5629E002621F}">
+									<ChildrenList>
+										<Action Name="" ID="{EE257706-A03A-4B4B-AC9B-B56ADF4558E0}" ShortID="67039009">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_Vo_Int_Hun_Battle_Charge_Release_Light_01 (Chinese)" ID="{110B02A7-029E-479D-86DA-7FE34A15A8C9}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{7851D580-FCF1-45E4-9D33-2D6D2F1A9F57}" ShortID="636644531">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_Vo_Int_Hun_Battle_Charge_Release_Light_06 (Chinese)" ID="{05259412-1FD5-4782-82B8-B40E95CFF8D3}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{DEA498EA-1254-4FAB-B4A1-3F50A81B2BFE}" ShortID="107707595">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_Vo_Int_Hun_Battle_Charge_Release_Light_05 (Chinese)" ID="{E44989DE-8BC8-4DE7-877F-C732B026918D}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{A9B8B49E-362D-49F0-9CF6-D077F142B355}" ShortID="1063044710">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_Vo_Int_Hun_Battle_Charge_Release_Light_08 (Chinese)" ID="{6F8BE724-AD1C-47AC-8265-A27834FC77E1}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{B34CC790-67FA-425B-A652-DBAC322B5031}" ShortID="198107810">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_Vo_Int_Hun_Battle_Charge_Release_Light_04 (Chinese)" ID="{A0C7E09E-E6DF-4100-B0BC-EF25EC533E20}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{342E0E34-ECBA-40B2-8A74-60798CCC5281}" ShortID="1012027664">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_Vo_Int_Hun_Battle_Charge_Release_Light_03 (Chinese)" ID="{6FF09F86-EE5A-4C24-B812-424C2718582B}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{42FCD9C5-FE46-4EDF-BAD7-F46CB9005EB1}" ShortID="329425041">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_Vo_Int_Hun_Battle_Charge_Release_Light_07 (Chinese)" ID="{AEA45679-62BA-4EB9-98CC-F997B86F6550}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{03FE3758-991E-47C9-AF55-379BFF848A26}" ShortID="418328036">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_Vo_Int_Hun_Battle_Charge_Release_Light_02 (Chinese)" ID="{096A12A6-7DEB-4E73-B3C7-D7E009A4084B}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Combat_Vo_Hun_Charge_Short" ID="{21F1EBEE-300E-47F8-8002-E27BAEF7C237}">
+									<ChildrenList>
+										<Action Name="" ID="{B11D2F71-D989-43D9-BBEF-322F91143E2D}" ShortID="199211387">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_Vo_Int_Hun_Battle_Charge_Short_07 (Chinese)" ID="{638D6C4E-3F82-485E-80C5-F5DF18CA60B8}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{F66E8270-A5DB-44BB-A4C6-F494F0D01A5F}" ShortID="29160094">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_Vo_Int_Hun_Battle_Charge_Short_04 (Chinese)" ID="{2A385848-B35F-4598-8470-E70C9B0A203F}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{92CB66B3-D8A3-4C32-862E-AA18BE5F8B0D}" ShortID="309090959">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_Vo_Int_Hun_Battle_Charge_Short_05 (Chinese)" ID="{3AA46968-54DD-4B74-98F2-AF46643C2A1E}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{B2D25D26-0466-4B0C-9476-7D6BA54F7737}" ShortID="88388095">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_Vo_Int_Hun_Battle_Charge_Short_08 (Chinese)" ID="{8B3EAEB2-4E99-494D-9F49-62A7DB89CF20}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{7D3BE146-F6AC-4D07-85D8-6B81BBF6334D}" ShortID="818943343">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_Vo_Int_Hun_Battle_Charge_Short_06 (Chinese)" ID="{F7AC6291-1F89-4376-892D-FC42A0D108D2}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{58A9C607-AC60-46AC-A26B-7B94A2E34010}" ShortID="387110238">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_Vo_Int_Hun_Battle_Charge_Short_01 (Chinese)" ID="{BAD6B22C-6E04-48CA-A9F9-7BD038B9BCB7}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{DD241268-C362-4198-8F59-BA4117978AD9}" ShortID="143833909">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_Vo_Int_Hun_Battle_Charge_Short_09 (Chinese)" ID="{A7BF4983-0000-4327-83C9-31BA50ED1402}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{070105D2-002B-4C29-B45F-D30CCCDE871D}" ShortID="61116736">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_Vo_Int_Hun_Battle_Charge_Short_02 (Chinese)" ID="{ABA672E5-13F0-4E84-A6BE-0F82616FFE54}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{1D6F2D77-3B92-4353-A916-A313380DAFB9}" ShortID="421013840">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="008_Vo_Int_Hun_Battle_Charge_Short_03 (Chinese)" ID="{E158DD89-AE19-4DA1-941C-94857538EC96}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Combat_VO_Hun_ChuZhao_01_DuanCu" ID="{0E20FA30-742A-4652-8ED3-3FB6A60C5209}">
+									<ChildrenList>
+										<Action Name="" ID="{D39322DA-1F09-49C4-B627-CFAD739E907F}" ShortID="637462728">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_72 (Chinese)" ID="{B3F0B4B4-0582-45A4-808E-DD992F0FE916}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{4A3A88B5-95D2-4AFF-A480-EA4E6509DDA3}" ShortID="557775117">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_Vo_DuanCu_02 (Chinese)" ID="{DAE5351F-EBC3-457E-8C98-37EBE873FC96}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{F602F520-D898-4C3A-81B6-973DD9CBC32C}" ShortID="137249086">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_74 (Chinese)" ID="{C9F26E48-7A7A-41C3-A3EB-A61FC1A9201C}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{ACDD6A5E-182A-4150-A375-4380D5934222}" ShortID="889080407">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_71 (Chinese)" ID="{E7419E71-7BF6-4C57-BB0D-1973F74304F6}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{4CE98439-909C-4573-B64C-09763C8C48FC}" ShortID="43582069">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_Vo_DuanCu_01 (Chinese)" ID="{E61FE7EF-1397-447A-B7D4-26C6CF911171}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{F15E314D-04DF-4466-90E6-901374EB6684}" ShortID="825504595">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_73 (Chinese)" ID="{C0970951-C491-4026-8E78-B716947E56B8}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{49A74888-39A1-4E2A-A889-5A2F6CCA7ECD}" ShortID="4467212">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_76 (Chinese)" ID="{9B3A7335-0C49-4AF7-9CC0-3B621D079057}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{DF76B717-3BF1-436F-9E95-ED490EA59E0F}" ShortID="148636767">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_SFX_Combat_Vo_Hun_BiQi_01_DuanCu_75 (Chinese)" ID="{1D1323F0-B071-4D58-9458-A1705F68EDDE}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{6986458A-F11F-4403-B685-3553E4849249}" ShortID="711196410">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="008_Vo_DuanCu_03 (Chinese)" ID="{EA6E429C-073E-4817-B4F1-4BC2A9C96A29}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{F59A4663-02FB-447D-8081-18C448C48606}" ShortID="346515544">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="009_Vo_ShouShang_01 (Chinese)" ID="{B8349B15-492D-4E73-8540-89CD55DF7B64}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Combat_Vo_Hun_Cough" ID="{4713E054-363C-413B-8536-2EF3CFA68B53}">
+									<ChildrenList>
+										<Action Name="" ID="{81CF2EE4-864A-4511-AF18-E4E59DCDA73C}" ShortID="217798058">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_Vo_Int_Hun_Battle_Cough_06 (Chinese)" ID="{0596DC55-50DD-4F72-A247-93AB28AE8947}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{25F457A3-AD7D-4760-9D5B-C5CB124E0596}" ShortID="226679247">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_Vo_Int_Hun_Battle_Cough_08 (Chinese)" ID="{02346AB2-495F-47C6-805C-ABDE728BB26A}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{12153C12-BBC7-4B64-8423-CA2448D1F75B}" ShortID="642590414">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_Vo_Int_Hun_Battle_Cough_03 (Chinese)" ID="{59DFB2B7-EDB7-4D5D-BD26-3F66D530569B}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{9835E234-7AEA-4317-A9D4-B861BD057AEF}" ShortID="303170117">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_Vo_Int_Hun_Battle_Cough_04 (Chinese)" ID="{505235F0-B169-4634-A2E9-61AF2040A5C0}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{4EABE7CE-D41D-4017-980B-3E845DE94A90}" ShortID="761444250">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_Vo_Int_Hun_Battle_Cough_07 (Chinese)" ID="{41CC8BB9-984F-4C40-AE30-E4C6B08374C1}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{D776B627-BF59-4F6E-B5BB-5803A49E75B0}" ShortID="836615065">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_Vo_Int_Hun_Battle_Cough_02 (Chinese)" ID="{EC1C4CEE-EA80-4ABD-8274-BA1393EDF8E5}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{B26BFB0C-784E-4521-8B5F-3888B9BB97AC}" ShortID="875111751">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_Vo_Int_Hun_Battle_Cough_01 (Chinese)" ID="{5E021E66-AC8F-49C8-B022-F9DFE26F0CD7}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{E829D840-1E43-4502-A222-E9C9E33C591F}" ShortID="178872187">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_Vo_Int_Hun_Battle_Cough_05 (Chinese)" ID="{5ECF6B72-C1B5-4F02-89A7-2FF394514B70}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Combat_VO_Hun_Hurt" ID="{A33FD4BA-F7B6-4B89-952C-B8E4AA519CA8}">
+									<ChildrenList>
+										<Action Name="" ID="{C1835CA7-861C-419B-997C-A3D1B2208B11}" ShortID="296026853">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_Vo_Plot_Hun_01 (Chinese)" ID="{BDE390C3-62ED-42B5-A947-100C8962A457}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{902938C1-DAF8-40F2-A53F-468C554FBD47}" ShortID="658516129">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_Vo_Int_Hun_Battle_Hurt_10 (Chinese)" ID="{F19F5E49-C0B0-4128-AFEE-79AE383F6BC0}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{4AFCB7CD-384D-4DB8-99CA-D4675CD2CE0E}" ShortID="119168631">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_Vo_Int_Hun_Battle_Hurt_05 (Chinese)" ID="{461BCC1B-FC5F-40EC-A466-74464EAB3553}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{A10BE938-7655-4B76-B6B6-A840A19CF903}" ShortID="362551920">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_Vo_Int_Hun_Battle_Hurt_11 (Chinese)" ID="{EE8B8105-74DF-4A91-B6EF-E214BDF9B2BC}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{C313B48C-0F92-4D53-8F36-647ACC91923E}" ShortID="801348644">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_Vo_Int_Hun_Battle_Hurt_01 (Chinese)" ID="{C49C4FCD-0BFF-4181-A8D9-45E6AF3D00BE}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{4BFDD413-0B45-4AAB-8137-98262475149C}" ShortID="856980730">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_Vo_Int_Hun_Battle_Hurt_06 (Chinese)" ID="{EB597092-3A73-4149-938E-840ED56615AD}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{41F08751-374A-4783-B662-FFC6A17C8238}" ShortID="549152788">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_Vo_Int_Hun_Battle_Hurt_03 (Chinese)" ID="{9723DD40-286C-44B4-9FD7-757B9F0F3A50}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{2FD4B40E-386E-46C6-A560-D00FE5F4E34A}" ShortID="549523561">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_Vo_Int_Hun_Battle_Hurt_14 (Chinese)" ID="{CB4E28EC-9C65-4A99-BB9D-25CEB3908F4E}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{847788CB-183A-461B-9F39-9C3DC7216067}" ShortID="836207682">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="008_Vo_Plot_Hun_01 (Chinese)" ID="{68337EB3-EC86-45D4-B30E-791AA5A82396}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{51DB297C-1E75-4DF6-B02C-A26DD811465F}" ShortID="507918658">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="009_Vo_Int_Hun_Battle_Hurt_08 (Chinese)" ID="{CBE89D38-DB17-478E-8DFA-146A50C19F50}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{9F9B4140-201C-4D37-83B6-46C53148D6BB}" ShortID="603315330">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="010_Vo_Int_Hun_Battle_Hurt_02 (Chinese)" ID="{D99F4B10-1389-4D4E-AD0F-E4D3574AF620}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{6C24A6E0-F076-49EE-BF94-ABCAED2FFDA3}" ShortID="342459767">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="011_Vo_Int_Hun_Battle_Hurt_16 (Chinese)" ID="{4C4CE2B0-6F01-4A74-896D-0360FE690647}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{6031553A-B548-40E7-9862-1525F3BE119A}" ShortID="49777533">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="012_Vo_Int_Hun_Battle_Hurt_12 (Chinese)" ID="{6E73399F-3DFA-49BA-B066-BB3564AD7A77}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{7B748B9B-69D3-47D1-A0BF-CFF1F197C546}" ShortID="833215436">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="013_Vo_Int_Hun_Battle_Hurt_09 (Chinese)" ID="{92F46579-B2AC-4A41-BC36-67C1B838DB0B}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{10E0B30B-66DF-4E1E-8AE7-BFA77300777C}" ShortID="331564996">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="014_Vo_Int_Hun_Battle_Hurt_07 (Chinese)" ID="{27A66C1A-4C0D-4819-8610-D2C2E1D30CBE}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{5CDD05EC-EC14-4A32-8F66-01A44BE7F9BB}" ShortID="774821338">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="015_Vo_ShouShang_01 (Chinese)" ID="{505CB7FC-963F-4255-A121-76396E64C3EE}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Combat_VO_Hun_Hurt_Heavy_Mix" ID="{5B421CDD-DFA7-4D43-8456-0C4880DFE390}">
+									<ChildrenList>
+										<Action Name="" ID="{0E509466-A810-4CC9-898D-77FC12C4946B}" ShortID="352912090">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_Vo_Int_Hun_Battle_Hurt_Heavy_13 (Chinese)" ID="{116E7CD9-DBCF-4D3F-994C-BB0408CF7739}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{7A5F1805-EE02-4091-A6D8-E79749074782}" ShortID="974228765">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_Vo_Int_Hun_Battle_Hurt_Heavy_15 (Chinese)" ID="{B3D9A9FD-CAC4-49F4-9014-EE354C8AA830}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{8B8B991E-7A4C-4734-91D7-09DB07772169}" ShortID="307740485">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_Vo_Int_Hun_Battle_Hurt_Heavy_09 (Chinese)" ID="{B7C1502C-EBAA-4F21-A77F-108EC3DD5DD6}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{7E46D780-E77E-47AE-AB90-8058D6AEEDA6}" ShortID="294125839">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_Vo_Int_Hun_Battle_Hurt_Heavy_07 (Chinese)" ID="{DE997EBD-2153-4973-9C80-B6E6EDE46341}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{BD96AD6C-7AEF-4631-9CCF-2DDF2B3A4AC8}" ShortID="635736150">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_Vo_Int_Hun_Battle_Hurt_Heavy_10 (Chinese)" ID="{B0C306FB-24CF-40BD-B79B-88101088C9C2}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{F56E7169-656D-4AEC-91DD-6BE6A8524AE8}" ShortID="982098186">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_Vo_Int_Hun_Battle_Hurt_Heavy_14 (Chinese)" ID="{AA4E0145-13F3-46CC-96A0-6C44C2D8417B}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{A47050D0-097E-48BB-8DB7-D213989F7E19}" ShortID="349203834">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_Vo_Int_Hun_Battle_Hurt_Heavy_01 (Chinese)" ID="{2966314F-64D3-4AFC-8611-1A3A7DA4D88F}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{B21A6211-3774-4441-A51A-E637E3CC4B48}" ShortID="807233114">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_Vo_Int_Hun_Battle_Hurt_Heavy_03 (Chinese)" ID="{D7F2D1FB-4667-48D0-915D-B3ABA7808F8B}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{3B933DA2-905B-49E5-81F0-D6CF5FB5D662}" ShortID="516544479">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="008_Vo_Int_Hun_Battle_Hurt_Heavy_11 (Chinese)" ID="{C1644C63-E419-4700-AAC8-8906F838CE0E}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{38685040-5720-48C9-BBEE-FC51375CF5E5}" ShortID="293656326">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="009_Vo_Int_Hun_Battle_Hurt_Heavy_05 (Chinese)" ID="{F4E0D4D7-05EA-4E1D-B12E-5F885B87B630}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{AF0DE006-4377-4BC2-A46B-9CF152C34F2E}" ShortID="1065489513">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="010_Vo_Int_Hun_Battle_Hurt_Heavy_12 (Chinese)" ID="{E35BB6FE-E026-4E51-8F61-7D6511CD1461}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{2A5D7FD3-9B6F-48C0-9707-E8B284E2CA05}" ShortID="171847498">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="011_Vo_Int_Hun_Battle_Hurt_Heavy_04 (Chinese)" ID="{A524BE6D-95A8-48CF-A0C0-3CE6E819598D}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{BC2BFD9A-9C65-4F59-A33E-C2C51C117C4F}" ShortID="465723553">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="012_Vo_Int_Hun_Battle_Hurt_Heavy_06 (Chinese)" ID="{EF222298-2D19-4031-A1B6-7D32C479AF07}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{5619683C-076A-4F56-A701-E82839209C23}" ShortID="203432098">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="013_Vo_Int_Hun_Battle_Hurt_Heavy_02 (Chinese)" ID="{4F398DB9-F11E-4086-BC63-201BE411BEBE}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{E81BE721-31FA-4A42-B164-8D0E5C16D437}" ShortID="520811614">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="014_Vo_Int_Hun_Battle_Hurt_Heavy_08 (Chinese)" ID="{363A7A43-3018-4DE0-B99C-54BC812B508F}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Combat_VO_Hun_ShouZhao_LongBlade" ID="{0E48A26C-7C00-4968-8FED-48B5E4C31231}">
+									<ChildrenList>
+										<Action Name="" ID="{4DCC01A1-4783-4AB0-84D3-6C254920C8AB}" ShortID="796446566">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_SFX_Combat_VO_Hun_Attack_Heavy_25 (Chinese)" ID="{31D47CDC-61FC-49C6-B45E-8A669C046CB8}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{72A555E0-6AF7-4DDA-918C-ABCBEAF8DB28}" ShortID="819077773">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_SFX_Combat_VO_Hun_Attack_Heavy_17 (Chinese)" ID="{EEBE0A47-3FB8-40EB-9F32-240E58E7D2B0}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{DBA521BB-3931-4C97-9C31-7823494D30FB}" ShortID="662104942">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_SFX_Combat_VO_Hun_Attack_Heavy_11 (Chinese)" ID="{67AE4C30-5848-4512-B18B-941540B7357F}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{A92382C8-5AC4-4C13-949E-26D0AC063B42}" ShortID="732428318">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_SFX_Combat_VO_Hun_Attack_Heavy_01 (Chinese)" ID="{0E11EFAC-2EAB-49E5-BC15-E2223FF3EB6E}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{E0EA2A8A-003E-4EA3-AA7E-B04200224CE0}" ShortID="117244456">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_SFX_Combat_VO_Hun_Attack_Heavy_24 (Chinese)" ID="{3B9939BA-5209-443E-A5D2-63E7299E353C}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{0FD21CC5-F72C-41AC-9F10-F63A7F5E5869}" ShortID="392783963">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_SFX_Combat_VO_Hun_Attack_Heavy_23 (Chinese)" ID="{F995DCE3-86C5-4C5B-AD46-29671A2DFE94}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{0BB8DEF2-DEF3-4A1E-B638-FC89B0771437}" ShortID="302995066">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_SFX_Combat_VO_Hun_Attack_Heavy_26 (Chinese)" ID="{DE2ED3FB-C949-42E2-988B-B51BB4AFF4CA}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{ACA1769D-4FF3-4516-A590-4CB0F35E0211}" ShortID="904592649">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_SFX_Combat_VO_Hun_Attack_Heavy_14 (Chinese)" ID="{D62377F5-A346-4CB8-87F1-F5CB48075762}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{B77B3382-757A-4322-9BBC-0AE897D1F50F}" ShortID="673967637">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="008_SFX_Combat_VO_Hun_Attack_Heavy_03 (Chinese)" ID="{1B0D45CE-D551-4EF5-B51C-8404DDAE4524}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Combat_VO_Hun_XiQi_01" ID="{F4AD9E58-0DC1-433E-85C5-2F6FF51B1813}">
+									<ChildrenList>
+										<Action Name="" ID="{414376B5-DFFA-49CC-8EC4-820BD9303D5E}" ShortID="387066189">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_SFX_Combat_VO_Hun_DuanCuHuXi_12 (Chinese)" ID="{B60579EF-12CE-4D50-916A-DEB55AD1A7BA}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{56250BDD-2984-40FE-ABC2-356BF4D6EDEC}" ShortID="35268887">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_SFX_Combat_VO_Hun_DuanCuHuXi_01 (Chinese)" ID="{93433730-224A-4CAC-B49A-022F832FE2EB}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{02CEAD64-5BE0-41A9-A62F-D5272259B337}" ShortID="815852850">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_SFX_Combat_VO_Hun_DuanCuHuXi_10 (Chinese)" ID="{34188527-F61A-4DDC-8C9B-E7BA779F950D}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{DB5160F4-1188-4AA5-943B-64ED993EE4E0}" ShortID="353118149">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_SFX_Combat_VO_Hun_DuanCuHuXi_15 (Chinese)" ID="{02B68B3C-F59E-4772-9767-F20875C81EED}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{A6FEC01B-220C-4C93-A6B8-D84256769027}" ShortID="959467460">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_SFX_Combat_VO_Hun_DuanCuHuXi_14 (Chinese)" ID="{65B9390B-E0D5-4CAD-8517-C306B5887301}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{30EE8EAE-A280-4F50-963B-6E461B6476F0}" ShortID="684609861">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_SFX_Combat_VO_Hun_DuanCuHuXi_09 (Chinese)" ID="{A70680CA-BC62-46AD-B946-0022E79D545F}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{6881AB5D-57B0-4EAD-904A-F4A671EABDF7}" ShortID="288380749">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_SFX_Combat_VO_Hun_DuanCuHuXi_05 (Chinese)" ID="{995B8882-549D-4C98-BF64-6C43E971B324}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{3C340BDA-52E5-4BC1-BDEE-49128E1FC9A8}" ShortID="536855531">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_SFX_Combat_VO_Hun_DuanCuHuXi_07 (Chinese)" ID="{25B96FE9-679F-49C9-8095-207090813252}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{F518B887-DA66-4B8F-85EF-008B577E4839}" ShortID="793270862">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="008_SFX_Combat_VO_Hun_DuanCuHuXi_08 (Chinese)" ID="{8B89F6AA-94D9-4018-894B-6420F8F49810}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{6BD0B6E4-2C7C-4A7F-9E22-EE2E35D579B8}" ShortID="563404635">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="009_SFX_Combat_VO_Hun_DuanCuHuXi_11 (Chinese)" ID="{70401304-85A0-42B0-A0DA-92842A24E5EB}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="SFX_Combat_VO_Hun_ZhongZhuan" ID="{7D2C2286-F472-46B3-A367-8C764F1EB3BA}">
+									<ChildrenList>
+										<Action Name="" ID="{E6B4CFA0-0C3B-4A7A-B346-43DFF6D50252}" ShortID="592242430">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="000_Vo_Zhongzhuan_01 (Chinese)" ID="{B3304E6F-C871-4B8E-AF85-CA154C451CC9}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{8056100F-4107-4D86-8260-38FBFC8DF048}" ShortID="39046412">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="001_SFX_Combat_VO_Hun_Charge_07 (Chinese)" ID="{0CA0891F-2C53-419D-904F-DA3A9E60BC41}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{05BC3069-A5C8-4050-A658-75F3BB0E2B62}" ShortID="648417090">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="002_SFX_Combat_VO_Hun_Charge_04 (Chinese)" ID="{F983B1F9-88EB-4E7B-BAEB-1D0F0BF092E1}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{949D5D73-C2AE-40B5-9217-5F10BE0CF47E}" ShortID="39753852">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="003_SFX_Combat_VO_Hun_Charge_05 (Chinese)" ID="{0F1C0B15-5376-4984-B405-935C6B51A5D6}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{F97040F4-853D-4D6D-82D2-4CD24831A4C6}" ShortID="817317309">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="004_SFX_Combat_VO_Hun_Charge_10 (Chinese)" ID="{14FD0D30-C5E5-4B70-9376-10B9CA7F244B}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{ED3503DC-779F-433F-B538-C67003AC5FEA}" ShortID="468434438">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="005_SFX_Combat_VO_Hun_Charge_09 (Chinese)" ID="{9F57773D-38E3-4C70-8392-5E92F38B5088}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{A9484A2C-F4CF-4A17-B753-34A0B0DB3AC9}" ShortID="135447943">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="006_Vo_HenShiLi_01 (Chinese)" ID="{499BFEC4-A6FD-4CCA-BD6D-8F954027EB55}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{3E0870A8-DD64-4A64-BEED-EAEE8A58518C}" ShortID="83613846">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="007_SFX_Combat_VO_Hun_Charge_06 (Chinese)" ID="{BB5CC0C7-3A9B-4F13-AC53-9E8935A775F7}" WorkUnitID="{BFC93E18-0D82-4936-A6A7-E819923FFEF8}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

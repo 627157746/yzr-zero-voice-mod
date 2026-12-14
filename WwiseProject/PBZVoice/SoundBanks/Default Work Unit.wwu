@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{EB378811-FF6F-4B8E-924F-E2169809B20E}" SchemaVersion="123">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{EB378811-FF6F-4B8E-924F-E2169809B20E}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="VO_Hun_Battle" ID="{A1B2C3D4-E5F6-4A5B-8C7D-9E0F1A2B3C4D}">
+					<ObjectInclusionList>
+						<ObjectRef Name="SFX_Combat_Vo_Hun_Attack_Short" ID="{2A3A06EA-7FFF-4137-A4F7-B107479019E1}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SFX_Combat_VO_Hun_BiQi_02_Long" ID="{0D29D4DD-EB76-47D6-93E7-A5C50CE4D84B}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SFX_Combat_VO_Hun_Break" ID="{25155EF9-66DE-480E-BA3D-653F6A2EFA8E}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SFX_Combat_Vo_Hun_Charge_Release_Heavy" ID="{B1B0921A-B74A-4031-A1A6-11ED1B4A9FCC}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SFX_Combat_Vo_Hun_Charge_Release_Light" ID="{C9261DCF-944A-4B07-ABD5-5629E002621F}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SFX_Combat_Vo_Hun_Charge_Short" ID="{21F1EBEE-300E-47F8-8002-E27BAEF7C237}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SFX_Combat_VO_Hun_ChuZhao_01_DuanCu" ID="{0E20FA30-742A-4652-8ED3-3FB6A60C5209}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SFX_Combat_Vo_Hun_Cough" ID="{4713E054-363C-413B-8536-2EF3CFA68B53}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SFX_Combat_VO_Hun_Hurt" ID="{A33FD4BA-F7B6-4B89-952C-B8E4AA519CA8}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SFX_Combat_VO_Hun_Hurt_Heavy_Mix" ID="{5B421CDD-DFA7-4D43-8456-0C4880DFE390}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SFX_Combat_VO_Hun_ShouZhao_LongBlade" ID="{0E48A26C-7C00-4968-8FED-48B5E4C31231}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SFX_Combat_VO_Hun_XiQi_01" ID="{F4AD9E58-0DC1-433E-85C5-2F6FF51B1813}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SFX_Combat_VO_Hun_ZhongZhuan" ID="{7D2C2286-F472-46B3-A367-8C764F1EB3BA}" WorkUnitID="{5850AB5D-E75B-43C5-B247-8EC0723BF1D8}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

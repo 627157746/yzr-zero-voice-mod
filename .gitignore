@@ -1,0 +1,120 @@
+# ========================================================
+# 影之刃零语音 Mod Git 忽略规则
+# ========================================================
+
+# 临时目录与日志
+.tmp/
+*.log
+__pycache__/
+*.pyc
+.medias/
+
+# 本机环境与个人敏感配置 (由 env.example.ps1 提供模板)
+env.ps1
+.env
+.env.*
+.venv/
+.pytest_cache/
+.cache/
+*.wproj.bak
+
+# Wwise 导入副本、原始音频、权重和本地交付物
+WwiseProject/PBZVoice/Originals/
+*.wav
+*.wem
+*.mp3
+*.flac
+*.ogg
+*.opus
+*.m4a
+*.aac
+*.aiff
+*.wma
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.gguf
+*.index
+*.pak
+*.ucas
+*.utoc
+*.ubulk
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# 虚幻引擎临时与二进制构建产物
+UEProject/ProjectPBZ/Intermediate/
+UEProject/ProjectPBZ/DerivedDataCache/
+UEProject/ProjectPBZ/Binaries/
+
+# 打包使用外部转码及已有 Cooked 数据。本地完整编辑器工程不随工具分发。
+UEProject/ProjectPBZ/Plugins/
+UEProject/ProjectPBZ/Content/
+
+# 虚幻引擎 Saved 目录：忽略日志与临时缓存，但保留 IoStore 核心 Metadata
+UEProject/ProjectPBZ/Saved/*
+!UEProject/ProjectPBZ/Saved/Cooked/
+UEProject/ProjectPBZ/Saved/Cooked/*
+!UEProject/ProjectPBZ/Saved/Cooked/Windows/
+UEProject/ProjectPBZ/Saved/Cooked/Windows/*
+!UEProject/ProjectPBZ/Saved/Cooked/Windows/ProjectPBZ/
+UEProject/ProjectPBZ/Saved/Cooked/Windows/ProjectPBZ/*
+!UEProject/ProjectPBZ/Saved/Cooked/Windows/ProjectPBZ/Metadata/
+UEProject/ProjectPBZ/Saved/Cooked/Windows/ProjectPBZ/Metadata/*
+!UEProject/ProjectPBZ/Saved/Cooked/Windows/ProjectPBZ/Metadata/packagestore_pure_bulk10.manifest
+!UEProject/ProjectPBZ/Saved/Cooked/Windows/ProjectPBZ/Metadata/scriptobjects.bin
+
+# Wwise 临时缓存与生成包 (体积大 / 可由工程重算)
+WwiseProject/PBZVoice/.cache/
+WwiseProject/PBZVoice/GeneratedSoundBanks/
+WwiseProject/PBZVoice/*.wsettings
+WwiseProject/PBZVoice/*.validationcache
+
+# .NET 构建与本地依赖
+**/bin/
+**/obj/
+tools/vgmstream/
+*.dll
+*.pdb
+*.lib
+*.chm
+*.obj
+
+# 外部第三方模型库与权重 (体积巨大 / 包含独立 git 仓库)
+deps/seed-vc/
+deps/stable-audio-3/
+deps/local-models/
+deps/models/
+
+# 游戏提取的大体积原始文件与临时转码库
+# 策略：work/ 下只保留元数据，其余（各角色的 wav/wem/中间产物）全部忽略。
+# 这样新增角色时无需再改 .gitignore。
+work/*
+!work/metadata/
+
+# 元数据里只有偏移表/manifests 入库；raw_ubulks 与 orig_battle 是从游戏提取的大文件
+work/metadata/raw_ubulks/
+work/orig_battle/
+
+# 具体角色音色大音频库（数 GB 音频建议放 Release 附件，仓库保留 _template）
+voice_bank/*
+!voice_bank/_template/
+!voice_bank/.keep
+
+# 参考音色样本与人声素材池：不入库
+# 注意：下面三条已被上面的 `voice_bank/*` 覆盖，此处显式声明以明确意图
+# 1) 音色样本可能涉及肖像/声音权，且体积大，不适合进仓库
+# 2) 人声素材池（_refs/pools/）为中间产物，可重新生成
+# 3) 克隆者需自备音色样本，参见 docs/01-快速开始/用自己的音色制作语音包.md
+voice_bank/_refs/
+voice_bank/*/_refs/
+voice_bank/_refs/pools/
+
+# 成品核心大包不入库 (由构建管线生成)，保留发布说明
+release/*
+!release/README.md

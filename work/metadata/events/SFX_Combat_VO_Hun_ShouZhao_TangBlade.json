@@ -1,0 +1,191 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_VO_Hun_ShouZhao_TangBlade",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_VO_Hun_ShouZhao_TangBlade",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 2854507056,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2854507056,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_ShouZhao_TangBlade",
+                "PackagedFile": {
+                  "Hash": 3730318075,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 479260062,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_FenLi_02.wav",
+                "PackagedFile": {
+                  "Hash": 612990646,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 516189925,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Heavy_23.wav",
+                "PackagedFile": {
+                  "Hash": 2378200777,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 690066301,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_XieLi_02.wav",
+                "PackagedFile": {
+                  "Hash": 3475232086,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 860853585,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_FenLi_01.wav",
+                "PackagedFile": {
+                  "Hash": 3732618575,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_ShouZhao_TangBlade"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 2854507056,
+            "SoundBanks": [
+              {
+                "SoundBankId": 2854507056,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_ShouZhao_TangBlade",
+                "PackagedFile": {
+                  "Hash": 1684090340,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 124222738,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_FenLi_02_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 4020137932,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 198705938,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_XieLi_02_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 536599177,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 279632992,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_FenLi_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 631412439,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 419448372,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Attack_Heavy_23_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 3946901279,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_ShouZhao_TangBlade"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_ShouZhao_TangBlade",
+      "EventId": 2854507056
+    },
+    "MaximumDuration": 2.4316041,
+    "MinimumDuration": 0.22889583,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

@@ -1,0 +1,295 @@
+[
+  {
+    "Type": "AkAudioEvent",
+    "Name": "SFX_Combat_VO_Hun_ZhongZhuan",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'AkAudioEvent'",
+    "Package": "/Game/Wwise/Events/VO/Int/Hun/Battle/SFX_Combat_VO_Hun_ZhongZhuan",
+    "EventCookedData": {
+      "EventLanguageMap": [
+        {
+          "Key": {
+            "LanguageId": 1016554174,
+            "LanguageName": "Chinese",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsDefault"
+          },
+          "Value": {
+            "EventId": 355904034,
+            "SoundBanks": [
+              {
+                "SoundBankId": 355904034,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_ZhongZhuan",
+                "PackagedFile": {
+                  "Hash": 2212772029,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 6572578,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Zhongzhuan_01.wav",
+                "PackagedFile": {
+                  "Hash": 1920132190,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 113555336,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_07.wav",
+                "PackagedFile": {
+                  "Hash": 3733731682,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 122191588,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_04.wav",
+                "PackagedFile": {
+                  "Hash": 3082316301,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 697214846,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_05.wav",
+                "PackagedFile": {
+                  "Hash": 644791433,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 840574953,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_10.wav",
+                "PackagedFile": {
+                  "Hash": 3655564993,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 980794987,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_09.wav",
+                "PackagedFile": {
+                  "Hash": 2326672456,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1052852213,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_HenShiLi_01.wav",
+                "PackagedFile": {
+                  "Hash": 1749514649,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 1070218186,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_06.wav",
+                "PackagedFile": {
+                  "Hash": 560949923,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_ZhongZhuan"
+          }
+        },
+        {
+          "Key": {
+            "LanguageId": 684519430,
+            "LanguageName": "English(US)",
+            "LanguageRequirement": "EWwiseLanguageRequirement::IsOptional"
+          },
+          "Value": {
+            "EventId": 355904034,
+            "SoundBanks": [
+              {
+                "SoundBankId": 355904034,
+                "SoundBankPathName": "None",
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bContainsMedia": false,
+                "SoundBankType": "EWwiseSoundBankType::Event",
+                "DebugName": "SFX_Combat_VO_Hun_ZhongZhuan",
+                "PackagedFile": {
+                  "Hash": 4087113877,
+                  "ModularGameplayName": "Game",
+                  "bStreaming": false
+                }
+              }
+            ],
+            "Media": [
+              {
+                "MediaId": 185432925,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_04_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1509336481,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 276258134,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_07_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 3826937921,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 326161662,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_06_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 1499354719,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 377400296,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_HenShiLi_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 2518081521,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 398314451,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_10_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 2933502480,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 571894987,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle\\Vo_Zhongzhuan_01_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 2490138279,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 657777440,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_05_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 4254951298,
+                  "bStreaming": false
+                }
+              },
+              {
+                "MediaId": 763865196,
+                "MediaPathName": "None",
+                "PrefetchSize": 0,
+                "MemoryAlignment": 0,
+                "bDeviceMemory": false,
+                "bStreaming": false,
+                "DebugName": "Int\\Hun\\Battle_New\\SFX_Combat_VO_Hun_Charge_09_verCN.wav",
+                "PackagedFile": {
+                  "Hash": 368861787,
+                  "bStreaming": false
+                }
+              }
+            ],
+            "ExternalSources": [],
+            "AudioNodes": [],
+            "SwitchContainerLeaves": [],
+            "RequiredGroupValueSet": [],
+            "DestroyOptions": "EWwiseEventDestroyOptions::StopEventOnDestroy",
+            "DebugName": "SFX_Combat_VO_Hun_ZhongZhuan"
+          }
+        }
+      ],
+      "DebugName": "SFX_Combat_VO_Hun_ZhongZhuan",
+      "EventId": 355904034
+    },
+    "MaximumDuration": 1.6769583,
+    "MinimumDuration": 0.22964583,
+    "IsInfinite": false,
+    "MaxAttenuationRadius": 2500.0
+  }
+]

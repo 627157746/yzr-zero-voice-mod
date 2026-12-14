@@ -1,0 +1,61 @@
+# ============================================================
+# 行尾与二进制归一化规则
+#
+# 目的：让不同机器的 core.autocrlf 配置不再影响仓库内容。
+#   - 文本文件统一以 LF 存进仓库（检出时也保持 LF）
+#   - 二进制文件禁止任何行尾/编码转换，避免损坏
+#
+# 依据：本规则加入时，仓库内 206 个文本文件全部已是纯 LF，零混合，
+#       因此本文件不会产生任何行尾变更 diff。
+# ============================================================
+
+# --- 默认：自动识别文本，强制 LF ---
+* text=auto eol=lf
+
+# --- 源码（含 UE 插件 C++）---
+*.py      text eol=lf
+*.cs      text eol=lf
+*.csproj  text eol=lf
+*.sln     text eol=lf
+*.h       text eol=lf
+*.cpp     text eol=lf
+*.inl     text eol=lf
+*.ps1     text eol=lf
+*.bat     text eol=lf
+*.sh      text eol=lf
+
+# --- 数据与文档 ---
+*.md       text eol=lf
+*.json     text eol=lf
+*.csv      text eol=lf
+*.xml      text eol=lf
+*.svg      text eol=lf
+*.txt      text eol=lf
+*.ini      text eol=lf
+*.uproject text eol=lf
+*.uplugin text eol=lf
+*.wproj    text eol=lf
+*.wwu      text eol=lf
+
+# --- 点文件 ---
+.gitignore  text eol=lf
+.gitattributes text eol=lf
+.p4ignore   text eol=lf
+
+# --- 二进制：禁止转换 ---
+*.wav       binary
+*.wem       binary
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.bin       binary
+*.usmap     binary
+*.uasset    binary
+*.umap      binary
+*.ubulk     binary
+*.uexp      binary
+*.pak       binary
+*.ucas      binary
+*.utoc      binary
+*.manifest  binary
+*.ucookmeta binary
